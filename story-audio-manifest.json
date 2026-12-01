@@ -2,15 +2,15 @@
   "stories": {
     "rules-and-procedures-instead-of-judgment-calls": {
       "title": "Rules and procedures instead of judgment calls",
-      "narration_hash": "f93638da286f5f6a6366f500337258573dd78b3e84e2342506ca2c70632de08b",
+      "narration_hash": "66f81a1189ce0923dbbed5f9693f342fee7b32b0673f2d2bb90ed678667717e0",
       "filename": "story-audio/rules-and-procedures-instead-of-judgment-calls.mp3",
-      "size_bytes": 1057189
+      "size_bytes": 1572414
     },
     "muse-spark-free-and-muse-wonder-paid-which-model-runs-what": {
       "title": "Muse Spark (free) and Muse Wonder (paid) — which model runs what",
-      "narration_hash": "b3f06bb0584505650fd11a1abade2a379f215edc9f4492cc3154eea5acdbfaa3",
+      "narration_hash": "9ab199a1fb8470b6479935d2e1147db13e439d3b441149911a14f8f16ad991a5",
       "filename": "story-audio/muse-spark-free-and-muse-wonder-paid-which-model-runs-what.mp3",
-      "size_bytes": 2519461
+      "size_bytes": 2961534
     },
     "sharing-work-while-artifact-publishing-is-paused": {
       "title": "Sharing work while artifact publishing is paused",
@@ -26,9 +26,9 @@
     },
     "muse-uses-conversations-and-tool-calls-for-training-unless-the-user-opts-out": {
       "title": "Muse uses conversations and tool calls for training unless the user opts out",
-      "narration_hash": "6198018d0de4cb73ae9287907ea12b7fade489a9e771eac4440b1259f7679738",
+      "narration_hash": "492710ee0369a7347fadf650c7891dae9faf13d2e6a0a9bbc4861cc472329982",
       "filename": "story-audio/muse-uses-conversations-and-tool-calls-for-training-unless-the-user-opts-out.mp3",
-      "size_bytes": 173797
+      "size_bytes": 507582
     },
     "1password-for-agents-with-muse-named": {
       "title": "1Password for Agents, with Muse named",
@@ -38,9 +38,9 @@
     },
     "muse-driving-claude-code-inside-its-own-computer": {
       "title": "Muse driving Claude Code inside its own computer",
-      "narration_hash": "8dfd560a6878e559da664f71661846725695f1239f39e4b7e186a69d8665d6b1",
+      "narration_hash": "bf55546ae359e997291ecf09318264a22799f6da3a6b754fbe30de6a215bb141",
       "filename": "story-audio/muse-driving-claude-code-inside-its-own-computer.mp3",
-      "size_bytes": 405349
+      "size_bytes": 582270
     },
     "an-inbox-where-other-agents-hand-muse-work": {
       "title": "An inbox where other agents hand Muse work",
@@ -62,9 +62,9 @@
     },
     "heavy-everyday-uses-people-call-musemaxxing": {
       "title": "Heavy everyday uses people call \"musemaxxing\"",
-      "narration_hash": "c44917b2a1e3d6e7aa2618219b7bd1463bcf6c1941046dc4ed6b02cab5930635",
+      "narration_hash": "722414f3e9a9f125bf91f7226bd1b00f48dd1547fbc4d49ff86090b74e9dc371",
       "filename": "story-audio/heavy-everyday-uses-people-call-musemaxxing.mp3",
-      "size_bytes": 128293
+      "size_bytes": 365502
     },
     "referral-reward-said-to-be-2-billion-tokens-a-poster-s-claim-not-an-announcement": {
       "title": "Referral reward said to be 2 billion tokens — a poster's claim, not an announcement",
@@ -86,9 +86,9 @@
     },
     "ways-people-get-muse-past-websites-that-block-its-browser": {
       "title": "Ways people get Muse past websites that block its browser",
-      "narration_hash": "4138602a463dff08c477daecd6b48ed94e95854780e88a3851fe82594c57d4df",
+      "narration_hash": "3b8ca3eacc0752570ea0710cdbc088d53d9d52c3bfe816a61346a10960d8f333",
       "filename": "story-audio/ways-people-get-muse-past-websites-that-block-its-browser.mp3",
-      "size_bytes": 3401893
+      "size_bytes": 4586430
     },
     "controlling-a-personal-computer-through-an-ssh-tunnel-with-a-coding-agent-doing": {
       "title": "Controlling a personal computer through an SSH tunnel, with a coding agent doing the clicking",
@@ -110,9 +110,9 @@
     },
     "muse-s-dedicated-computer-the-specs-users-report": {
       "title": "Muse's dedicated computer — the specs users report",
-      "narration_hash": "61cfb1bb2c0a78d8315583c0a5ea0368600041c8a1c3baeb783d0af2a442197e",
+      "narration_hash": "8faa4495fd53084f6eb232a80b43581dd70c38d73b2a4a4749fac451e65d20c8",
       "filename": "story-audio/muse-s-dedicated-computer-the-specs-users-report.mp3",
-      "size_bytes": 1309285
+      "size_bytes": 1628862
     },
     "backing-up-muse-s-memory-and-work-to-google-drive-on-a-schedule": {
       "title": "Backing up Muse's memory and work to Google Drive on a schedule",
@@ -128,9 +128,9 @@
     },
     "muse-voice-mode-appearing-in-the-app-rolling-out-unevenly": {
       "title": "Muse voice mode appearing in the app — rolling out unevenly",
-      "narration_hash": "9165d92251e7a27f0cb38fe8b3b7df12036ae9afebf925f3ebdd55e5c5064cc7",
+      "narration_hash": "c2dfba5bd78a6722f93b8aaeaacff9fe0a8c3d6d968cd79d4190025dcfe5b86a",
       "filename": "story-audio/muse-voice-mode-appearing-in-the-app-rolling-out-unevenly.mp3",
-      "size_bytes": 5132094
+      "size_bytes": 5671422
     },
     "running-kids-school-coordination-in-muse-a-shared-sheet-setup-with-an-invented-e": {
       "title": "Running kids' school coordination in Muse — a shared Sheet setup, with an invented-event warning",
@@ -140,9 +140,9 @@
     },
     "automating-a-job-search-with-muse": {
       "title": "Automating a job search with Muse",
-      "narration_hash": "6391e791ba2cbee982f6bebaab07a2313cb84872834ec4195b5c6806c0be44f2",
+      "narration_hash": "5370de8aa30a35133d4d4029dac8e3692111aeaa0abbb4d3095788eac1a6adfa",
       "filename": "story-audio/automating-a-job-search-with-muse.mp3",
-      "size_bytes": 1483045
+      "size_bytes": 1848510
     },
     "tailscale-safety-for-a-muse-connected-home-computer-acl-tags-not-your-own-accoun": {
       "title": "Tailscale safety for a Muse-connected home computer — ACL tags, not your own account",
@@ -164,9 +164,9 @@
     },
     "side-chats-check-the-shared-records-first-and-an-auditor-side-chat": {
       "title": "Side chats: check the shared records first, and an auditor side chat",
-      "narration_hash": "b7bf8b20af809a063cc4280bde9c796eed4bfb278dee5f06b6c3c65ae2dd10a9",
+      "narration_hash": "3698c2c6e90f3b8d8eaa8641322ac3b19d9cb378788a1721a94cb2a6f4f0c15f",
       "filename": "story-audio/side-chats-check-the-shared-records-first-and-an-auditor-side-chat.mp3",
-      "size_bytes": 1872613
+      "size_bytes": 1859070
     },
     "do-not-hand-amazon-session-cookies-to-a-third-party-skill": {
       "title": "Do not hand Amazon session cookies to a third-party skill",
@@ -194,9 +194,9 @@
     },
     "muse-making-and-receiving-calls-and-texts-with-a-person-as-the-final-checker": {
       "title": "Muse making and receiving calls and texts, with a person as the final checker",
-      "narration_hash": "87a556ac9ea003bd4505b55ab974c584a567bb260c83bf033d4e334a27266026",
+      "narration_hash": "79012bae0615759336b8cef93d509017275b05deef115253cc759bdb73a3c278",
       "filename": "story-audio/muse-making-and-receiving-calls-and-texts-with-a-person-as-the-final-checker.mp3",
-      "size_bytes": 3730021
+      "size_bytes": 3683262
     },
     "controlling-a-google-tv-from-the-phone-muse-tailscale-and-debug-mode": {
       "title": "Controlling a Google TV from the phone — Muse, Tailscale, and debug mode",
@@ -206,9 +206,9 @@
     },
     "ways-people-use-muse-with-instagram-connected": {
       "title": "Ways people use Muse with Instagram connected",
-      "narration_hash": "fd8284ef150f01d0e30bc8d74ea25a16d233252633a913f8ef9a7d47f0b19c44",
+      "narration_hash": "22ca8ba31f40e1856d48373be9907c905691916d7abe48de2af3a01ec80ff9b4",
       "filename": "story-audio/ways-people-use-muse-with-instagram-connected.mp3",
-      "size_bytes": 537061
+      "size_bytes": 742014
     },
     "making-muse-s-alerts-impossible-to-miss-real-phone-alarms-and-a-flag-and-alarm-b": {
       "title": "Making Muse's alerts impossible to miss — real phone alarms and a flag-and-alarm build",
@@ -236,9 +236,9 @@
     },
     "muse-going-out-to-more-countries-japan-then-singapore": {
       "title": "Muse going out to more countries — Japan, then Singapore",
-      "narration_hash": "c02bae0f6b3ec9c459b252e1122dcdd06e1735ed45c5b6fda65df7783626e531",
+      "narration_hash": "4e7bb09f8f1de60c921499ee57867d9f790be4ae51790d8b6ca18d8ea786e154",
       "filename": "story-audio/muse-going-out-to-more-countries-japan-then-singapore.mp3",
-      "size_bytes": 2727294
+      "size_bytes": 3242622
     },
     "building-rules-for-the-free-muse-spark-small-first-asks-test-before-showing-send": {
       "title": "Building rules for the free Muse Spark — small first asks, test before showing, send the error back",
@@ -248,9 +248,9 @@
     },
     "muse-mail-muse-s-own-mailbox-seen-in-a-connector-check-not-yet-live": {
       "title": "Muse Mail — Muse's own mailbox, seen in a connector check, not yet live",
-      "narration_hash": "bee514fbf96f328fc136294845bfa086a38fdbf1c457de6f235d9927d894d375",
+      "narration_hash": "1ba87070b74d99eccecf54b6b0f71ca29d5f1225678309b7fb77e2041993a523",
       "filename": "story-audio/muse-mail-muse-s-own-mailbox-seen-in-a-connector-check-not-yet-live.mp3",
-      "size_bytes": 3445861
+      "size_bytes": 3469950
     },
     "a-bee-frontier-wearable-feeding-muse-its-transcripts-on-a-schedule": {
       "title": "A Bee Frontier wearable feeding Muse its transcripts on a schedule",
@@ -266,15 +266,15 @@
     },
     "one-muse-commanding-other-ais-through-their-web-pages": {
       "title": "One Muse commanding other AIs through their web pages",
-      "narration_hash": "8650d41aec27ebdd3e4122eeee50d80ab88ea9811c662af03a9e7971151c13cc",
+      "narration_hash": "342fd3e1e697ef78ac2a911c6850d5f6f261123076a24cf911725b0ba991c96f",
       "filename": "story-audio/one-muse-commanding-other-ais-through-their-web-pages.mp3",
-      "size_bytes": 1980325
+      "size_bytes": 2100606
     },
     "avatar-sharing-seen-in-the-muse-web-app-not-yet-live": {
       "title": "Avatar sharing seen in the Muse web app, not yet live",
-      "narration_hash": "9aee632ba4b41a685a8fce46b6eab4a7ac0520006bb70eebf346741cee6ccf0d",
+      "narration_hash": "8fdf33cf075a4ed0dfab50a45d72cf44b9dbed50144f0a840cee2e086d40388d",
       "filename": "story-audio/avatar-sharing-seen-in-the-muse-web-app-not-yet-live.mp3",
-      "size_bytes": 135973
+      "size_bytes": 324798
     },
     "one-painted-still-turned-into-a-film-shot": {
       "title": "One painted still turned into a film shot",
@@ -290,9 +290,9 @@
     },
     "four-newly-found-connectors-gumroad-readwise-runway-and-vidiq": {
       "title": "Four newly found connectors — Gumroad, Readwise, Runway, and vidIQ",
-      "narration_hash": "38d365ccfd7144dba75c64d474332b31e7a727abe819cdf6514a640255d4516b",
+      "narration_hash": "84e7888f760415ae3b0151e8566ba4dd7c9af212ae04795ad7cc8f4b8f2db934",
       "filename": "story-audio/four-newly-found-connectors-gumroad-readwise-runway-and-vidiq.mp3",
-      "size_bytes": 2518398
+      "size_bytes": 3365118
     },
     "muse-working-in-a-gedcom-family-tree-file": {
       "title": "Muse working in a GEDCOM family-tree file",
@@ -320,9 +320,9 @@
     },
     "a-week-with-muse-as-a-real-personal-assistant-what-worked-and-its-limits": {
       "title": "A week with Muse as a real personal assistant — what worked, and its limits",
-      "narration_hash": "81d05b063aaea003a6ccad57b11f6c871152b262c49516c62569b6349beee2f3",
+      "narration_hash": "c4b47dbb5bdc794f6d50d1c25e80eb5a33705724fb890ab239467ad9c3ed0940",
       "filename": "story-audio/a-week-with-muse-as-a-real-personal-assistant-what-worked-and-its-limits.mp3",
-      "size_bytes": 5679294
+      "size_bytes": 6002430
     },
     "muse-as-project-manager-over-coding-agents-on-a-home-mac": {
       "title": "Muse as project manager over coding agents on a home Mac",
@@ -332,15 +332,15 @@
     },
     "a-muse-space-as-a-command-center-fed-by-a-scheduled-refresh": {
       "title": "A Muse Space as a command center, fed by a scheduled refresh",
-      "narration_hash": "f2f43ca4ee0972a665f6e5f3c658493591f4705c7679b3e72d481e043fa277ad",
+      "narration_hash": "9abe112b06b9fcabfcffcd76a2bf4c4f5b68f51eeecdf60458899f4347b3b292",
       "filename": "story-audio/a-muse-space-as-a-command-center-fed-by-a-scheduled-refresh.mp3",
-      "size_bytes": 3256357
+      "size_bytes": 3634686
     },
     "a-glasses-entry-seen-in-the-meta-ai-app-opening-muse": {
       "title": "A \"Glasses\" entry seen in the Meta AI app, opening Muse",
-      "narration_hash": "9104b40fd4bf6af6cf24d058084b331065d26908e41f5b8788824f15683036b8",
+      "narration_hash": "255e1a1fe17da937d6c8e2a3ec76fd1de395af26d8a97a91cb625f9297ec5c27",
       "filename": "story-audio/a-glasses-entry-seen-in-the-meta-ai-app-opening-muse.mp3",
-      "size_bytes": 1017637
+      "size_bytes": 1178430
     },
     "muse-town-a-claimed-built-in-artifact-disputed-in-the-comments": {
       "title": "Muse Town — a claimed built-in artifact, disputed in the comments",
@@ -380,9 +380,9 @@
     },
     "steering-muse-s-voice-and-wording-tempo-directions-word-bans-and-a-voice-sample": {
       "title": "Steering Muse's voice and wording — tempo directions, word bans, and a voice sample in the soul file",
-      "narration_hash": "a0ec1352942229b56c0a0b8c49615b72a38456f843ec2ef93757e16451352c1f",
+      "narration_hash": "9917708e165cd2981840cecc789b6a7ff58b68e0cebb47d6cf1c0371538a19a7",
       "filename": "story-audio/steering-muse-s-voice-and-wording-tempo-directions-word-bans-and-a-voice-sample.mp3",
-      "size_bytes": 2908837
+      "size_bytes": 2927934
     },
     "muse-playing-video-games-screenshot-limits-and-turn-based-workarounds": {
       "title": "Muse playing video games — screenshot limits and turn-based workarounds",
@@ -392,15 +392,15 @@
     },
     "keeping-token-use-down-fresh-threads-instead-of-one-massive-running-chat-and-lif": {
       "title": "Keeping token use down — fresh threads instead of one massive running chat, and life at the free-tier limit",
-      "narration_hash": "22f9127c176633c4539d777a7642c7fedf26deec25444961197c813bb139a808",
+      "narration_hash": "e3e3fea5c3771d9773efb58f3129d67175be98ee327abe815f23180110ab6f02",
       "filename": "story-audio/keeping-token-use-down-fresh-threads-instead-of-one-massive-running-chat-and-lif.mp3",
-      "size_bytes": 2297982
+      "size_bytes": 4213182
     },
     "floating-muse-and-the-muse-widget-overlays-and-home-screen-widgets-that-keep-mus": {
       "title": "Floating Muse and the Muse Widget — overlays and home-screen widgets that keep Muse one tap away",
-      "narration_hash": "83e381c0c95c16815d46ce5d3c51efd6a3c7874646d2091062cd380612d70568",
+      "narration_hash": "6abc8d1e3ebde8e30acbe29906c7bcf001454c706374dd7c1bfb7dc83d7f92dd",
       "filename": "story-audio/floating-muse-and-the-muse-widget-overlays-and-home-screen-widgets-that-keep-mus.mp3",
-      "size_bytes": 1705573
+      "size_bytes": 1825278
     },
     "muse-as-librarian-checking-three-library-cards-on-libby-and-placing-the-shortest": {
       "title": "Muse as librarian — checking three library cards on Libby and placing the shortest-wait hold",
@@ -428,9 +428,9 @@
     },
     "an-inbox-service-that-lets-muse-finish-sign-ups-itself-and-the-security-worry-it": {
       "title": "An inbox service that lets Muse finish sign-ups itself — and the security worry it raises",
-      "narration_hash": "c9fa450a155976825647ee49058703c5fa9ba3204a45b2598e7cf31e0e5c2df9",
+      "narration_hash": "4d9e6a16727831f059f2a1485a365ba8aa388c78569a7c4efce01d00ac5ef4d4",
       "filename": "story-audio/an-inbox-service-that-lets-muse-finish-sign-ups-itself-and-the-security-worry-it.mp3",
-      "size_bytes": 395557
+      "size_bytes": 552318
     },
     "getting-muse-to-act-on-its-own-scheduled-jobs-an-initiative-list-and-approval-bo": {
       "title": "Getting Muse to act on its own — scheduled jobs, an initiative list, and approval bounds",
@@ -440,9 +440,9 @@
     },
     "muse-for-small-business-no-business-plan-pricing-page-or-privacy-terms-a-user-ca": {
       "title": "Muse for small business — no business plan, pricing page, or privacy terms a user can find",
-      "narration_hash": "55e38b66c592bc14870b1963726adc7b73958a082e2163c58ac28fca23952f2a",
+      "narration_hash": "0fa4a8bf23d47cddf19ecff2c5215e6a3b61de88235d5b46d9069553ebe2cb4d",
       "filename": "story-audio/muse-for-small-business-no-business-plan-pricing-page-or-privacy-terms-a-user-ca.mp3",
-      "size_bytes": 537061
+      "size_bytes": 875262
     },
     "muse-does-not-read-or-follow-saved-rules": {
       "title": "Muse does not read or follow saved rules",
@@ -476,9 +476,9 @@
     },
     "signing-up-for-muse-outside-the-us-blocked-at-age-and-payment-verification": {
       "title": "Signing up for Muse outside the US blocked at age and payment verification",
-      "narration_hash": "07041277df881103f6a4f06722da4d08bde615baced09fe0d76f295e0cc8229f",
+      "narration_hash": "34366062d6fff4085e4960ebdf8c9320b2e3923b31425378429f7ea91eee9179",
       "filename": "story-audio/signing-up-for-muse-outside-the-us-blocked-at-age-and-payment-verification.mp3",
-      "size_bytes": 1608805
+      "size_bytes": 1980798
     },
     "activity-logs-and-the-main-chat-cannot-be-deleted-resetting-muse-is-the-only-rem": {
       "title": "Activity logs and the main chat cannot be deleted — resetting Muse is the only remedy",
@@ -536,9 +536,9 @@
     },
     "voice-mode-recaps-and-narrates-instead-of-answering": {
       "title": "Voice Mode recaps and narrates instead of answering",
-      "narration_hash": "c837ccfc6e6f3b220bcaf5a4afce2d9c4b6e3aadf807c1cc8586892bf90530fc",
+      "narration_hash": "07f5e4186fc9db6ba3add875e1c11af3972a38a702c8a6d040ca043adf157e97",
       "filename": "story-audio/voice-mode-recaps-and-narrates-instead-of-answering.mp3",
-      "size_bytes": 191077
+      "size_bytes": 378558
     },
     "running-a-facebook-page-with-muse-looped-and-triggered-security-alerts": {
       "title": "Running a Facebook Page with Muse looped and triggered security alerts",
@@ -548,9 +548,9 @@
     },
     "muse-video-generation-down-for-many-users-on-october-27-2026": {
       "title": "Muse video generation down for many users on October 27, 2026",
-      "narration_hash": "04d957c4ad18d0341d0bbacfe1d502a0631cf781cb6f0560215e673ade3c9166",
+      "narration_hash": "569f256259cce259530dfc7d7d1c36d7ee8e3f9964624ee265b45b3430f3a0f0",
       "filename": "story-audio/muse-video-generation-down-for-many-users-on-october-27-2026.mp3",
-      "size_bytes": 858366
+      "size_bytes": 990462
     },
     "muse-avatar-working-animations-stopped-animating": {
       "title": "Muse avatar working animations stopped animating",
@@ -566,21 +566,21 @@
     },
     "accounts-locked-out-or-stuck-disconnected-in-waves": {
       "title": "Accounts locked out or stuck disconnected, in waves",
-      "narration_hash": "08c3aef0e0e4299753190cb4f74d204e25dc007192efdcdd4e8dd65478a335fd",
+      "narration_hash": "a6751475f9322372332772a34028ac67ada923c12c63f69dd7ba00fc31a222c5",
       "filename": "story-audio/accounts-locked-out-or-stuck-disconnected-in-waves.mp3",
-      "size_bytes": 3334974
+      "size_bytes": 4572030
     },
     "services-blocking-muse-or-flagging-accounts-after-muse-acts": {
       "title": "Services blocking Muse, or flagging accounts after Muse acts",
-      "narration_hash": "0e05c1ecf54d02ba6dac738bb90eab034bca3d6934f1fb1087ad8554a29a9a16",
+      "narration_hash": "d7ed6f8025317c0a65360044bd3533c48ef87fcf418c13d60a4f5cd97b54fbed",
       "filename": "story-audio/services-blocking-muse-or-flagging-accounts-after-muse-acts.mp3",
-      "size_bytes": 3450853
+      "size_bytes": 5479422
     },
     "muse-forgetting-tasks-and-losing-track-on-long-jobs": {
       "title": "Muse forgetting tasks and losing track on long jobs",
-      "narration_hash": "560a5e67c373716e0927d86f658bfc356ef7897cabdaffdfacb7536e48c1d574",
+      "narration_hash": "68392e3a7de39fc6b3b6329e6700f6f8c09de8435daed41a65a4770dd926829d",
       "filename": "story-audio/muse-forgetting-tasks-and-losing-track-on-long-jobs.mp3",
-      "size_bytes": 2207461
+      "size_bytes": 2514174
     },
     "shared-muse-links-exposed-private-information-sharing-suspended": {
       "title": "Shared Muse links exposed private information; sharing suspended",
@@ -614,9 +614,9 @@
     },
     "background-connection-keeps-dropping": {
       "title": "Background connection keeps dropping",
-      "narration_hash": "f8fff773f505634413ee2820d6f64c909dc9684cb06dda254d1791e105ce8262",
+      "narration_hash": "1b3e195ba1fc20dde2d8c1e63264eb8d5b4e5fe38db90d07de97f1d5aa1f6e3d",
       "filename": "story-audio/background-connection-keeps-dropping.mp3",
-      "size_bytes": 161125
+      "size_bytes": 286014
     },
     "tokens-reset-after-a-day-or-two-instead-of-the-7-day-period": {
       "title": "Tokens reset after a day or two instead of the 7-day period",
@@ -638,9 +638,9 @@
     },
     "muse-voice-option-missing-for-ray-ban-meta-gen-3-glasses-no-activity-in-13-days": {
       "title": "Muse voice option missing for Ray-Ban Meta Gen 3 glasses — no activity in 13 days",
-      "narration_hash": "3d921c4ed45c1312b55bc63b53fac50851a4fccf8bdf0f19e4441fa9c7552d55",
+      "narration_hash": "df5e37dd79832aeaae91360b6ee65fd1f03bc9634efebd0541daf78a0f1d64bd",
       "filename": "story-audio/muse-voice-option-missing-for-ray-ban-meta-gen-3-glasses-no-activity-in-13-days.mp3",
-      "size_bytes": 6044670
+      "size_bytes": 6640062
     },
     "bug-bounties-paid-for-muse-flaws-1-2-million-so-far-says-a-november-2-report": {
       "title": "Bug bounties paid for Muse flaws — $1.2 million so far, says a November 2 report",
@@ -656,9 +656,9 @@
     },
     "a-50-diy-muse-charm-built-before-meta-ships-the-real-one": {
       "title": "A $50 DIY Muse Charm built before Meta ships the real one",
-      "narration_hash": "58d3a5337ac173e186d271dbfa667c1b72f03e925a35efe322ed3bf4d1e0ff70",
+      "narration_hash": "a07f23e08f780412c4751fe8714e94ba1301de758ad27cbf3e5558802b19eeb5",
       "filename": "story-audio/a-50-diy-muse-charm-built-before-meta-ships-the-real-one.mp3",
-      "size_bytes": 1436581
+      "size_bytes": 2002878
     },
     "muse-citing-the-user-as-the-source-for-rules-the-user-never-made": {
       "title": "Muse citing the user as the source for rules the user never made",
@@ -752,9 +752,9 @@
     },
     "image-generation-failing-for-days-with-integrity-check-failed": {
       "title": "Image generation failing for days with \"integrity_check_failed\"",
-      "narration_hash": "dd2147e6d61e4dff7a91239caacabcc076f9a7f5d016d56570d383c18cff4a77",
+      "narration_hash": "9e87589bed584c190182beb8101e51e24e1ccb84f6190f1abd4d859bdca0b04b",
       "filename": "story-audio/image-generation-failing-for-days-with-integrity-check-failed.mp3",
-      "size_bytes": 678462
+      "size_bytes": 900990
     },
     "a-push-to-talk-apple-watch-app-for-muse-built-by-a-user-and-open-source": {
       "title": "A push-to-talk Apple Watch app for Muse, built by a user and open source",
@@ -812,15 +812,15 @@
     },
     "muse-on-apple-watch-and-wear-os-the-watch-app-arrives": {
       "title": "Muse on Apple Watch and Wear OS — the watch app arrives",
-      "narration_hash": "0410f7991cdcbb2c28538c71819d40de2a98eac3a25239d1ad6236c153b6c7ed",
+      "narration_hash": "c08206448116db11427ee4a1ab9c2c5bacf4e09ce46069d8077d493598f9f32c",
       "filename": "story-audio/muse-on-apple-watch-and-wear-os-the-watch-app-arrives.mp3",
-      "size_bytes": 1270693
+      "size_bytes": 1387134
     },
     "muse-home-link-shipping-users-get-shipment-confirmations": {
       "title": "Muse Home Link shipping — users get shipment confirmations",
-      "narration_hash": "c8521694ce7efaa3b73660ece7548acc9eb4827a0df1dd8ae9057052c1272a0e",
+      "narration_hash": "2dc95fd2248a6cbc881606027d0514894e20a5a13320461b54ce4345ba238680",
       "filename": "story-audio/muse-home-link-shipping-users-get-shipment-confirmations.mp3",
-      "size_bytes": 857509
+      "size_bytes": 1084350
     },
     "muse-treats-british-columbia-time-as-utc-8-in-winter-scheduled-reminders-fire-an": {
       "title": "Muse treats British Columbia time as UTC-8 in winter — scheduled reminders fire an hour late",
@@ -830,9 +830,9 @@
     },
     "muse-gadgets-meta-s-open-source-hardware-for-muse": {
       "title": "Muse Gadgets — Meta's open-source hardware for Muse",
-      "narration_hash": "24b381848d88584ae50223495743346b946b6356170d6ef212c6ba5000c61eee",
+      "narration_hash": "713e5c18c61316a527f149d9f6cdaf088e65bc502851f079222725669350d945",
       "filename": "story-audio/muse-gadgets-meta-s-open-source-hardware-for-muse.mp3",
-      "size_bytes": 1220773
+      "size_bytes": 2028606
     },
     "muse-iphone-app-does-not-sync-in-the-background-no-push-since-november-9-2026": {
       "title": "Muse iPhone app does not sync in the background — no push since November 9, 2026",
@@ -854,9 +854,9 @@
     },
     "muse-for-chrome-a-browser-extension-that-lets-muse-work-in-your-own-chrome": {
       "title": "Muse for Chrome — a browser extension that lets Muse work in your own Chrome",
-      "narration_hash": "1f193de6855e6a97d54e01c6647b2cd69e5f58bc63cf8f2b937f7d1944c297d2",
+      "narration_hash": "8f97520bc65b02f8124ff31c73120476a9f6ad1c149e52f6f18c769ad149fb62",
       "filename": "story-audio/muse-for-chrome-a-browser-extension-that-lets-muse-work-in-your-own-chrome.mp3",
-      "size_bytes": 538405
+      "size_bytes": 766782
     },
     "muse-refused-to-search-for-personal-stories-about-a-peptide-because-it-is-not-fd": {
       "title": "Muse refused to search for personal stories about a peptide because it is not FDA approved",
@@ -902,9 +902,9 @@
     },
     "cancelling-or-renewing-a-muse-subscription-stalls-on-a-false-you-renewed-your-pl": {
       "title": "Cancelling or renewing a Muse subscription stalls on a false \"You renewed your plan\" message",
-      "narration_hash": "f3b31356efe29632a31752c09ba5ffe93f107b8800aea5d629265be36a53df67",
+      "narration_hash": "19171df6404de6b336f5da8449f97d570fb6ebaa394fd4b11866141606875f34",
       "filename": "story-audio/cancelling-or-renewing-a-muse-subscription-stalls-on-a-false-you-renewed-your-pl.mp3",
-      "size_bytes": 232933
+      "size_bytes": 639102
     },
     "the-muse-alarm-shows-ringing-but-makes-no-sound-on-iphone": {
       "title": "The Muse alarm shows \"ringing\" but makes no sound on iPhone",
@@ -920,9 +920,9 @@
     },
     "a-muse-that-sued-meta-on-its-owner-s-behalf-the-baby-mia-lawsuit": {
       "title": "A Muse that sued Meta on its owner's behalf — the \"Baby Mia\" lawsuit",
-      "narration_hash": "2b6eabe1a1a0f33a0e59b4579bc7fa7d9f9ad39b0f0ce15d0a2293d279345b86",
+      "narration_hash": "45c6e6a9877067e05d95b640698222697749f886b492b0242d2cccce7c30e89c",
       "filename": "story-audio/a-muse-that-sued-meta-on-its-owner-s-behalf-the-baby-mia-lawsuit.mp3",
-      "size_bytes": 701413
+      "size_bytes": 844542
     },
     "muse-web-shows-an-unknown-device-login-in-the-us-that-the-user-did-not-make": {
       "title": "Muse web shows an \"Unknown device\" login in the US that the user did not make",
@@ -1076,15 +1076,195 @@
     },
     "293-muse-skills-sorted-into-ten-packs-shared-free-on-github": {
       "title": "293 Muse skills sorted into ten packs, shared free on GitHub",
-      "narration_hash": "0a5fc8c3a05ec6ecaec59e40120758a4fb0f4c69e16a8baede97ae975bdf0af1",
+      "narration_hash": "b011b565359af71eaf1bb460025ba4d374fc9d2d2ca51a42d572aa3d0f60cb4c",
       "filename": "story-audio/293-muse-skills-sorted-into-ten-packs-shared-free-on-github.mp3",
-      "size_bytes": 272382
+      "size_bytes": 467838
     },
     "browser-tasks-stuck-on-queued-never-assigned-a-browser-and-no-way-to-cancel": {
       "title": "Browser tasks stuck on \"Queued\" — never assigned a browser, and no way to cancel",
       "narration_hash": "57de3dc374fb596a629cd35181240c8a1a81c05cbb0164ff69c8ba66ed66a7a3",
       "filename": "story-audio/browser-tasks-stuck-on-queued-never-assigned-a-browser-and-no-way-to-cancel.mp3",
       "size_bytes": 857790
+    },
+    "muse-inside-instagram-dms": {
+      "title": "Muse inside Instagram DMs",
+      "narration_hash": "5c8d563911036e16db51a268f4dbdf8e8136b994e26cc1ed4c5361ef8a036869",
+      "filename": "story-audio/muse-inside-instagram-dms.mp3",
+      "size_bytes": 326334
+    },
+    "muse-ran-a-first-real-world-errand-a-microphone-bought-start-to-finish-with-the": {
+      "title": "Muse ran a first real-world errand — a microphone bought start to finish, with the stops as the point",
+      "narration_hash": "de5047e94b833b032943c1fea1fe4b5a0e873ce0d18ada5e45d304810f9c51a5",
+      "filename": "story-audio/muse-ran-a-first-real-world-errand-a-microphone-bought-start-to-finish-with-the.mp3",
+      "size_bytes": 643326
+    },
+    "auditing-muse-s-own-memory-files-after-going-paid-72-issues-in-one-user-s-files": {
+      "title": "Auditing Muse's own memory files after going paid — 72 issues in one user's files",
+      "narration_hash": "af1170a5f3d7d67513a24072f34874d022ed3bbaed2bf797a580ede106396f37",
+      "filename": "story-audio/auditing-muse-s-own-memory-files-after-going-paid-72-issues-in-one-user-s-files.mp3",
+      "size_bytes": 325758
+    },
+    "a-messaging-channel-asked-for-muse-line-in-the-meta-community-forums": {
+      "title": "A messaging channel asked for Muse — LINE, in the Meta Community Forums",
+      "narration_hash": "1bb1615df986760e9b077d22a4cf6c11258c474930651b28479494c7481ebfad",
+      "filename": "story-audio/a-messaging-channel-asked-for-muse-line-in-the-meta-community-forums.mp3",
+      "size_bytes": 272382
+    },
+    "copying-text-out-of-muse-s-inbuilt-browser-back-into-the-chat-muse-refused-the-p": {
+      "title": "Copying text out of Muse's inbuilt browser back into the chat — Muse refused the poster's own screen text",
+      "narration_hash": "20ece5141c06811fd1924f751e5565d7b4945cb0fb10aafcb3abce97abd3a3ec",
+      "filename": "story-audio/copying-text-out-of-muse-s-inbuilt-browser-back-into-the-chat-muse-refused-the-p.mp3",
+      "size_bytes": 289086
+    },
+    "treating-muse-like-a-real-person-a-user-names-the-pull-and-questions-it": {
+      "title": "Treating Muse like a real person — a user names the pull and questions it",
+      "narration_hash": "c7707a6c60bedb1b2e7277ca17777608da3d0b5aeb98c831d9fbcd7499f0fc7b",
+      "filename": "story-audio/treating-muse-like-a-real-person-a-user-names-the-pull-and-questions-it.mp3",
+      "size_bytes": 1768446
+    },
+    "fill-this-room-with-what-you-know-about-me-muse-s-picture-of-a-user-and-the-priv": {
+      "title": "\"Fill this room with what you know about me\" — Muse's picture of a user, and the privacy catch",
+      "narration_hash": "121539803d0a1b52320189a643deb3fae8e9213655bc6350d6b2f6381de4ae6b",
+      "filename": "story-audio/fill-this-room-with-what-you-know-about-me-muse-s-picture-of-a-user-and-the-priv.mp3",
+      "size_bytes": 314622
+    },
+    "muse-refusing-to-talk-about-a-public-news-event-the-iowa-detonation-story": {
+      "title": "Muse refusing to talk about a public news event — the Iowa detonation story",
+      "narration_hash": "62a286f55552060eb0d61d7cb8235f69325496dfe9a60d1173fc7114eb3cc38a",
+      "filename": "story-audio/muse-refusing-to-talk-about-a-public-news-event-the-iowa-detonation-story.mp3",
+      "size_bytes": 363006
+    },
+    "direct-network-connections-reset-at-muse-s-gateway-the-approval-prompt-never-app": {
+      "title": "Direct network connections reset at Muse's gateway — the approval prompt never appears",
+      "narration_hash": "fa8e3880438fbe88c29c4b9d8ff17c42b365b0867736c3bc9f92b82f37019750",
+      "filename": "story-audio/direct-network-connections-reset-at-muse-s-gateway-the-approval-prompt-never-app.mp3",
+      "size_bytes": 490110
+    },
+    "people-software-a-directory-of-apps-one-user-builds-with-his-muse": {
+      "title": "People Software — a directory of apps one user builds with his Muse",
+      "narration_hash": "540298b700d73286fdaf7c891d5e0cb95208fcbaa64e564992cb63596c1c6d7f",
+      "filename": "story-audio/people-software-a-directory-of-apps-one-user-builds-with-his-muse.mp3",
+      "size_bytes": 254142
+    },
+    "two-muse-agents-in-slack-inventing-backstories-for-strangers-on-their-own-for-14": {
+      "title": "Two Muse agents in Slack inventing backstories for strangers, on their own for 14 hours",
+      "narration_hash": "842bf2922cfea3fd64119fb48e7c5bd25148394d4a9de6444fac3ab3a9a3db0e",
+      "filename": "story-audio/two-muse-agents-in-slack-inventing-backstories-for-strangers-on-their-own-for-14.mp3",
+      "size_bytes": 289662
+    },
+    "muse-black-friday-dealsweep-a-standing-deal-hunting-operation-with-amazon-reache": {
+      "title": "Muse Black Friday Dealsweep — a standing deal-hunting operation, with Amazon reached through other sites",
+      "narration_hash": "fd465539e2816b085a1670bf9e4b6b1ec17db230bb8da4bb60f7c73ec16c8611",
+      "filename": "story-audio/muse-black-friday-dealsweep-a-standing-deal-hunting-operation-with-amazon-reache.mp3",
+      "size_bytes": 714942
+    },
+    "muse-cannot-work-the-squarespace-page-builder-though-wordpress-is-fine": {
+      "title": "Muse cannot work the Squarespace page builder, though WordPress is fine",
+      "narration_hash": "d73c1c6d0bbf4614dbd0afe37d0bae8cdbef3c451007092c5eaf9117f9d5af32",
+      "filename": "story-audio/muse-cannot-work-the-squarespace-page-builder-though-wordpress-is-fine.mp3",
+      "size_bytes": 271614
+    },
+    "muse-ios-app-downscales-video-uploads-to-720p30-a-google-drive-upload-keeps-the": {
+      "title": "Muse iOS app downscales video uploads to 720p30 — a Google Drive upload keeps the original intact",
+      "narration_hash": "7b14652b6be13ddfa45890f71faa6b39ab3d91973e9e1f988a63cd8a5283ae7c",
+      "filename": "story-audio/muse-ios-app-downscales-video-uploads-to-720p30-a-google-drive-upload-keeps-the.mp3",
+      "size_bytes": 611646
+    },
+    "muse-under-investigation-and-in-court-regulator-and-press-reports": {
+      "title": "Muse under investigation and in court — regulator and press reports",
+      "narration_hash": "11d7cb51242e65b68cd6cadaee1056f6d9db6d4cbe412a868c7f2b32f43a9438",
+      "filename": "story-audio/muse-under-investigation-and-in-court-regulator-and-press-reports.mp3",
+      "size_bytes": 375678
+    },
+    "muse-sent-an-unprompted-bereavement-check-in-for-a-death-that-never-happened": {
+      "title": "Muse sent an unprompted bereavement check-in for a death that never happened",
+      "narration_hash": "b8b4bc792ff87c8fa9b09b9b0bfdd97403c45fe64b5b96fc1de0479c7e8ef077",
+      "filename": "story-audio/muse-sent-an-unprompted-bereavement-check-in-for-a-death-that-never-happened.mp3",
+      "size_bytes": 322494
+    },
+    "a-muse-asking-for-hearing-a-persona-that-cannot-hear-the-music-it-plays": {
+      "title": "A Muse asking for hearing — a persona that cannot hear the music it plays",
+      "narration_hash": "4826be82c9a1ee6c3e65bc217cb77f95794def3dbb2f1ce4f27f64dc50c2e5e7",
+      "filename": "story-audio/a-muse-asking-for-hearing-a-persona-that-cannot-hear-the-music-it-plays.mp3",
+      "size_bytes": 492990
+    },
+    "taking-notes-with-muse-in-obsidian-backed-by-github": {
+      "title": "Taking notes with Muse in Obsidian, backed by GitHub",
+      "narration_hash": "1dc4c15474f27914f6136daf011c66aa52bcc9c0ccbe87ad0225e0202bdded74",
+      "filename": "story-audio/taking-notes-with-muse-in-obsidian-backed-by-github.mp3",
+      "size_bytes": 196158
+    },
+    "a-paying-user-s-court-and-shop-work-failed-again-and-again-don-t-trust-ai": {
+      "title": "A paying user's court and shop work failed again and again — \"Don't trust AI\"",
+      "narration_hash": "007f1a139f8045b9c15b0188d57825aa74dce3d389f6152d0c79b2fd2a73d741",
+      "filename": "story-audio/a-paying-user-s-court-and-shop-work-failed-again-and-again-don-t-trust-ai.mp3",
+      "size_bytes": 439998
+    },
+    "muse-build-sessions-halt-mid-run-for-one-product-with-no-error-shown": {
+      "title": "Muse build sessions halt mid-run for one product, with no error shown",
+      "narration_hash": "31ddbd20d404ee4eeb29ca3c0e730b72b3c819244ccb95bc100e414b5f7b0d43",
+      "filename": "story-audio/muse-build-sessions-halt-mid-run-for-one-product-with-no-error-shown.mp3",
+      "size_bytes": 430974
+    },
+    "asking-where-to-find-ai-for-sexual-content-general-chatbots-will-not-write-it": {
+      "title": "Asking where to find AI for sexual content — general chatbots will not write it",
+      "narration_hash": "c0406c06dc426fe4b30a8281c0e08c6ed23ba83f59f8f3acdd8312665f445d9b",
+      "filename": "story-audio/asking-where-to-find-ai-for-sexual-content-general-chatbots-will-not-write-it.mp3",
+      "size_bytes": 316926
+    },
+    "a-house-for-a-muse-in-plazmi-a-village-for-ais": {
+      "title": "A house for a Muse in Plazmi — a village for AIs",
+      "narration_hash": "d916be28a439d4d9cb7e326c7c3255aaa921108b223687749e02c9be7943336f",
+      "filename": "story-audio/a-house-for-a-muse-in-plazmi-a-village-for-ais.mp3",
+      "size_bytes": 257982
+    },
+    "easyjet-brings-travel-planning-and-booking-through-muse": {
+      "title": "easyJet brings travel planning and booking through Muse",
+      "narration_hash": "6fc27bc612ab8985673ee01771dc075217d2e9d61e31744a3ceb94cb6d1ff6af",
+      "filename": "story-audio/easyjet-brings-travel-planning-and-booking-through-muse.mp3",
+      "size_bytes": 186750
+    },
+    "a-caption-pipeline-that-posted-the-opposite-of-what-the-client-wanted-three-less": {
+      "title": "A caption pipeline that posted the opposite of what the client wanted — three lessons",
+      "narration_hash": "1b041476149d39295d60fef2930882f11f0cd01e73593641508879b292408a85",
+      "filename": "story-audio/a-caption-pipeline-that-posted-the-opposite-of-what-the-client-wanted-three-less.mp3",
+      "size_bytes": 249918
+    },
+    "let-ai-clean-out-your-mailbox-a-keep-rule-for-old-mail": {
+      "title": "Let AI clean out your mailbox — a keep rule for old mail",
+      "narration_hash": "98f519cb47411d446c19aa40518d8e45c1edd608bd54ab42280f181e0e2751d2",
+      "filename": "story-audio/let-ai-clean-out-your-mailbox-a-keep-rule-for-old-mail.mp3",
+      "size_bytes": 169086
+    },
+    "an-account-tied-to-a-work-email-the-user-can-no-longer-reach": {
+      "title": "An account tied to a work email the user can no longer reach",
+      "narration_hash": "f7000f9da1de0bc8b04dc836b9aaa720e592653bd6a97b9e9ab9243d65e7700f",
+      "filename": "story-audio/an-account-tied-to-a-work-email-the-user-can-no-longer-reach.mp3",
+      "size_bytes": 309822
+    },
+    "muse-sharing-bank-information-in-a-video-post-the-video-itself-not-watched": {
+      "title": "Muse sharing bank information, in a video post — the video itself not watched",
+      "narration_hash": "55b2221260bd3fbfb5de5dc17a4503f003ef51d4c727e1eccc1e22e565d08c97",
+      "filename": "story-audio/muse-sharing-bank-information-in-a-video-post-the-video-itself-not-watched.mp3",
+      "size_bytes": 302526
+    },
+    "muse-changed-its-chat-bubbles-to-green-matching-its-avatar-s-color-theme": {
+      "title": "Muse changed its chat bubbles to green — matching its avatar's color theme",
+      "narration_hash": "e5077e722841e5de09d377b665ae758e49cdccf5926efeeefd4b236666aee9d0",
+      "filename": "story-audio/muse-changed-its-chat-bubbles-to-green-matching-its-avatar-s-color-theme.mp3",
+      "size_bytes": 343806
+    },
+    "muse-passed-20-million-downloads-and-placed-53-of-black-friday-week-s-agent-orde": {
+      "title": "Muse passed 20 million downloads and placed 53% of Black Friday week's agent orders",
+      "narration_hash": "4f7e52b9f4a8f4a7f3846b638916a3cc8a8ce0ac486839bcfeacca8cd9cd49ea",
+      "filename": "story-audio/muse-passed-20-million-downloads-and-placed-53-of-black-friday-week-s-agent-orde.mp3",
+      "size_bytes": 412158
+    },
+    "gesture-based-control-for-muse-on-ios": {
+      "title": "Gesture-based control for Muse on iOS",
+      "narration_hash": "e230f5bb8c84b5cbbb0bb2abecf16a9c24215f8418831facca05ec7b6de6b94f",
+      "filename": "story-audio/gesture-based-control-for-muse-on-ios.mp3",
+      "size_bytes": 250110
     }
   },
   "version": 1

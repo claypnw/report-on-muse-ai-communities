@@ -7,6 +7,65 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-01
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 30, 2026, 23:00 Arizona time): apiguru-mcp stands at version 1.1.72 (PyPI read in this run; released Nov 28, 2026 — before the window) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026 — before the window). The only in-window hunt activity was 3 comments on an out-of-window opinion video ("Mark Zuckerberg has an opportunity to turn Amazon into a middleman," r/MuseAgents, Nov 30, 2026, 21:34 Arizona time) pointing back to the reported Meta–Amazon talks — no road. In-window-adjacent evidence points the other way: a Reuters test dated Nov 30, 2026, 19:54 Arizona time (before the window) found Amazon asked Meta to exclude Muse, Target unscannable, and Ulta blocking.
+
+## 2026-11-30 (night run)
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 30, 2026, 00:10 Arizona time). The closest candidate is claimed only and not a road: OpenCommerce, a shopping tool a user offered to add to Muse (r/MuseAgent, Nov 30, 2026, 10:30 Arizona time — https://www.reddit.com/r/MuseAgent/comments/1y9e66b/i_made_a_shopping_tool_you_can_add_to_muse/) — it claims to search millions of stores, makes no Amazon-specific claim, shows no completed Amazon purchase, and Muse itself refused its setup in the thread's top comment. Evidence in window points the other way: Reuters' Nov 30, 2026 test found Amazon blocked Muse entirely. The Asin Muse connector stands as listed Nov 6, 2026 (price tracking only, not buying) — no new road dated in the window.
+
+## 2026-11-30
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 29, 2026, 23:00 Arizona time): tonight's hunt searches returned only pre-window items (the newest retailer-gate roundups stand dated Nov 28, 2026, before the window), apiguru-mcp's newest release file found tonight stands at version 1.1.72 (Nov 28, 2026 — before the window, unchanged from the Nov 29 verification), and Hacker News showed no Muse story in the window. Tonight's Reddit and forums reads found no retailer-access road.
+
+## 2026-11-29 (night run)
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 29, 2026, 00:10 Arizona time): apiguru-mcp stands at version 1.1.72 (PyPI read in this run; released Nov 28, 2026, 07:43 Arizona time — before the window) and amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026 — before the window). In-window evidence points the other way: a Forbes listing says Muse's Black Friday test shows AI agents need retailer approval, and the Walmart connector keeps a separate, unsynced cart (r/MuseAgent, Nov 29, 2026). The Amazon and Meta talks reported 2–4 days before the window announced no deal and no new road.
+
+## 2026-11-29
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 28, 2026, 23:00 Arizona time): amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026 — before the window) and apiguru-mcp stands at version 1.1.72 (PyPI read in this run; released Nov 28, 2026, 07:43 Arizona time — before the window, a version change from the 1.1.69 last verified on Nov 28, with no new access method stated; the package is marketplace data only). Hacker News's API read failed tonight (connection closed), so its hunt check stands unverified tonight, named as a limit. Tonight's Reddit and forums reads found no retailer-access road.
+
+## 2026-11-28 (night run)
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 28, 2026, 00:10 Arizona time): amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026 — before the window), and the apiguru-mcp PyPI page could not be read tonight (it loaded as a blank page titled "Client Challenge", which was not bypassed — its version stands unverified tonight, last verified at 1.1.69 on Nov 28, 2026 in the morning run). Hacker News returned 0 results for "Meta Muse", "Amazon agent", and "Amazon Muse". Noted, not a new road: the Walmart connector drew new user reports tonight (orders working for some users, a sign-in error and a separate cart for others) — a standing road announced Nov 21, 2026 and live Nov 26, 2026, not a new one; and two claimed bridges (AgentOrb between Muse and Claude Code, and a Crosswalk shared with Gemini) are agent-to-agent roads, not retailer roads.
+
+## 2026-11-28
+
+- No new road found tonight. The night's hunt checks found no new way for an AI agent to shop Amazon or another blocking retailer as a customer dated in the window (after Nov 27, 2026, 23:00 Arizona time): apiguru-mcp stands at version 1.1.69 (PyPI read in this run; unchanged since Nov 19, 2026) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026, before the window). The corpus pass (Reddit, Hacker News, Product Hunt, GitHub, blogs and press) found no new connector, tool, service, or published method dated in the window; the one in-window GitHub repository matching the hunt's keywords is a cybercrime honeypot built on Amazon Bedrock, not a road into Amazon retail, and Hacker News's newest Amazon-agent hits stand at Nov 23–24, 2026, before the window.
+
+## 2026-11-27 (night run)
+
+- No new road found tonight. One in-window item, claimed only, not a road: "Amazon might let Meta's AI shop again" — r/SmartViner, November 27, 2026, 10:05 Arizona time — https://www.reddit.com/r/SmartViner/comments/1y6ybz2/amazon_might_let_metas_ai_shop_again/ — Fortune reports Amazon and Meta are in ongoing discussions over a deal to connect Muse to Amazon's store, ending the blockade Amazon imposed in September; there is no announced deal, both companies declined to comment, and the talks are about regular shopping. Talks only — not a working road. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 27, 2026, 00:10 Arizona time) in the corpus pass (Reddit, Hacker News, Product Hunt, blogs and press).
+
+## 2026-11-27
+
+- No new road found tonight. The night's hunt checks found no new way for an AI agent to shop Amazon or another blocking retailer as a customer dated in the window (after Nov 26, 2026, 23:00 Arizona time): apiguru-mcp stands at version 1.1.69 (unchanged since Nov 19, 2026) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026, before the window), both read on PyPI in this run, and the corpus pass found no new connector, tool, service, or published method dated in the window. The Fortune and TechRepublic reports of Amazon and Meta talks on restoring Muse shopping access stand outside the window and are talks only, not a road.
+
+## 2026-11-26 (night run)
+
+- No new road found tonight. The night's hunt checks found no new way for an AI agent to shop Amazon or another blocking retailer as a customer dated in the window (after Nov 26, 2026, 00:10 Arizona time): apiguru-mcp stands at version 1.1.69 (unchanged since Nov 19, 2026) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026, before the window). Noted, not new roads: TechRepublic reported on Nov 26, 2026 that Amazon and Meta are reportedly discussing restoring Muse shopping access, with product search and advertising still under negotiation — reported talks only, no deal (https://www.techrepublic.com/article/news-amazon-meta-muse-shopping-talks/); the official Walmart connector went live for users on Nov 26, 2026 with two first-day reports of working orders — a standing road announced Nov 21-23, 2026, not a new one; and a user's Black Friday Dealsweep post of Nov 26, 2026 confirms Muse still cannot access Amazon directly, even in a browser extension, and finds Amazon deals through other sites instead.
+
+## 2026-11-26
+
+- No new road found tonight. amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026 — before tonight's window) and apiguru-mcp stands at version 1.1.69 (unchanged since Nov 19, 2026). No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was found in tonight's corpus pass for the window after Nov 25, 2026, 23:00 Arizona time.
+
+## 2026-11-25 (night run)
+
+- Muse + Amazon: working access through Tailscale + CDP on the user's own PC — r/MuseAgent, November 25, 2026, 06:26 Arizona time — https://www.reddit.com/r/MuseAgent/comments/1y57b2m/muse_amazon_how_my_agent_got_working_access_to/ — The road: Edge on the user's own Windows PC runs with remote debugging on, reachable only over that PC's Tailscale address; Muse drives the already signed-in browser through the Chrome DevTools Protocol, so requests come from the user's own machine and no credentials pass through the agent. Claimed, described in full detail with a named corroborator doing almost the same with headless Chrome — not independently proven. The poster claims an entire evening of real Amazon account work with it, and warns that anyone who can reach the debugging port can fully control the browser, so it must stay Tailscale-only with tight access rules.
+- Supporting test, not a road: a user tested 30 major retail sites with an AI assistant on November 25, 2026 — 25 welcomed it, 5 let it browse but not sign in or buy, and Amazon was the only site fully blocked — https://www.reddit.com/r/MuseAssistant/comments/1y5prlv/i_tested_30_major_retail_sites_to_see_which_ones/
+- Context, not a road: Fortune reported on November 25, 2026 that Meta and Amazon are in talks to end the Muse shopping blockade — no deal reported as reached — https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/
+- No new connector, tool, or service found tonight. amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026 — before tonight's window) and apiguru-mcp stands at version 1.1.69 (unchanged since Nov 19, 2026).
+
+## 2026-11-25
+
+- No new road found tonight. amazon-orders-mcp stands at version 3.0.1 (PyPI read in this run; released Nov 24, 2026, 11:12 Arizona time — a maintenance release that predates tonight's window and adds no new access method). apiguru-mcp stands at version 1.1.69 (PyPI read in this run; unchanged since Nov 19, 2026). No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was found in tonight's corpus pass.
+
+## 2026-11-24 (night run)
+
+- No new road found tonight. amazon-orders-mcp — version 3.0.1, released Nov 24, 2026, 11:12 Arizona time — https://pypi.org/project/amazon-orders-mcp/ — a maintenance release only ("Stability and bug fixes" in its changelog); the package reads Amazon order history and adds no new access method, so it is not a new road. apiguru-mcp stands at version 1.1.69 (PyPI read in this run; unchanged since Nov 19, 2026). One candidate could not be verified: a PRWeb release, "Zinc Launches Hosted MCP Server and Retail Order APIs for AI Shopping Agents in 2026", was blocked by a browser check and no date was verified, so it is not counted. In tonight's Reddit, users report (claimed, standing roads, not new) a local Chrome instance and a sandboxed Chromium on a Raspberry Pi reached through Tailscale drawing no blocks, and an official Walmart connector order still cancelled as a Terms of Use violation — those reports stand in the report's topics and problems, not as hunt finds.
+
 ## 2026-11-24
 
 - No new road found tonight. The night's hunt checks found no new way for an AI agent to shop Amazon or another blocking retailer as a customer dated in the window (after Nov 23, 2026, 23:00 Arizona time): apiguru-mcp stands at version 1.1.69 (checked on PyPI in this run; unchanged since Nov 19, 2026) and amazon-orders-mcp stands at version 3.0.0 (checked on PyPI in this run; unchanged since Nov 11, 2026), and the corpus searches returned no new connector, tool, service, or published method dated in the window.
