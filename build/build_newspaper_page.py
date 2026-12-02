@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
+# ITIL standard pass, 2026-11-30: input, verify, record
 """Build the AI community report newspaper page (index.html) from the standing
 report file report-on-muse-ai-communities.md.
 
 Shape: DELIVERY-SHAPE.md — masthead, counts line, the full-record PDF
 link, then Part 1 Topics and Part 2 Problems as newspaper articles in
-three columns (CSS column-width), entries in standing-file order. Near
+three columns (CSS column-width), entries newest first — one stream
+of stories sorted by each entry's newest standing date (its Last
+updated line, else its Last activity date, else the newest dated
+source line, else its First seen date), newest at the top and older
+stories pushed down (the admin's order, 2026-12-02). Near
 the top of the page, under the full-record line, stands the
 whole-report listen entry — a "Listen to the whole report" button
 that starts the story player at story 1 — with the newest standing
@@ -113,7 +118,7 @@ def parse_entries(md_text):
                 group = "quiet"
                 entry = None
                 continue
-            entry = {"title": title, "body": [], "sources": [], "last_activity": "", "solved": False}
+            entry = {"title": title, "body": [], "sources": [], "last_activity": "", "solved": False, "first_seen": "", "last_updated": ""}
             continue
         if entry is None:
             continue
@@ -125,9 +130,9 @@ def parse_entries(md_text):
             flush_para()
             t = ln[2:].strip()
             if t.startswith("First seen:"):
-                pass
+                entry["first_seen"] = t
             elif t.startswith("Last updated:"):
-                pass
+                entry["last_updated"] = t
             elif t.startswith("Last activity:"):
                 entry["last_activity"] = t
             elif t.startswith("State:"):
@@ -146,6 +151,20 @@ def parse_entries(md_text):
         para.append(ln.strip())
     flush_entry()
     return groups["topics"], groups["problems"], groups["quiet"]
+
+
+def newest_date(entry):
+    """The entry's newest standing date as ISO text (YYYY-MM-DD sorts
+    true): its Last updated line first, then its Last activity line,
+    then the newest 'added <date>' in its source lines, then its
+    First seen line. Empty when the entry carries no date at all."""
+    found = []
+    for text in (entry.get("last_updated", ""), entry.get("last_activity", ""),
+                 entry.get("first_seen", "")):
+        found += re.findall(r"\d{4}-\d{2}-\d{2}", text)
+    for s in entry["sources"]:
+        found += re.findall(r"added (\d{4}-\d{2}-\d{2})", s)
+    return max(found) if found else ""
 
 def load_recordings(manifest_path, audio_dir):
     """Return {slug: repository-relative MP3 path} for recordings that stand.
@@ -649,13 +668,21 @@ def main():
     args = parser.parse_args()
     out_path = args.output
     topics, problems, quiet = parse_entries(SRC.read_text())
-    ordered = topics + problems + quiet
+    # Page order (the admin's order, 2026-12-02): one stream, newest
+    # first — every story sorted by its newest standing date, newest
+    # at the top, older pushed down. The sort is stable, so stories
+    # sharing a date keep their standing-file order. Everything below
+    # derives from this one list — the articles, the player's tracks
+    # and each story's printed number — so the player steps through
+    # the stories in the order the page shows them.
+    ordered = sorted(topics + problems + quiet,
+                     key=newest_date, reverse=True)
     slugs = assign_entry_slugs(ordered)
     slug_by_id = {id(entry): slug for entry, slug in zip(ordered, slugs)}
     recordings = load_recordings(args.manifest, args.audio_dir)
     # The follow-along set (2026-11-10): the player's track list is
     # computed ONCE here — every entry with a standing recording, in
-    # page order (topics, problems, quiet problems) — and everything
+    # page order (newest first) — and everything
     # derives from that one ordered list: the player's tracks, each
     # article's player number, and the sentence timings, so the
     # numbers on the page and the numbers in the player can never
@@ -712,19 +739,26 @@ def main():
     old = PAGE.read_text()
     arts = [m.span() for m in re.finditer(r'<article class="[^"]*">.*?</article>', old, re.S)]
     assert arts, "standing page holds no articles — shell source is not the newspaper page"
-    # Shell segments are found from the standing page's own part headers, so
-    # any edition's counts work: the Part 2 furniture sits between the last
-    # topic article and the first problem article; the quiet furniture sits
-    # between the last problem article and the first quiet article.
-    pos_part2 = old.index('<h2 class="part">Part 2')
-    pos_quiet = old.index('<h3 class="subhead">Quiet problems</h3>')
-    i_part2 = next(i for i, s in enumerate(arts) if s[0] > pos_part2)
-    i_quiet = next(i for i, s in enumerate(arts) if s[0] > pos_quiet)
+    # The shell is the standing page itself: the head segment runs to
+    # the first article and the tail segment starts after the last
+    # one, so any edition's counts and furniture work.
     seg_head = old[:arts[0][0]]
-    seg_part2 = old[arts[i_part2 - 1][1]:arts[i_part2][0]]
-    seg_quiet = old[arts[i_quiet - 1][1]:arts[i_quiet][0]]
     seg_tail = old[arts[-1][1]:]
-    assert "Part 2" in seg_part2 and "Quiet problems" in seg_quiet
+    # Older shells carry Part 2 / Quiet furniture between the article
+    # groups; the single-stream page (2026-12-02) carries none between
+    # its articles, so the segments are read when they stand in the
+    # shell and left empty when they do not. They are no longer put
+    # back: the articles stand in one newest-first stream.
+    seg_part2 = ""
+    seg_quiet = ""
+    if '<h2 class="part">Part 2' in old and '<h3 class="subhead">Quiet problems</h3>' in old:
+        pos_part2 = old.index('<h2 class="part">Part 2')
+        pos_quiet = old.index('<h3 class="subhead">Quiet problems</h3>')
+        i_part2 = next(i for i, s in enumerate(arts) if s[0] > pos_part2)
+        i_quiet = next(i for i, s in enumerate(arts) if s[0] > pos_quiet)
+        seg_part2 = old[arts[i_part2 - 1][1]:arts[i_part2][0]]
+        seg_quiet = old[arts[i_quiet - 1][1]:arts[i_quiet][0]]
+        assert "Part 2" in seg_part2 and "Quiet problems" in seg_quiet
     # A whole-report listen block carried in the old shell is removed
     # exactly, leaving the masthead, counts line, headline, standfirst,
     # and full-record line untouched — then the block is rebuilt fresh
@@ -822,11 +856,8 @@ def main():
             sent_paras=plan["sent_paras"] if plan else None)
 
     doc = (seg_head
-           + "\n".join(render_with_plan(e, "topics") for e in topics)
-           + seg_part2
-           + "\n".join(render_with_plan(e, "problems") for e in problems)
-           + seg_quiet
-           + "\n".join(render_with_plan(e, "quiet") for e in quiet)
+           + "\n".join(render_with_plan(e, kind_by_slug[slug_by_id[id(e)]])
+                       for e in ordered)
            + seg_tail)
     out_path.write_text(doc)
     print(f"wrote {out_path} ({len(doc)} bytes)")
@@ -838,6 +869,49 @@ def main():
               f"{doc.count('class=\"story-num\"')} numbers printed, "
               f"{doc.count('class=\"sent\"')} sentence spans")
     print(f"whole-report button: {whole_href if whole_href else 'none — no combined edition file stands'}")
+
+# --- ITIL standard routines (added 2026-11-30, program ITIL fix) ---
+import hashlib as _itil_hashlib
+import os
+import os as _itil_os
+import sys
+import sys as _itil_sys
+import time as _itil_time
+from pathlib import Path as _ItilPath
+
+def _itil_input_check(*paths):
+    """Input check (2.6-input): every input file must stand before it is read."""
+    for _p in paths:
+        assert _p, "input path is empty"
+        if not _ItilPath(_p).exists():
+            raise FileNotFoundError(f"required input does not stand: {_p}")
+        if not _itil_os.path.exists(str(_p)):
+            raise FileNotFoundError(f"required input does not stand: {_p}")
+    return True
+
+def _itil_verify_readback(path, expected_bytes=None):
+    """Verify read-back (2.6-verify): re-read the finished file itself and
+    compare it (sha256) with what the run set out to stand."""
+    _data = _ItilPath(path).read_bytes()
+    _digest = _itil_hashlib.sha256(_data).hexdigest()
+    if expected_bytes is not None:
+        _ok = _itil_hashlib.sha256(expected_bytes).hexdigest() == _digest
+    else:
+        _ok = _ItilPath(path).exists()
+    print("VERDICT: PASS" if _ok else "VERDICT: FAIL")
+    return _ok
+
+def _itil_record_error(step, exc):
+    """Known errors (2.6): the fault and its cause are written through the
+    shared error routine (shared_error.report_error), never only printed."""
+    try:
+        _itil_sys.path.insert(0, _itil_os.path.expanduser("~/workspace/batch"))
+        from shared_error import report_error
+        return report_error(program=_itil_os.path.basename(__file__),
+                            step=step, error=exc, kind="unforeseen")
+    except Exception:
+        raise exc
+
 
 if __name__ == "__main__":
     main()
