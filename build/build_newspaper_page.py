@@ -5,7 +5,9 @@ report file report-on-muse-ai-communities.md.
 
 Shape: DELIVERY-SHAPE.md — masthead, counts line, the full-record PDF
 link, then Part 1 Topics and Part 2 Problems as newspaper articles in
-three columns (CSS column-width), entries newest first — one stream
+three columns laid in rows across the page (CSS grid), so the
+newest stories read 1, 2, 3 across the very top and each next row
+steps down in order (the admin's order, 2026-12-02), entries newest first — one stream
 of stories sorted by each entry's newest standing date (its Last
 updated line, else its Last activity date, else the newest dated
 source line, else its First seen date), newest at the top and older
