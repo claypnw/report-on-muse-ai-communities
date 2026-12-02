@@ -7,6 +7,10 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-02 (rerun)
+
+- No new road found in this window. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 2, 2026, 00:15 Arizona time): GitHub "amazon mcp checkout" returned only pre-window claimed roads (newest updated Nov 15, 2026); Product Hunt, Reddit and Hacker News hunt searches found none in the window; apiguru-mcp stands at version 1.1.73 (released Dec 1, 2026, before the window, data only, no checkout) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026, before the window, order history only). A blog post about Meta testing Open Catalogs and Shopify agentic checkout for Muse could not be confirmed inside the window once its timezone was applied, so it is not counted as a new road here.
+
 ## 2026-12-02
 
 - No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 1, 2026, 23:00 Arizona time): tonight's hunt searches (GitHub "amazon mcp checkout", Product Hunt "Amazon MCP", Reddit "amazon mcp checkout", Hacker News) returned only pre-window claimed roads (the newest, an open-source Amazon MCP claiming cart and checkout through browser automation, was last updated Nov 15, 2026); apiguru-mcp stands at version 1.1.73 (PyPI read in this run; released Dec 1, 2026, 06:14 Arizona time — before the window, data only, no checkout tool) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026 — before the window, order history only).
