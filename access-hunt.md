@@ -7,9 +7,17 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-02
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 1, 2026, 23:00 Arizona time): tonight's hunt searches (GitHub "amazon mcp checkout", Product Hunt "Amazon MCP", Reddit "amazon mcp checkout", Hacker News) returned only pre-window claimed roads (the newest, an open-source Amazon MCP claiming cart and checkout through browser automation, was last updated Nov 15, 2026); apiguru-mcp stands at version 1.1.73 (PyPI read in this run; released Dec 1, 2026, 06:14 Arizona time — before the window, data only, no checkout tool) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026 — before the window, order history only).
+
 ## 2026-12-01
 
 - No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Nov 30, 2026, 23:00 Arizona time): apiguru-mcp stands at version 1.1.72 (PyPI read in this run; released Nov 28, 2026 — before the window) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026 — before the window). The only in-window hunt activity was 3 comments on an out-of-window opinion video ("Mark Zuckerberg has an opportunity to turn Amazon into a middleman," r/MuseAgents, Nov 30, 2026, 21:34 Arizona time) pointing back to the reported Meta–Amazon talks — no road. In-window-adjacent evidence points the other way: a Reuters test dated Nov 30, 2026, 19:54 Arizona time (before the window) found Amazon asked Meta to exclude Muse, Target unscannable, and Ulta blocking.
+
+## 2026-12-01 (night run)
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 1, 2026, 00:10 Arizona time). Tonight's hunt searches returned only pre-window or undated material: the standing data-only road apiguru-mcp stands at version 1.1.73 on its ClawHub listing read tonight (https://clawhub.ai/apiguru-app/skills/apiguru-amazon-data — no release date shown on the listing; the early run today read 1.1.72 on PyPI, released Nov 28, 2026) — a version step on a known data road, not a new road, and data only, no cart and no checkout. The Amazon–Meta talks coverage is all dated Nov 25–30, 2026 (before the window), with no deal signed. A Dec 1, 2026 explainer on agentic websites (https://www.cosmos.studio/blog/agentic-websites) restates the standing split — Amazon's block in place as of Dec 1, Walmart's Agent Gateway open under its terms — with no new method. The Bloomberg Law report of Amazon's Perplexity suit partly surviving dismissal rests on a Monday ruling (Nov 30, 2026, before the window).
 
 ## 2026-11-30 (night run)
 

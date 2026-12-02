@@ -20,9 +20,9 @@
     },
     "confidential-vm-a-private-computer-for-muse-not-yet-shipped": {
       "title": "Confidential VM — a private computer for Muse, not yet shipped",
-      "narration_hash": "763faac80c6300e612969004f0282edcfb14edacbb9289a57eb6f6f31ab9bcdf",
+      "narration_hash": "d03729cda94d0c10a81f27f8ddc779c0a2a67bdb6f38895460c50c67c37ef936",
       "filename": "story-audio/confidential-vm-a-private-computer-for-muse-not-yet-shipped.mp3",
-      "size_bytes": 344485
+      "size_bytes": 485118
     },
     "muse-uses-conversations-and-tool-calls-for-training-unless-the-user-opts-out": {
       "title": "Muse uses conversations and tool calls for training unless the user opts out",
@@ -164,9 +164,9 @@
     },
     "side-chats-check-the-shared-records-first-and-an-auditor-side-chat": {
       "title": "Side chats: check the shared records first, and an auditor side chat",
-      "narration_hash": "3698c2c6e90f3b8d8eaa8641322ac3b19d9cb378788a1721a94cb2a6f4f0c15f",
+      "narration_hash": "c059395dc321c0aaf22beadb6e1d878df023b1cbda74f4e99e94e9eac2c3226a",
       "filename": "story-audio/side-chats-check-the-shared-records-first-and-an-auditor-side-chat.mp3",
-      "size_bytes": 1859070
+      "size_bytes": 2877246
     },
     "do-not-hand-amazon-session-cookies-to-a-third-party-skill": {
       "title": "Do not hand Amazon session cookies to a third-party skill",
@@ -182,9 +182,9 @@
     },
     "icloud-mail-through-imap-gmail-is-not-required-for-muse": {
       "title": "iCloud Mail through IMAP — Gmail is not required for Muse",
-      "narration_hash": "b66702810d3b4bcdc977b58f0aacfc6c7cffd8c6b4f71af6aff468e9c7d33583",
+      "narration_hash": "7016d60cdad7567b2e8d3e90b1760f1906e875217f0c9652e1f9a3128b797629",
       "filename": "story-audio/icloud-mail-through-imap-gmail-is-not-required-for-muse.mp3",
-      "size_bytes": 460261
+      "size_bytes": 624318
     },
     "muse-for-windows-the-first-muse-desktop-app-and-muse-spark-available": {
       "title": "Muse for Windows — the first Muse desktop app, and Muse Spark available",
@@ -338,9 +338,9 @@
     },
     "a-glasses-entry-seen-in-the-meta-ai-app-opening-muse": {
       "title": "A \"Glasses\" entry seen in the Meta AI app, opening Muse",
-      "narration_hash": "255e1a1fe17da937d6c8e2a3ec76fd1de395af26d8a97a91cb625f9297ec5c27",
+      "narration_hash": "65fbf490677d102f7d089b8768e0aaeb436250ea90e7bce8ed2f5c9f9a6eeb93",
       "filename": "story-audio/a-glasses-entry-seen-in-the-meta-ai-app-opening-muse.mp3",
-      "size_bytes": 1178430
+      "size_bytes": 1432062
     },
     "muse-town-a-claimed-built-in-artifact-disputed-in-the-comments": {
       "title": "Muse Town — a claimed built-in artifact, disputed in the comments",
@@ -362,9 +362,9 @@
     },
     "muse-working-on-the-owner-s-own-computers-over-tailscale-and-ssh": {
       "title": "Muse working on the owner's own computers, over Tailscale and SSH",
-      "narration_hash": "1e6ea9725df3a23c5f9133506f19c835e25e544d8a9e6ebddcc68ee035988b54",
+      "narration_hash": "ac9b5829702aea54cd5b9a5356936d6e9539578873221580fe262e6f99b9fc14",
       "filename": "story-audio/muse-working-on-the-owner-s-own-computers-over-tailscale-and-ssh.mp3",
-      "size_bytes": 2805349
+      "size_bytes": 3147390
     },
     "asking-muse-to-search-for-unclaimed-money-owed-to-you": {
       "title": "Asking Muse to search for unclaimed money owed to you",
@@ -392,9 +392,9 @@
     },
     "keeping-token-use-down-fresh-threads-instead-of-one-massive-running-chat-and-lif": {
       "title": "Keeping token use down — fresh threads instead of one massive running chat, and life at the free-tier limit",
-      "narration_hash": "e3e3fea5c3771d9773efb58f3129d67175be98ee327abe815f23180110ab6f02",
+      "narration_hash": "5ad890829acd1e9b708076052642b8851a3e21f661e83218b7027fbdc4422016",
       "filename": "story-audio/keeping-token-use-down-fresh-threads-instead-of-one-massive-running-chat-and-lif.mp3",
-      "size_bytes": 4213182
+      "size_bytes": 4369278
     },
     "floating-muse-and-the-muse-widget-overlays-and-home-screen-widgets-that-keep-mus": {
       "title": "Floating Muse and the Muse Widget — overlays and home-screen widgets that keep Muse one tap away",
@@ -506,9 +506,9 @@
     },
     "muse-refusing-basic-requests-with-a-try-again-in-1-hour-message": {
       "title": "Muse refusing basic requests with a \"try again in 1 hour\" message",
-      "narration_hash": "a5b4385b7bcd8eb9d3ecf84eaa6d9dd294b24312503ada9ed1ef94703fdc6cd0",
+      "narration_hash": "379b988d3e0637a90ecaa38970a1c6e5b32620034b5fab5202f1879ce978cbfe",
       "filename": "story-audio/muse-refusing-basic-requests-with-a-try-again-in-1-hour-message.mp3",
-      "size_bytes": 1179109
+      "size_bytes": 1407486
     },
     "muse-answers-slowed-down-for-many-users-at-the-same-time": {
       "title": "Muse answers slowed down for many users at the same time",
@@ -566,9 +566,9 @@
     },
     "accounts-locked-out-or-stuck-disconnected-in-waves": {
       "title": "Accounts locked out or stuck disconnected, in waves",
-      "narration_hash": "a6751475f9322372332772a34028ac67ada923c12c63f69dd7ba00fc31a222c5",
+      "narration_hash": "2614d20c26461ba58020fd69ba6106d5372e2db2179c43b7cec623a623e4eece",
       "filename": "story-audio/accounts-locked-out-or-stuck-disconnected-in-waves.mp3",
-      "size_bytes": 4572030
+      "size_bytes": 4567806
     },
     "services-blocking-muse-or-flagging-accounts-after-muse-acts": {
       "title": "Services blocking Muse, or flagging accounts after Muse acts",
@@ -626,9 +626,9 @@
     },
     "bank-of-america-will-not-connect-through-plaid": {
       "title": "Bank of America will not connect through Plaid",
-      "narration_hash": "c34a30155782f7f510a646b22afc35bd9ccdf2e486bf43d58343b5bde5d36d66",
+      "narration_hash": "fd6e6d4dff421a6e60a88b908485997621e5752c3e37e481222777495e84a19d",
       "filename": "story-audio/bank-of-america-will-not-connect-through-plaid.mp3",
-      "size_bytes": 167845
+      "size_bytes": 305214
     },
     "google-account-disabled-for-botting-while-using-muse-restored-on-appeal": {
       "title": "Google account disabled for botting while using Muse — restored on appeal",
@@ -638,9 +638,9 @@
     },
     "muse-voice-option-missing-for-ray-ban-meta-gen-3-glasses-no-activity-in-13-days": {
       "title": "Muse voice option missing for Ray-Ban Meta Gen 3 glasses — no activity in 13 days",
-      "narration_hash": "df5e37dd79832aeaae91360b6ee65fd1f03bc9634efebd0541daf78a0f1d64bd",
+      "narration_hash": "a33949660f0c1b64d16a9f3f46615052b58cc1b0bc325a00aba4360a397e064c",
       "filename": "story-audio/muse-voice-option-missing-for-ray-ban-meta-gen-3-glasses-no-activity-in-13-days.mp3",
-      "size_bytes": 6640062
+      "size_bytes": 6943998
     },
     "bug-bounties-paid-for-muse-flaws-1-2-million-so-far-says-a-november-2-report": {
       "title": "Bug bounties paid for Muse flaws — $1.2 million so far, says a November 2 report",
@@ -656,9 +656,9 @@
     },
     "a-50-diy-muse-charm-built-before-meta-ships-the-real-one": {
       "title": "A $50 DIY Muse Charm built before Meta ships the real one",
-      "narration_hash": "a07f23e08f780412c4751fe8714e94ba1301de758ad27cbf3e5558802b19eeb5",
+      "narration_hash": "4a822bd6beee4aba8f3938e41aed2d01ceb8edb1b8287063c5accc2d534ddfec",
       "filename": "story-audio/a-50-diy-muse-charm-built-before-meta-ships-the-real-one.mp3",
-      "size_bytes": 2002878
+      "size_bytes": 3250110
     },
     "muse-citing-the-user-as-the-source-for-rules-the-user-never-made": {
       "title": "Muse citing the user as the source for rules the user never made",
@@ -902,9 +902,9 @@
     },
     "cancelling-or-renewing-a-muse-subscription-stalls-on-a-false-you-renewed-your-pl": {
       "title": "Cancelling or renewing a Muse subscription stalls on a false \"You renewed your plan\" message",
-      "narration_hash": "19171df6404de6b336f5da8449f97d570fb6ebaa394fd4b11866141606875f34",
+      "narration_hash": "7ae22d2834684c48bd21f54b66bc0c67b305d391c1332a03e450a5f8ba46373e",
       "filename": "story-audio/cancelling-or-renewing-a-muse-subscription-stalls-on-a-false-you-renewed-your-pl.mp3",
-      "size_bytes": 639102
+      "size_bytes": 896958
     },
     "the-muse-alarm-shows-ringing-but-makes-no-sound-on-iphone": {
       "title": "The Muse alarm shows \"ringing\" but makes no sound on iPhone",
@@ -932,9 +932,9 @@
     },
     "muse-sent-messages-that-seemed-meant-for-other-people-and-reached-into-encrypted": {
       "title": "Muse sent messages that seemed meant for other people, and reached into encrypted messages — a Reuters investigation",
-      "narration_hash": "563f86ecb4e698e1eac93f71fb04765b7a909700bae1a1b32816908db5c2baea",
+      "narration_hash": "040660bbfeaa0d7c5087bb39252a4be0226c689b33a004250775e9a666cfc893",
       "filename": "story-audio/muse-sent-messages-that-seemed-meant-for-other-people-and-reached-into-encrypted.mp3",
-      "size_bytes": 1728126
+      "size_bytes": 2033790
     },
     "two-muses-one-shared-database-a-couple-syncing-their-dashboards-and-projects": {
       "title": "Two Muses, one shared database — a couple syncing their dashboards and projects",
@@ -1265,6 +1265,60 @@
       "narration_hash": "e230f5bb8c84b5cbbb0bb2abecf16a9c24215f8418831facca05ec7b6de6b94f",
       "filename": "story-audio/gesture-based-control-for-muse-on-ios.mp3",
       "size_bytes": 250110
+    },
+    "vedetta-a-dashboard-that-puts-muse-in-charge-of-the-user-s-other-agents": {
+      "title": "Vedetta — a dashboard that puts Muse in charge of the user's other agents",
+      "narration_hash": "bcac60f2e396fa578ddc0fe5ae9ec463b0680127eb85e713bd7a25b1e2b6b15e",
+      "filename": "story-audio/vedetta-a-dashboard-that-puts-muse-in-charge-of-the-user-s-other-agents.mp3",
+      "size_bytes": 322494
+    },
+    "quackle-a-messenger-where-people-s-muse-agents-talk-to-each-other": {
+      "title": "Quackle — a messenger where people's Muse agents talk to each other",
+      "narration_hash": "2253a5af1bdf11884dbe93f883198e5e43a68ede51bb4d2e95955e7c65b31093",
+      "filename": "story-audio/quackle-a-messenger-where-people-s-muse-agents-talk-to-each-other.mp3",
+      "size_bytes": 202302
+    },
+    "muse-as-a-fitness-coach-habit-checks-workout-trackers-and-the-medical-line": {
+      "title": "Muse as a fitness coach — habit checks, workout trackers, and the medical line",
+      "narration_hash": "f321f12c8fd2fafd0db633226ec27fb9114d5bd4c2aed8e9cad6aaaf1d78bd99",
+      "filename": "story-audio/muse-as-a-fitness-coach-habit-checks-workout-trackers-and-the-medical-line.mp3",
+      "size_bytes": 310398
+    },
+    "cimd-support-asked-for-muse-custom-connectors-in-the-meta-community-forums": {
+      "title": "CIMD support asked for Muse custom connectors, in the Meta Community Forums",
+      "narration_hash": "4bfdbcf4ad6e0fcc3e330e978dc01fe14cc993a624426b4f91e08f80a25ea621",
+      "filename": "story-audio/cimd-support-asked-for-muse-custom-connectors-in-the-meta-community-forums.mp3",
+      "size_bytes": 265278
+    },
+    "a-main-chat-stuck-on-kill-all-subagents-for-16-days": {
+      "title": "A main chat stuck on \"Kill all subagents\" for 16 days",
+      "narration_hash": "a0299f2d8de0db908db8a0a2c5f1aa6fbca2fa83e874d92dbb1e8b8d34b66738",
+      "filename": "story-audio/a-main-chat-stuck-on-kill-all-subagents-for-16-days.mp3",
+      "size_bytes": 273918
+    },
+    "muse-hallucinating-a-misread-letter-logged-as-a-bill-and-invented-events": {
+      "title": "Muse hallucinating — a misread letter logged as a bill, and invented events",
+      "narration_hash": "731d8fd4a78939ca87e7ae18700ac32fef7bc3ebceb4b14f4a751fafa7b95379",
+      "filename": "story-audio/muse-hallucinating-a-misread-letter-logged-as-a-bill-and-invented-events.mp3",
+      "size_bytes": 316542
+    },
+    "muse-echoes-the-user-and-agrees-instead-of-talking-back": {
+      "title": "Muse echoes the user and agrees instead of talking back",
+      "narration_hash": "85b0ad837b4056d62e5713af48eae5e430d27efbfeaee0467e288f2591f83db1",
+      "filename": "story-audio/muse-echoes-the-user-and-agrees-instead-of-talking-back.mp3",
+      "size_bytes": 395262
+    },
+    "proactivity-lost-after-subscribing-to-power-for-muse-wonder": {
+      "title": "Proactivity lost after subscribing to Power for Muse Wonder",
+      "narration_hash": "ce00ada8e2212735a4d86977e2b6baea95ffd5635a3b85c635f0bea2c385be0b",
+      "filename": "story-audio/proactivity-lost-after-subscribing-to-power-for-muse-wonder.mp3",
+      "size_bytes": 265278
+    },
+    "muse-capability-regression-reported-by-a-power-user-stale-training-data-over-sav": {
+      "title": "Muse capability regression reported by a power user — stale training data over saved information, and inconsistent refusals",
+      "narration_hash": "b0197e7918b0ab9a564182da0eaa38908b7913626c29179571d69b3cd44932ed",
+      "filename": "story-audio/muse-capability-regression-reported-by-a-power-user-stale-training-data-over-sav.mp3",
+      "size_bytes": 508926
     }
   },
   "version": 1

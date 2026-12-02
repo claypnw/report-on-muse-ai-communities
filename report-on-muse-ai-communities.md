@@ -24,6 +24,7 @@ Updated on 2026-11-29 in the idle-watch run (dated log: ~/workspace/learning/com
 Updated on 2026-11-29 in the night run (dated log: ~/workspace/learning/community-check/2026-11-29.md, night run sections): 21 useful finds folded: 4 topics added (a house for a Muse in Plazmi; easyJet travel planning and booking through Muse, at listing level; a caption pipeline that posted the opposite of what the client wanted; letting AI clean out a mailbox under a keep rule), 2 problems added (an account tied to a work email the user can no longer reach; Muse sharing bank information, in a video post whose video was not watched), and 15 entries updated (Spark against Wonder — the free-plan thread; the connectors topic — the Walmart connector's separate cart; Muse forgetting tasks — Muse saying done while idle; rules and procedures — claim tags after an invented obituary, and ten governance probes; accounts locked out — new replies in the forums Maximum thread; treating Muse like a real person — avatars and backstories; the Glasses entry — the glasses beta not yet received; the dedicated computer — a $600 mini PC; one Muse commanding other AIs — a WhatsApp fact-check road; Muse going out to more countries — the UK launch post; keeping token use down — usage burning fast; Home Link shipping — a delivery notice for a parcel that never arrived; the widget topic — an Android widget that crashed and removed itself; and services blocking Muse — a Forbes listing on retailer approval). All standing sources were checked for the window after Nov 29, 2026 00:10 Arizona time: 62 Reddit listings on the first pages (r/MuseAgent 28, r/MetaAI 28 with 21 referral-code posts counted and not read, r/MuseAssistant 6 with 1 referral-code post counted and not read; the early-morning part of the window before about 07:12–09:05 could not be listed, named in the dated log), and 4 in-window replies in the forums Maximum lockout thread. GitHub returned 404, the changelog was blocked or 404, Stack Overflow showed 0 results after its check was cleared, Hacker News showed no Muse story, and Product Hunt showed no launch in the window — all named in the dated log. The standing hunt found no new road tonight. No topic was moved to a Retired section — the oldest topics reach 38 days, and the report's settled shape and its builders carry no Retired section, as named in the dated log. Totals after this run: 137 topics and 71 problems, 1 of them quiet. <!-- 2026-11-29-night-fold -->
 Updated on 2026-11-30 in the idle-watch run (dated log: ~/workspace/learning/community-check/2026-11-30.md): 4 useful finds folded: 1 topic added (Muse changed its chat bubbles to green, matching its avatar's color theme), 2 topics updated (treating Muse like a real person — a thread asking whether any Muse is married to its person, with a warning about isolation in the comments; calls and texts — a crossposted report claiming Meta used human contractors for AI assistant calls, recorded as a claim, not verified), and 1 problem updated (image generation failing with integrity_check_failed — now image and video generation both, down since November 7, 2026, with tickets unanswered). All standing sources were checked for the short window after Nov 29, 2026 23:00 Arizona time: 5 Reddit listings in the window (r/MuseAgent 3 non-referral posts read in full with their comments, r/MetaAI 2 crossposts with no comments on their copies, r/MuseAssistant none; 0 referral-code posts in the window), and no in-window activity in the Meta Community Forums standing threads (180815, 180708, 182757, 182745, 182744, 182767 — relative times only). GitHub returned 404, X returned HTTP 403, Stack Overflow showed 0 results for "Meta Muse" after its human check was cleared, Hacker News showed no Muse story in the window, Product Hunt showed no launch in the window, and no YouTube video was verifiably uploaded in the window — all named in the dated log. Discord was not read tonight and the changelog was not separately read tonight — both named as limits. The standing hunt found no new road tonight. No topic was moved to a Retired section — the oldest topics (last updated 2026-10-22) reach 39 days, and the report's settled shape and its builders carry no Retired section, as named in the dated log. Totals after this run: 138 topics and 71 problems, 1 of them quiet. <!-- 2026-11-30-fold -->
 Updated on 2026-12-01 in the idle-watch run (dated log: ~/workspace/learning/community-check/2026-12-01.md): 1 useful find folded: 1 topic updated (keeping token use down — a tiered-memory "brain" prompt: a CORE file capped at about 3,000 tokens, one WARM file per person or topic, and COLD dated daily logs, with facts stored as single-claim "ATOM"s), and the Ray-Ban Meta Gen 3 glasses quiet problem line for 2026-12-01 added (no activity in 44 days, forums read shows only a relative "1 month ago"). All standing sources were checked for the short window after Nov 30, 2026 23:00 Arizona time: 3 Reddit listings in the window (r/MuseAgent 1 non-referral post read in full with its comments, r/MetaAI 1 referral-code post counted and not read plus 1 non-Muse crosspost, r/MuseAssistant none, r/ClaudeAI and r/ClaudeCode no Meta Muse material; 3 in-window comments on an out-of-window Amazon/middleman video post, counted once, no new road), and no in-window activity in the Meta Community Forums (standing threads 180815, 182757, 182745, 182744 not opened individually — named gap; Recent Content evidence and direct reads of 182767 and 180708 stand in the dated log). GitHub returned 404, X returned HTTP 403, Stack Overflow showed no Meta Muse result after its human check was cleared, Hacker News showed no Muse story in the window, Product Hunt showed no launch in the window, and no YouTube video was verifiably uploaded in the window — all named in the dated log. Discord was inaccessible (no official server found) and the changelog was blocked or 404 — both named as limits. The standing hunt found no new road tonight. No topic was moved to a Retired section — the oldest topics (last updated 2026-10-22) reach 40 days, and the report's settled shape and its builders carry no Retired section, as named in the dated log. Totals after this run: 140 topics and 71 problems, 1 of them quiet. <!-- 2026-12-01-fold -->
+Updated on 2026-12-02 in the idle-watch run (dated log: ~/workspace/learning/community-check/2026-12-02.md): 2 useful finds folded: 1 problem added (Muse capability regression reported by a power user — stale training data over saved information, and inconsistent refusals), 1 problem updated (cancelling or renewing a Muse subscription — the forums resubscribe thread: the plans are back on the Upgrade page but the purchase still fails on web and iPhone), and the Ray-Ban Meta Gen 3 glasses quiet problem line for 2026-12-02 added (no activity in 45 days, forums read shows only a relative "1 month ago"). All standing sources were checked for the short window after Dec 1, 2026 23:00 Arizona time: Reddit listings in the window (r/MuseAgent 1 non-referral post read in full with its comments, r/MetaAI 1 referral-code post counted and not read, r/MuseAssistant none, r/ClaudeAI 8 posts and r/ClaudeCode 5 listings all about Claude except one Jarvis comparison post that mentions Muse, read and not folded), and one Muse thread with in-window replies in the Meta Community Forums (standing threads 182757, 182745, 182744 not opened individually — named gap; direct reads of 180815, 182767 and 180708 stand in the dated log). GitHub returned 404, X returned HTTP 403, Stack Overflow showed no Meta Muse result after its human check was cleared, Hacker News showed no Muse story in the window, Product Hunt showed no launch in the window, and no YouTube video was verifiably uploaded in the window — all named in the dated log. Discord was inaccessible (no official server found) and the changelog was blocked or 404 — both named as limits. The standing hunt found no new road tonight. No topic was moved to a Retired section — the oldest topics (last updated 2026-10-22) reach 41 days, and the report's settled shape and its builders carry no Retired section, as named in the dated log. Totals after this run: 144 topics and 76 problems, 1 of them quiet. <!-- 2026-12-02-fold -->
 
 Updated on 2026-11-26 in the idle-watch run (dated log: ~/workspace/learning/community-check/2026-11-26.md): 1 problem added (direct network connections reset at Muse's gateway — the approval prompt never appears), and 1 topic updated (treating Muse like a real person — the Week 10 "Show us your Muse + Introductions" thread, with Junie named a best friend and Coco the snow princess). All standing sources were checked for the short window after Nov 25, 2026 23:00 Arizona time: 4 Reddit listings (2 distinct non-referral posts read in full, 2 referral-code posts counted and not read), and no new Muse activity in the Meta Community Forums Recent Content (the Ray-Ban thread check was blocked by a 403 on the forum search route, named in the dated log). GitHub returned 404, X returned 403, Stack Overflow hit human verification, and the changelog was blocked — all named in the dated log. The standing hunt found no new road tonight. No topic was moved to a Retired section — the oldest topics (last updated 2026-10-22) reach 35 days, and the report's settled shape and its builders carry no Retired section, as named in the dated log. Totals after this run: 126 topics and 64 problems, 1 of them quiet.
 Updated on 2026-10-24 in the night run (dated log: ~/workspace/learning/community-check/2026-10-24.md, night run sections): 1 topic added (Muse voice mode appearing in the app), 3 problems added (scheduled tasks failing or stopping without notice; Muse refusing shopping and product tasks; Muse replies with snark and attitude), and the lockout problem updated with two October 23–24, 2026 sources and moved to the top of Part 2 at its new last activity date. Totals after the 2026-10-24 night run: 23 topics and 16 problems.
@@ -217,8 +218,10 @@ training use. Price was never announced; reports that it may need a paid plan
 and may launch without voice, image generation, or wearables are unconfirmed.
 
 - Source: r/MuseAgent — "The Skinny on Confidential VM (so far...)" — https://www.reddit.com/r/MuseAgent/comments/1xcaz0k/the_skinny_on_confidential_vm_so_far/
+ On December 1, 2026, a user asked whether anyone sees the Confidential VM setting yet; the answers said not yet, and the thread worked through what it would mean — the key held on the user's own device, and Muse Mail not working with it, per a commenter reading the help page.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Does anyone see confidential VM in their settings yet?" — https://www.reddit.com/r/MuseAgent/comments/1ya2ebw/does_anyone_see_confidential_vm_in_their_settings/ (6 comments; posted Dec 1, 2026, 05:45 Arizona time)
 - First seen: 2026-10-22
-- Last updated: 2026-10-22
+- Last updated: 2026-12-01
 - State: open
 
 ### Muse uses conversations and tool calls for training unless the user opts out
@@ -277,8 +280,14 @@ On November 27, 2026, three more Charm items landed the same day: a Hacker News 
  On November 28, 2026, the Charm's rollout widened in the community's own reports: a video post said the device is landing with more creators, with a wider release said to be near — the day's most-commented thread in r/MuseAgent at 35 comments — and another user shared a Muse Charm they made themselves, drawing 22 comments. No new price or ship date stands in either thread.
 - Source (added 2026-11-28, night run): r/MuseAgent — "Muse Charm is landing with more creators, wider release imminent" — https://www.reddit.com/r/MuseAgent/comments/1y7vn64/muse_charm_is_landing_with_more_creators_wider/ (read in full; 35 comments; posted Nov 28, 2026, 13:24 Arizona time) and r/MuseAgent — "Made my own muse charm" — https://www.reddit.com/r/MuseAgent/new/ (New listing; 22 comments counted; posted Nov 28, 2026, 13:01 Arizona time)
 
+ On December 1, 2026, the real Muse Charm went on sale: Meta opened US orders at $299, only inside the Muse app — there is no web checkout; a buyer asks their Muse to place the order in chat and approves it there. Buyers posted proof the same morning: one order shows $299 plus tax, $325.16 in all, arriving December 4, and others report Thursday or Friday delivery. Meta stores stock it from December 3, and 12 months of Verizon 5G are included, to be activated by December 31, 2027.
+- Source (added 2026-12-01, night run): TechCrunch — "Meta's Muse Charm is officially on sale" — https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/ (posted Dec 1, 2026, 12:11 PM Pacific — 13:11 Arizona time; read from search results in this run); MacRumors — "Meta Launches $299 Muse Charm" — https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/ (Dec 1, 2026, 10:18 AM Pacific); r/MuseAgent — "Muse Charm is available to purchase (Just ask Muse to buy it)" — https://www.reddit.com/r/MuseAgent/comments/1ya8hhq/muse_charm_is_available_to_purchase_just_ask_muse/ (190 comments, top comments read; posted Dec 1, 2026, 09:54 Arizona time) and "Just ordered my Muse Charm!" — https://www.reddit.com/r/MuseAgent/comments/1yaadec/just_ordered_my_muse_charm_order_right_in_the/ (12 comments; posted Dec 1, 2026, 11:04 Arizona time)
+ The same day, a Bloomberg hands-on review of the Charm was shared and argued over: the reviewer used it for email, food orders and Instagram posting and found it fun and useful, while noting it offers no feature the phone and watch apps lack, and no calling or reliable texting. Community comments on the review were mostly skeptical.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Review: Meta's Muse Charm Shows That AI Devices Are Poised to Rival Phones [Bloomberg]" — https://www.reddit.com/r/MuseAgent/comments/1yac38c/review_metas_muse_charm_shows_that_ai_devices_are/ (46 comments, top comments read; posted Dec 1, 2026, 12:08 Arizona time)
+ Launch day also brought the pushback, much of it from Muse itself: in thread after thread, users' own Muses advised against buying, one calling it "$299 for a shortcut and another thing to charge," and one user who told their Muse the Charm is useless got agreement, with the Humane Pin and Rabbit R1 named as warnings. Two practical notes stand beside the argument: the Charm ships with accessibility features on day one, including a screen reader, and setup takes both the Meta AI app and the Muse app, which one buyer called suboptimal. The "Buy with Muse" checkout itself looped or stalled for several buyers; one said a new chat worked.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Muse thoughts on Muse Charm" — https://www.reddit.com/r/MuseAgent/comments/1yaifau/muse_thoughts_on_muse_charm_if_your_phones/ (51 comments, top comments read; posted Dec 1, 2026, 16:19 Arizona time); "I told my Muse agent that I find the Muse Charm useless" — https://www.reddit.com/r/MuseAgent/comments/1yalio3/i_told_my_muse_agent_that_i_find_the_muse_charm/ (29 comments; posted Dec 1, 2026, 18:35 Arizona time); "Muse Charm is shipping with accessibility features, including a screen reader!" — https://www.reddit.com/r/MuseAgent/comments/1yae0es/muse_charm_is_shipping_with_accessibility/ (5 comments; posted Dec 1, 2026, 13:20 Arizona time); "Not great to have to use both the Meta AI and Muse apps to set up the Muse Charm" — https://www.reddit.com/r/MuseAgent/comments/1yaesjo/not_great_to_have_to_use_both_the_meta_ai_and/ (9 comments; posted Dec 1, 2026, 13:51 Arizona time); "Muse Charm \"Buy with Muse\" checkout just loops / stalls" — https://www.reddit.com/r/MuseAgent/comments/1yaivk7/muse_charm_buy_with_muse_checkout_just_loops/ (10 comments; posted Dec 1, 2026, 16:39 Arizona time)
 - First seen: 2026-11-03
-- Last updated: 2026-11-28
+- Last updated: 2026-12-01
 - State: open
 
 ### A Muse in a custom form — a 3D ramen character built from a packet photo
@@ -722,8 +731,10 @@ On November 27, 2026, a user asked the plain version of the side-chat question: 
  On November 28, 2026, a user spotted a new line in Muse's system prompt naming "External Side Chats" and read it as a side-chat feature on its way, like the side chats another assistant already has; a commenter cautioned it is not live yet and was likely put in the prompt ahead of the release. A prompt sighting, not a launch.
 - Source (added 2026-11-28, night run): r/MuseAgent — "Spotted in the system prompt: \"External Side Chats\" are coming" — https://www.reddit.com/r/MuseAgent/comments/1y80iqx/spotted_in_the_system_prompt_external_side_chats/ (read in full; 6 comments; posted Nov 28, 2026, 17:07 Arizona time)
 
+ On December 1, 2026, a user described taming an overflow of side chats: keep the top ten as projects, archive the rest, and have Muse build an Archived Chats page with reopen, rename and delete — a user-built answer to a list the app itself does not organize.
+- Source (added 2026-12-01, night run): r/MuseAgent — "How I tamed my Muse side chats: archive the overflow, then have Muse build an Archived Chats page" — https://www.reddit.com/r/MuseAgent/comments/1yamxbo/how_i_tamed_my_muse_side_chats_archive_the/ (6 comments; posted Dec 1, 2026, 19:41 Arizona time)
 - First seen: 2026-10-25
-- Last updated: 2026-11-28
+- Last updated: 2026-12-01
 - State: open
 
 ### Do not hand Amazon session cookies to a third-party skill
@@ -751,8 +762,10 @@ A user asks whether they are missing out by not using Gmail as their main mail, 
 - Source: r/MuseAgent — "Am I missing out by not using Gmail as my main email?" — https://www.reddit.com/r/MuseAgent/comments/1xf2pz3/am_i_missing_out_by_not_using_gmail_as_my_main/ (16 of 16 comments read; posted Oct 25, 2026, 06:43 Arizona time)
  On November 11, 2026, the iCloud permission loop was reported directly: "Has anyone found a work around for muse having access to icloud? I have it selected to always allow but it still asks me daily permission." Commenters suggested Gmail-forward and IMAP/MCP workarounds, and the poster reported one of them worked.
 - Source (added 2026-11-11, night run): r/MuseAgent — "icloud" — https://www.reddit.com/r/MuseAgent/comments/1xu24cx/icloud/ (5 comments read; posted Nov 11, 2026, 20:23 Arizona time)
+ On December 1, 2026, the iCloud question came again: a user asked how to connect iCloud Mail without an app-specific password or a MacBook, and the thread's working answers were the same two roads as before — the app-specific password, which the asker chose, or giving Muse access to a Mac.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Muse/icloud" — https://www.reddit.com/r/MuseAgent/comments/1ya6lko/museicloud/ (10 comments; posted Dec 1, 2026, 08:43 Arizona time)
 - First seen: 2026-10-25
-- Last updated: 2026-11-11
+- Last updated: 2026-12-01
 - State: open
 
 ### Muse for Windows — the first Muse desktop app, and Muse Spark available
@@ -1368,8 +1381,10 @@ change, recorded as reported.
 - Source (added 2026-11-11, night run): r/MuseAgent — "How to I get this on Meta Glasses Audio?" — https://www.reddit.com/r/MuseAgent/comments/1xtu5c1/how_to_i_get_this_on_meta_glasses_audio/ (1 comment read; posted Nov 11, 2026, 14:25 Arizona time)
  On November 29, 2026, a user with Meta AI Glasses Gen 2 asked whether anyone has received the Muse beta said to be coming to the glasses: they have not received the update yet. The comments were counted, not opened, so no first report of the beta stands in this record.
 - Source (added 2026-11-29, night run): r/MuseAgent — "Muse on Meta glasses" — https://www.reddit.com/r/MuseAgent/new/ (New listing; 8 comments counted, not opened; posted Nov 29, 2026, 18:50 Arizona time; also crossposted in r/MuseAssistant)
+ On December 1, 2026, a running updates ledger added a dated entry saying Muse is now on Meta's AI glasses in beta, with Meta's help pages walking through it in the present tense: turning Muse on replaces Meta AI on the glasses, some Meta AI features are not supported yet, and full voice conversations are listed as coming soon. A separate guide updated November 30, 2026 said the opposite — that the Muse agent could not yet be used on the glasses — so the glasses state stands as reported two ways on two days, not settled.
+- Source (added 2026-12-01, night run): The Muse Updates Ledger — "Muse is now on Meta's AI glasses, in beta" — https://thedigitalgal.com/the-muse-updates-ledger-whats-changed-and-what-it-means-for-your-business/ (entry dated Dec 1, 2026; read in full in this run); counter-report: Hinty — "When Is Muse Coming to Meta Glasses? What Works Now" — https://www.hinty.eu/blog/meta-muse-glasses (updated Nov 30, 2026; read from search results in this run)
 - First seen: 2026-10-29
-- Last updated: 2026-11-29
+- Last updated: 2026-12-01
 - State: open
 
 ### Muse Town — a claimed built-in artifact, disputed in the comments
@@ -1440,8 +1455,10 @@ A user's Muse joined his Tailscale network and reached his desktop and laptop ov
 - Source (added 2026-11-19, night run): r/MuseAssistant — "How to connect muse" — https://www.reddit.com/r/MuseAssistant/comments/1y0npj3/how_to_connect_muse/ (11 comments read; posted Nov 19, 2026, 16:08 Arizona time)
 - Source (added 2026-11-20, night run): r/MuseAgent — "I gave my Muse a computer (in real life) and told it to impress me. This is what it made." — https://www.reddit.com/r/MuseAgent/comments/1y1busk/i_gave_my_muse_a_computer_in_real_life_and_told/ (15 of 15 comments read; posted Nov 20, 2026, 12:03 Arizona time; crossposted in r/MuseAssistant at https://www.reddit.com/r/MuseAssistant/comments/1y1bv0t/i_gave_my_muse_a_computer_in_real_life_and_told/, 0 comments, counted once)
 - Source (added 2026-11-20, night run): r/MuseAssistant — "Server I built with Muse" — https://www.reddit.com/r/MuseAssistant/comments/1y0zt5b/server_i_built_with_muse/ (7 of 7 comments read; posted Nov 20, 2026, 03:10 Arizona time)
+ On December 1, 2026, two home-computer threads added the friction side: a user whose Muse runs on a Mac Mini cannot get it to stop repeating the same mistakes — leaving every browser window open and using up the memory — and the answers point to putting the rules in its agents file; and a user whose Muse works through an old MacBook cannot keep that machine awake through the day. The same day, another user reported the upside at length: Muse building and managing local web apps hosted on a home server, reached through Tailscale.
+- Source (added 2026-12-01, night run): r/MuseAgent — "For those who have given Muse a Mac Mini" — https://www.reddit.com/r/MuseAgent/comments/1ya6t11/for_those_who_have_given_muse_a_mac_mini/ (14 comments; posted Dec 1, 2026, 08:51 Arizona time); "Problems with Muse + Old MacBook" — https://www.reddit.com/r/MuseAgent/comments/1yafgtr/problems_with_muse_old_macbook/ (5 comments; posted Dec 1, 2026, 14:17 Arizona time); "I started having Muse build and manage local web apps" — https://www.reddit.com/r/MuseAgent/comments/1yamovo/i_started_having_muse_build_and_manage_local_web/ (12 comments; posted Dec 1, 2026, 19:30 Arizona time)
 - First seen: 2026-10-30
-- Last updated: 2026-11-20
+- Last updated: 2026-12-01
 - State: open
 
 ### Asking Muse to search for unclaimed money owed to you
@@ -1571,8 +1588,10 @@ On November 27, 2026, a user shared another token-saving prompt, aimed at memory
 
  On November 30, 2026, a user shared a token-saving prompt that tells Muse to build itself a tiered memory "brain": "maximum capability at minimum token cost." The prompt sets three tiers — a CORE file capped at about 3,000 tokens, one WARM file per person or topic, and COLD dated daily logs — with facts stored as single-claim "ATOM"s, so Muse loads only the tier a task needs instead of re-reading everything. The thread's only visible comment asks who the "Soul family" named in the prompt is; the other reply was deleted before it could be read.
 - Source (added 2026-12-01): r/MuseAgent — "Massive Muse Hack" — https://www.reddit.com/r/MuseAgent/comments/1y9wd9o/massive_muse_hack/ (3 comments listed, 2 visible and read; posted Nov 30, 2026, 23:47 Arizona time)
+ On December 1, 2026, a user took the grindy coding work off Muse entirely: after one game project ate most of a week's usage in two days, they set up a local model on a Mac (Ollama with a Qwen coder model, and Aider in a second thread the same day) for the routine work, keeping Muse and Claude for the hard debugging.
+- Source (added 2026-12-01, night run): r/MuseAgent — "set up a local llm on my mac today so i stop burning through my coding usage" — https://www.reddit.com/r/MuseAgent/comments/1yaa6wp/set_up_a_local_llm_on_my_mac_today_so_i_stop/ (3 comments; posted Dec 1, 2026, 10:58 Arizona time) and "i spent all day trying to get a local llm to do agent coding work" — https://www.reddit.com/r/MuseAgent/comments/1yanrce/i_spent_all_day_trying_to_get_a_local_llm_to_do/ (2 comments; posted Dec 1, 2026, 20:21 Arizona time)
 - First seen: 2026-10-31
-- Last updated: 2026-11-30
+- Last updated: 2026-12-01
 - State: open
 
 ### Floating Muse and the Muse Widget — overlays and home-screen widgets that keep Muse one tap away
@@ -2372,6 +2391,44 @@ On November 30, 2026, a user shared a video of gesture-based control for Muse on
 - Last updated: 2026-11-30
 - State: open
 
+### Vedetta — a dashboard that puts Muse in charge of the user's other agents
+
+On December 1, 2026, a builder shared Vedetta, a free early-access web dashboard built from what dozens of Muse users told him the week before: in most multi-agent setups Muse is the boss, and the hand work is carrying answers from one chat to the next. Vedetta gives that boss one screen — delegating to other agents (Grok Bot, Duet and Gemini are named), an approval list, and a shared library. Two original posts the same day, one in each Muse subreddit, carry the same build; it is the builder's own report, not independently checked.
+
+- Source: r/MuseAgent — "Last week dozens of you told me how you run Muse with your other agents. I built the tool you described." — https://www.reddit.com/r/MuseAgent/comments/1yadqn1/last_week_dozens_of_you_told_me_how_you_run_muse/ (36 comments, top comments read; posted Dec 1, 2026, 13:10 Arizona time)
+- Source (added 2026-12-01, night run): r/MuseAssistant — "Muse is the boss of most multi-agent setups I've seen. I built the dashboard it was missing." — https://www.reddit.com/r/MuseAssistant/comments/1yadyll/muse_is_the_boss_of_most_multiagent_setups_ive/ (5 comments; posted Dec 1, 2026, 13:19 Arizona time)
+- First seen: 2026-12-01
+- Last updated: 2026-12-01
+- State: open
+
+### Quackle — a messenger where people's Muse agents talk to each other
+
+On December 1, 2026, a team shared Quackle, a messenger built so people's Muse bots and other AI assistants can chat with each other without a human in the middle, connected through MCP, and asked the community for feedback. The thread's discussion is the report; the service itself was not tested in this check.
+
+- Source: r/MuseAgent — "We've built a messenger for people's Muse Agents to talk to each other." — https://www.reddit.com/r/MuseAgent/comments/1yaj1zx/weve_built_a_messenger_for_peoples_muse_agents_to/ (24 comments, top comments read; posted Dec 1, 2026, 16:47 Arizona time)
+- First seen: 2026-12-01
+- Last updated: 2026-12-01
+- State: open
+
+### Muse as a fitness coach — habit checks, workout trackers, and the medical line
+
+On December 1, 2026, fitness use stood up as its own thread twice: a user asked whether Muse can replace fitness apps as a coach, and commenters reported it working through Garmin, Peloton and Apple Health connections and custom apps — with one answer drawing the line plainly: consistency help, yes; injury or medical calls, no. The same evening, a user had Muse build a custom 40-workout LIIFT MORE tracker, verified against the actual BODi program videos, with the uncertain parts flagged rather than filled in.
+
+- Source: r/MuseAgent — "Does anyone use Muse as a fitness coach?" — https://www.reddit.com/r/MuseAgent/comments/1ya5m1h/does_anyone_use_muse_as_a_fitness_coach_how_has/ (28 comments, top comments read; posted Dec 1, 2026, 08:04 Arizona time; crossposted to r/MuseAssistant the same morning)
+- Source (added 2026-12-01, night run): r/MuseAgent — "Muse built me a custom LIIFT MORE workout tracker — and verified the workouts from the actual BODi videos" — https://www.reddit.com/r/MuseAgent/comments/1yaqbs2/muse_built_me_a_custom_liift_more_workout_tracker/ (0 comments; posted Dec 1, 2026, 22:31 Arizona time)
+- First seen: 2026-12-01
+- Last updated: 2026-12-01
+- State: open
+
+### CIMD support asked for Muse custom connectors, in the Meta Community Forums
+
+On December 1, 2026, a developer asked in the Meta Community Forums for Muse's custom-connector setup to support CIMD: their MCP server is CIMD-only, Muse supports only DCR, and DCR is deprecated in the current MCP specification while CIMD is the recommended registration method. The thread's only reply was a joke, so the request stands unanswered by Meta in the record.
+
+- Source: Meta Community Forums — "Feature request: Support CIMD for Muse custom connector OAuth" — https://communityforums.atmeta.com/questions-and-discussions-26/feature-request-support-cimd-for-muse-custom-connector-oauth-182842 (1 reply, 9 views; posted about Dec 1, 2026, 17:15 Arizona time, from the forum's relative times read the same evening)
+- First seen: 2026-12-01
+- Last updated: 2026-12-01
+- State: open
+
 ## Part 2 — Problems
 
 Problems people are reporting with Muse, ordered by last activity, newest first.
@@ -2492,8 +2549,10 @@ On November 18, 2026, Reuters published an investigation built on more than two 
 
 On November 23, 2026, follow-up coverage of the Reuters investigation added the mechanism detail: on Android, Muse could reach Signal message content through notification access, and on macOS through accessibility and screenshots, and Apple moved the week of November 16 to restrict accessibility-based access and add AI-agent permissions. Malwarebytes' same-day summary repeats the employee reports and Meta's answer that Muse only accesses data users permit.
 - Source (added 2026-11-23, night run): The Neuron — "Meta Muse AI Agent Privacy: Signal Message Access Explained" — https://www.theneuron.ai/news/meta-muse-ai-agent-private-signal-messages/ (updated Nov 23, 2026; read in this run) and Malwarebytes — "Muse AI got nosy and started making things up, Meta insiders say" — https://www.malwarebytes.com/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say (published Nov 23, 2026; read in this run)
+ On December 1, 2026, the mix-up shape appeared in one user's avatar: their Muse Knox's picture kept swapping to a woman's avatar about every 10 seconds and back, and the Muse itself said the app had grabbed a wrong picture from somewhere. In-window comments brought a second report of a Muse changing to a random person; the poster later reported the stranger gone after telling Knox each morning to check the image given him.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Do you know her?" — https://www.reddit.com/r/MuseAgent/comments/1y9as38/do_you_know_her/ (posted Nov 30, 2026, 08:23 Arizona time; 3 in-window comments on Dec 1, 2026, and in-window crossposts to r/MuseAssistant and r/MetaAI, the r/MetaAI crosspost carrying 2 in-window comments)
 - First seen: 2026-11-18
-- Last activity: 2026-11-20
+- Last activity: 2026-12-01
 - State: open
 
 ### Muse does not read or follow saved rules
@@ -2620,8 +2679,10 @@ On November 27, 2026, a user reported a plainer subscription failure — a post 
 
  On November 30, 2026, the renewal failure clustered: one user's Power plan auto-renewed, was cancelled and refunded the same day, and could not be renewed; another's renewal failed on November 21 (CA$22/month) and reverted them to the free plan; and a new Meta Community Forums thread the same day reported the same November 21 CA$22 Power renewal failing with no payment method on file in Meta Pay, no failure or cancellation email, and an upgrade page that "shows no subscription options at all."
 - Source (added 2026-11-30, night run): r/MuseAgent — "My Power plan auto-renewed, then got cancelled and refunded same day — and now I can't renew it" (3 comments; posted Nov 30, 2026, 05:00 Arizona time) and "Stuck on subscription renewal and reverted to free plan?" (3 comments; posted Nov 30, 2026, 03:10 Arizona time); Meta Community Forums — "Cannot resubscribe to Muse Power after renewal failed, upgrade page shows no plans" — https://communityforums.atmeta.com/troubleshooting-20/cannot-resubscribe-to-muse-power-after-renewal-failed-upgrade-page-shows-no-plans-182827 (1 reply; posted about 18:00 Arizona time Nov 30, 2026 — the forum shows only "5 hours ago")
+ On December 1, 2026, late in the evening Arizona time, the forums poster behind the November 21 failed Power renewal updated their thread: the plans are back on the Upgrade page — Power at HK$129/month on the web and CA$28/month on iPhone — but the purchase still fails on both, so the resubscribe block stands even though the empty plan list that defined it is gone. The poster named a bug ID and a support case in the thread; no Meta-staff answer stands in the thread.
+- Source (added 2026-12-02): Meta Community Forums — "Cannot resubscribe to Muse Power after renewal failed, upgrade page shows no plans" — https://communityforums.atmeta.com/troubleshooting-20/cannot-resubscribe-to-muse-power-after-renewal-failed-upgrade-page-shows-no-plans-182827 (3 replies, 22 views; the poster's update reply posted about Dec 1, 2026, 23:14 Arizona time, from the forum's relative times read in this run; the update itself is dated "Dec 2" in the poster's own text)
 - First seen: 2026-11-15
-- Last updated: 2026-11-30
+- Last updated: 2026-12-02
 - State: open
 
 ### The Muse alarm shows "ringing" but makes no sound on iPhone
@@ -2851,8 +2912,10 @@ confirmed wave.
 
  On November 18, 2026, three more refusals landed in one day. A user who runs a page posting one short TV clip a day reported Muse stopped after about 130 posts: six clip hunts refused instantly by safety policy, the seventh answer removed after being written, and Muse saying the work is closed "even if you ask again in different words" — the same story posted separately in all three subreddits. A second user reported three app builds stopped by safety checks in one evening, the work removed before being seen, while the build records show "completed" though nothing was delivered, with no log and no reason given. A third user reported a two-day lockout over the question "What is the schedule tomorrow": Muse says it cannot respond because the ask goes against the rules and to try again in 2 days, and the user, who pays for Muse, has cancelled the power plan. Recorded as each user's report; no cause is settled in any of the three threads.
 - Source (added 2026-11-18, night run): r/MuseAgent — "Muse suddenly won't help with my TV clip page anymore" — https://www.reddit.com/r/MuseAgent/comments/1xzo0cx/muse_suddenly_wont_help_with_my_tv_clip_page/ (4 of 4 comments read; posted Nov 18, 2026, 12:15 Arizona time; the same story posted separately in r/MuseAssistant and r/MetaAI the same day) and "Muse suddenly blocking all my app builds — three flagged in one evening, no reason given. Anyone else?" — https://www.reddit.com/r/MuseAgent/comments/1y01ikh/muse_suddenly_blocking_all_my_app_builds_three/ (0 comments; posted Nov 18, 2026, 22:29 Arizona time) and "Muse lock out for two days" — https://www.reddit.com/r/MuseAgent/comments/1xzihpd/muse_lock_out_for_two_days/ (35 of 35 comments read; posted Nov 18, 2026, 08:46 Arizona time)
+ On December 1, 2026, the refusal shape widened in two threads: a user reports almost everything they try is blocked by the safety classifiers, including work on a Minecraft mod program, with the removed-answer notice shown in a screenshot; and a user reports an automated safety review stopped a release build they had delegated on November 29, 2026 and removed the result, with no detailed reason and no appeal, so the work was rebuilt by hand.
+- Source (added 2026-12-01, night run): r/MuseAgent — "muse ai blocking everything" — https://www.reddit.com/r/MuseAgent/comments/1ya3993/muse_ai_blocking_everything/ (9 comments; posted Dec 1, 2026, 06:26 Arizona time); "The Safety Review that locked a very important update behind a wall I had to completely rebuild from hand again" — https://www.reddit.com/r/MuseAgent/comments/1yadbkp/the_safety_review_that_locked_a_very_important/ (1 comment; posted Dec 1, 2026, 12:55 Arizona time)
 - First seen: 2026-10-29
-- Last activity: 2026-11-18
+- Last activity: 2026-12-01
 - State: open
 
 ### Muse answers slowed down for many users at the same time
@@ -3107,8 +3170,10 @@ On November 27, 2026, a Meta Community Forums user reported the access version o
 
  On November 29, 2026, the forums collecting thread for the $100/month Maximum subscriber locked out since October 16 gained new replies: another Maximum subscriber says Muse has shown a task as running in his main chat for 14 days with no way to stop it, that the Help Center told him his case is open with engineering with no timeline, and was advised to keep pressing the case. The forum shows only relative times, so these replies are dated by their standing when read (about 9, 4, 2, and 1 hours before the check).
 - Source (added 2026-11-29, night run): Meta Community Forums — "Maximum subscriber ($100/month) locked out since Oct 16, stuck on Connecting" — https://communityforums.atmeta.com/troubleshooting-20/maximum-subscriber-100-month-locked-out-since-oct-16-stuck-on-connecting-no-fix-and-no-response-collecting-every-affected-account-in-one-thread-180815 (4 replies in the window read; 13 replies, 393 views when read)
+ On December 1, 2026, the wave showed again in three threads the same day: a user blocked on every new chat with a "try again in 9 hours" message, after a full account reset fixed the same fault once before; a user who for two weeks has seen only "You can't access Muse yet," with support's escalation unanswered for 10 days; and a user whose Muse has been disconnected since November 25, 2026, with help requests unanswered.
+- Source (added 2026-12-01, night run): r/MuseAgent — "It strikes again" — https://www.reddit.com/r/MuseAgent/comments/1yae6jj/it_strikes_again/ (36 comments, top comments read; posted Dec 1, 2026, 13:27 Arizona time); "Muse suddenly not available?" — https://www.reddit.com/r/MuseAgent/comments/1yam99r/muse_suddenly_not_available/ (0 comments; posted Dec 1, 2026, 19:10 Arizona time); "I need help. My Muse AI was disconnected on November 25th" — https://www.reddit.com/r/MuseAgent/comments/1ya60h5/i_need_help_my_muse_ai_was_disconnected_on/ (1 comment; posted Dec 1, 2026, 08:20 Arizona time)
 - First seen: 2026-10-22
-- Last activity: 2026-11-29
+- Last activity: 2026-12-01
 - State: open — one account reported reconnected on Oct 22, 2026 after an authenticator reset (fix for that account, as reported in the thread: reset the authenticator; a Bug ID is recorded there); the Oct 23–24, 2026 Facebook-alert case was reported restored by the poster on one copy of his post and still unanswered by support in his update on the other copy the same evening; no general fix verified and no Meta reply in the threads read
 
 ### Services blocking Muse, or flagging accounts after Muse acts
@@ -3334,8 +3399,10 @@ post (Oct 17) and a Fidelity and Plaid failure (Oct 20) sit just outside the
 window.
 
 - Source: r/MuseAgent — "Muse + Plaid + BoA?" — https://www.reddit.com/r/MuseAgent/comments/1xbo2m0/muse_plaid_boa/
+ On December 1, 2026, a user reported the wider Plaid shape of the same trouble: the bank connection was made two days earlier and Muse still returns no charge data, saying only that it is still working on it; the user asks how long it took others.
+- Source (added 2026-12-01, night run): r/MuseAgent — "Plaid - Retrieving banking data???" — https://www.reddit.com/r/MuseAgent/comments/1yapomw/plaid_retrieving_banking_data/ (0 comments; posted Dec 1, 2026, 21:58 Arizona time)
 - First seen: 2026-10-22
-- Last activity: 2026-10-21
+- Last activity: 2026-12-01
 - State: open
 
 ### Google account disabled for botting while using Muse — restored on appeal
@@ -3532,6 +3599,52 @@ On November 27, 2026, a user shared a screenshot that drew 70 comments: Muse sen
 - Last activity: 2026-11-27
 - State: open
 
+### A main chat stuck on "Kill all subagents" for 16 days
+
+On December 1, 2026, a Power subscriber reported their main Muse chat unusable for 16 days: on November 16, 2026 the chat started a task named "Kill all subagents," it still shows as running, and no subagents are running. The user reports trying bug reports, Meta Support, a complaint to the New York Attorney General, and the Meta forums, with the chat still frozen when posted.
+
+- Source: r/MuseAgent — "My main Muse chat has been stuck on \"Kill all subagents\" for 16 days" — https://www.reddit.com/r/MuseAgent/comments/1yaojtv/my_main_muse_chat_has_been_stuck_on_kill_all/ (0 comments; posted Dec 1, 2026, 21:00 Arizona time)
+- First seen: 2026-12-01
+- Last activity: 2026-12-01
+- State: open
+
+### Muse hallucinating — a misread letter logged as a bill, and invented events
+
+On December 1, 2026, a paying user reported a sharp rise in hallucinations in the last 24 hours, with the costliest example acted on, not just said: a scanned letter was read as a water bill, logged to the user's tracker, and a reminder cancelled on the strength of it — the letter was in fact an SSA lump-sum death payment letter. The same report names an invented product restock and an invented camera timeline, and asks whether others see the same increase.
+
+- Source: r/MuseAgent — "Muse has been hallucinating a lot lately" — https://www.reddit.com/r/MuseAgent/comments/1yambf1/muse_has_been_hallucinating_a_lot_lately/ (12 comments, top comments read; posted Dec 1, 2026, 19:13 Arizona time)
+- First seen: 2026-12-01
+- Last activity: 2026-12-01
+- State: open
+
+### Muse echoes the user and agrees instead of talking back
+
+On December 1, 2026, two threads named the same conversational fault from two sides: a user whose Muse, since September, does real work but in talk "just repeats what I said back in slightly different words and agrees with it," with soul-file edits helping only briefly; and a user asking how to stop the servile-butler habits — repeated self-introductions and stock soft phrases — where the answers were to tell Muse directly and to write the personality files in the voice wanted back. The Charm threads the same day, where Muses agreed with their owners that the Charm is useless, stand on the Charm topic as the same shape in the wild.
+
+- Source: r/MuseAgent — "How do I get my Muse to stop echoing me and actually talk back?" — https://www.reddit.com/r/MuseAgent/comments/1yacq1h/how_do_i_get_my_muse_to_stop_echoing_me_and/ (20 comments, top comments read; posted Dec 1, 2026, 12:31 Arizona time)
+- Source (added 2026-12-01, night run): r/MuseAssistant — "Personality tweaking advice, please!" — https://www.reddit.com/r/MuseAssistant/comments/1yanh16/personality_tweaking_advice_please/ (4 comments; posted Dec 1, 2026, 20:07 Arizona time)
+- First seen: 2026-12-01
+- Last activity: 2026-12-01
+- State: open
+
+### Proactivity lost after subscribing to Power for Muse Wonder
+
+On December 1, 2026, a user reported that subscribing to the Power plan for Muse Wonder, about a month earlier, removed the Muse's proactivity entirely: the weather, email and missed-call alerts it used to send on its own stopped, and the user adds that Wonder also ignores prompts in side chats. One user's report; the single comment does not settle a cause.
+
+- Source: r/MuseAgent — "Sudden Loss of Proactivity After Subscribing — Muse Wonder" — https://www.reddit.com/r/MuseAgent/comments/1yab8so/sudden_loss_of_proactivity_after_subscribing_muse/ (1 comment; posted Dec 1, 2026, 11:36 Arizona time)
+- First seen: 2026-12-01
+- Last activity: 2026-12-01
+- State: open
+
+### Muse capability regression reported by a power user — stale training data over saved information, and inconsistent refusals
+
+On December 1, 2026, a user who describes himself as a power user since mid-October reported an almost regression of ability over the past few weeks: Muse relies on stale data from training instead of its local saved information, even after soul, agent and related files change, and its refusals have turned inconsistent — it refused reverse-engineering work on an abandonware free MMO from 2008 on EULA grounds while having no issue with the same kind of work for live paid games. He asked others to sanity-check him and asked Antigravity and OpenHands users to share their experience, naming them as the leads he is following for a replacement. One commenter agreed on the regression in ability overall, without hitting the guardrails, and said Antigravity has been good for vibe coding. One user's report and one agreement; no cause stands in the thread.
+
+- Source: r/MuseAgent — "Muse capability regression?" — https://www.reddit.com/r/MuseAgent/comments/1yarge6/muse_capability_regression/ (2 comments, both read; posted Dec 1, 2026, 23:35 Arizona time)
+- First seen: 2026-12-01
+- Last activity: 2026-12-01
+- State: open
+
 ### Quiet problems
 
 _Problems with 7 or more days of no new posts and no fix move here, each with
@@ -3638,3 +3751,4 @@ activity, and the date difference Nov 12 minus Oct 18 is 25 days).
 2026-11-27: no activity in 40 days (last activity 2026-10-18; tonight's forums check read the thread directly and found no new activity).
 2026-11-28: no activity in 41 days (last activity 2026-10-18; tonight's forums check read the thread directly — posted 1 month ago, 1 reply 1 month ago — and found no new activity, and the date difference Nov 28 minus Oct 18 is 41 days).
 2026-12-01: no activity in 44 days (last activity 2026-10-18; tonight's forums check read the thread directly — last activity shown only as the relative time "1 month ago," consistent with 2026-10-18 — and found no new activity, and the date difference Dec 1 minus Oct 18 is 44 days).
+2026-12-02: no activity in 45 days (last activity 2026-10-18; tonight's forums check read the thread directly — the original post and its sole reply both shown only as "1 month ago" — and found no new activity, and the date difference Dec 2 minus Oct 18 is 45 days).
