@@ -8,10 +8,10 @@ link, then Part 1 Topics and Part 2 Problems as newspaper articles in
 three columns laid in rows across the page (CSS grid), so the
 newest stories read 1, 2, 3 across the very top and each next row
 steps down in order (the admin's order, 2026-12-02), entries newest first — one stream
-of stories sorted by each entry's newest standing date (its Last
-updated line, else its Last activity date, else the newest dated
-source line, else its First seen date), newest at the top and older
-stories pushed down (the admin's order, 2026-12-02). Near
+of stories sorted by the date each story first stood in the report
+(its First seen date), newest at the top and older stories pushed
+down; an update to an old story never moves it up (the admin's
+order, 2026-12-02). Near
 the top of the page, under the full-record line, stands the
 whole-report listen entry — a "Listen to the whole report" button
 that starts the story player at story 1 — with the newest standing
@@ -155,18 +155,21 @@ def parse_entries(md_text):
     return groups["topics"], groups["problems"], groups["quiet"]
 
 
-def newest_date(entry):
-    """The entry's newest standing date as ISO text (YYYY-MM-DD sorts
-    true): its Last updated line first, then its Last activity line,
-    then the newest 'added <date>' in its source lines, then its
-    First seen line. Empty when the entry carries no date at all."""
+def story_date(entry):
+    """The date the story first stood in the report, as ISO text
+    (YYYY-MM-DD sorts true): its First seen line. An update never
+    moves a story — only a story's first day counts (the admin's
+    order, 2026-12-02). Falls back to the earliest date the entry
+    carries when no First seen line stands."""
+    m = re.findall(r"\d{4}-\d{2}-\d{2}", entry.get("first_seen", ""))
+    if m:
+        return m[0]
     found = []
-    for text in (entry.get("last_updated", ""), entry.get("last_activity", ""),
-                 entry.get("first_seen", "")):
+    for text in (entry.get("last_updated", ""), entry.get("last_activity", "")):
         found += re.findall(r"\d{4}-\d{2}-\d{2}", text)
     for s in entry["sources"]:
         found += re.findall(r"added (\d{4}-\d{2}-\d{2})", s)
-    return max(found) if found else ""
+    return min(found) if found else ""
 
 def load_recordings(manifest_path, audio_dir):
     """Return {slug: repository-relative MP3 path} for recordings that stand.
@@ -671,14 +674,15 @@ def main():
     out_path = args.output
     topics, problems, quiet = parse_entries(SRC.read_text())
     # Page order (the admin's order, 2026-12-02): one stream, newest
-    # first — every story sorted by its newest standing date, newest
-    # at the top, older pushed down. The sort is stable, so stories
-    # sharing a date keep their standing-file order. Everything below
-    # derives from this one list — the articles, the player's tracks
-    # and each story's printed number — so the player steps through
-    # the stories in the order the page shows them.
+    # first — every story sorted by the date it first stood in the
+    # report, newest at the top, older pushed down. An update to an
+    # old story never moves it up. The sort is stable, so stories
+    # sharing a first day keep their standing-file order. Everything
+    # below derives from this one list — the articles, the player's
+    # tracks and each story's printed number — so the player steps
+    # through the stories in the order the page shows them.
     ordered = sorted(topics + problems + quiet,
-                     key=newest_date, reverse=True)
+                     key=story_date, reverse=True)
     slugs = assign_entry_slugs(ordered)
     slug_by_id = {id(entry): slug for entry, slug in zip(ordered, slugs)}
     recordings = load_recordings(args.manifest, args.audio_dir)
