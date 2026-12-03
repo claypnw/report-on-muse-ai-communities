@@ -7,6 +7,10 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-02 (night run)
+
+- amazon-orders-mcp — PyPI — https://pypi.org/project/amazon-orders-mcp/ — version 3.0.2, released Dec 2, 2026, 18:36 Arizona time (in tonight's window, after Dec 2, 2026, 09:09 Arizona time). The road: a new version of the standing unofficial MCP server that gives an AI assistant the user's own Amazon order history, line items, transactions, tracking, and invoices, read through the amazon-orders package, which parses Amazon's consumer-facing website because Amazon offers no official API for this. Data only — the user's own past orders; no product search for shopping, no cart, and no checkout. Vendor-claimed (the package's own record on PyPI, read in this run), not tested in this hunt. No new checkout road was found tonight: apiguru-mcp stands at version 1.1.73 (released Dec 1, 2026 — before the window, data only), the GitHub "amazon mcp checkout" results were all last updated before the window (newest Nov 15, 2026, claimed and unproven), and the Reddit, Product Hunt, and Hacker News hunt searches found no road dated in the window (Product Hunt's Agentcard claims agents can buy online, but no launch date could be verified, so it is not counted).
+
 ## 2026-12-02 (rerun)
 
 - No new road found in this window. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 2, 2026, 00:15 Arizona time): GitHub "amazon mcp checkout" returned only pre-window claimed roads (newest updated Nov 15, 2026); Product Hunt, Reddit and Hacker News hunt searches found none in the window; apiguru-mcp stands at version 1.1.73 (released Dec 1, 2026, before the window, data only, no checkout) and amazon-orders-mcp stands at version 3.0.1 (released Nov 24, 2026, before the window, order history only). A blog post about Meta testing Open Catalogs and Shopify agentic checkout for Muse could not be confirmed inside the window once its timezone was applied, so it is not counted as a new road here.
