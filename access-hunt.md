@@ -9,6 +9,7 @@ topics.
 
 ## 2026-12-04
 
+- First live sections edition run (Dec 4, 11:39 Arizona time order — parallel readers, window Dec 3, 11:39 AM to Dec 4, 11:39 AM Arizona time): no new road found tonight. Every reader hunted its own source; no new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window. One claimed road was named and NOT counted because it is dated before the window: opencommerce for Muse (Product Hunt, Dec 2, 2026, claimed by its maker) — an MCP shopping service said to reach Amazon, Walmart, Target and Best Buy with approval-gated buying.
 - Refresh-2 run (Dec 4, 09:30 Arizona time order — parallel readers): no new road found in the window after Dec 4, 2026, about 09:18 Arizona time. One claimed road was named and NOT counted: Sophtron Browse / Sophtron Access & Action API (sophtron.com) — a claimed unblocking, CAPTCHA-solving, and session-handling layer for Amazon and other blocking sites, found in web search with no post date shown, so it is not dated in the window and not proven.
 
 - Refresh run (Dec 4, 09:06 Arizona time order): no new road found in the window after Dec 4, 2026, 00:10 Arizona time. Hunt checks of Hacker News, Product Hunt, Reddit, YouTube, and web search found no new connector, tool, service, or published method dated in the window; the Dec 3 YouTube video "Amazon Blocks Muse. Its Own AI Carries Ads." describes the block, not a road around it.
