@@ -9,6 +9,9 @@ topics.
 
 ## 2026-12-04
 
+- Refresh-2 run (Dec 4, 09:30 Arizona time order — parallel readers): no new road found in the window after Dec 4, 2026, about 09:18 Arizona time. One claimed road was named and NOT counted: Sophtron Browse / Sophtron Access & Action API (sophtron.com) — a claimed unblocking, CAPTCHA-solving, and session-handling layer for Amazon and other blocking sites, found in web search with no post date shown, so it is not dated in the window and not proven.
+
+- Refresh run (Dec 4, 09:06 Arizona time order): no new road found in the window after Dec 4, 2026, 00:10 Arizona time. Hunt checks of Hacker News, Product Hunt, Reddit, YouTube, and web search found no new connector, tool, service, or published method dated in the window; the Dec 3 YouTube video "Amazon Blocks Muse. Its Own AI Carries Ads." describes the block, not a road around it.
 - No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 3, 2026, 23:00 Arizona time): hunt checks of Hacker News, Product Hunt, and news and web search found no road dated in the window; pre-window items only restate the standing block (Amazon blocks third-party AI shopping agents such as Muse while Walmart allows approved ones, Dec 3, before the window).
 
 ## 2026-12-03 (night run)
