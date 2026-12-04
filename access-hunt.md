@@ -7,6 +7,18 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-04
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 3, 2026, 23:00 Arizona time): hunt checks of Hacker News, Product Hunt, and news and web search found no road dated in the window; pre-window items only restate the standing block (Amazon blocks third-party AI shopping agents such as Muse while Walmart allows approved ones, Dec 3, before the window).
+
+## 2026-12-03 (night run)
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the night window (after Dec 3, 2026, 06:21 Arizona time): hunt searches returned only pre-window roundups (newest Nov 28, 2026) and the standing data-only roads; no GitHub, Product Hunt, Hacker News, or Reddit road was dated in the window. The YouTube video "Amazon Blocks Muse. Its Own AI Carries Ads." (facts as of Dec 3, 2026) restates the standing block, not a new road.
+
+## 2026-12-03
+
+- No new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window (after Dec 2, 2026, 23:00 Arizona time): amazon-orders-mcp stands at version 3.0.2 (released Dec 2, 2026, 18:36 Arizona time — before the window, data only, no checkout) and apiguru-mcp stands at version 1.1.73 (released Dec 1, 2026 — before the window, data only). The GitHub checkout claims found are pre-window and claimed only, not proven: maxx6618/amazon-mcp (updated Nov 15, 2026, README only, no code) and Light-Anchor/shop-search-mcp (updated Aug 30, 2026, Shopify checkout path, Amazon side data only). Product Hunt, Hacker News, and Reddit hunt searches found no road dated in the window. One Reddit ask in the window points at the same wall from the user's side: a Charm owner asking whether the Charm can add to an Amazon cart through his Mac mini because many sites block agents (r/MuseAgent, Dec 3, 2026, 06:17 Arizona time — folded in the Gadgets topic, not a road).
+
 ## 2026-12-02 (night run)
 
 - amazon-orders-mcp — PyPI — https://pypi.org/project/amazon-orders-mcp/ — version 3.0.2, released Dec 2, 2026, 18:36 Arizona time (in tonight's window, after Dec 2, 2026, 09:09 Arizona time). The road: a new version of the standing unofficial MCP server that gives an AI assistant the user's own Amazon order history, line items, transactions, tracking, and invoices, read through the amazon-orders package, which parses Amazon's consumer-facing website because Amazon offers no official API for this. Data only — the user's own past orders; no product search for shopping, no cart, and no checkout. Vendor-claimed (the package's own record on PyPI, read in this run), not tested in this hunt. No new checkout road was found tonight: apiguru-mcp stands at version 1.1.73 (released Dec 1, 2026 — before the window, data only), the GitHub "amazon mcp checkout" results were all last updated before the window (newest Nov 15, 2026, claimed and unproven), and the Reddit, Product Hunt, and Hacker News hunt searches found no road dated in the window (Product Hunt's Agentcard claims agents can buy online, but no launch date could be verified, so it is not counted).
