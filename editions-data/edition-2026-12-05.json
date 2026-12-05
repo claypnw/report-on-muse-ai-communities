@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "window": "December 4, 11:00 PM to December 5, 12:09 AM Arizona time",
+ "watching": [],
+ "hunt": [],
+ "sections": [
+  {
+   "name": "GitHub",
+   "items": [],
+   "note": "Not read: GitHub said the getmuse/muse repository was not found (404) on the API road tonight, verified fresh, so its discussions and issues could not be read in this window."
+  },
+  {
+   "name": "Meta Community Forums",
+   "items": [],
+   "note": "Nothing was posted in the window: the newest Muse forum topics are days old, and the board listings read showed no Muse item posted in the window."
+  },
+  {
+   "name": "Discord",
+   "items": [],
+   "note": "Not read: Discord servers are member-only and no public channel read road exists from here, so nothing from Discord could be checked and no content was guessed."
+  },
+  {
+   "name": "Reddit",
+   "items": [
+    {
+     "title": "Muse Charm 24hrs Later: A Review from Your Local Nerd",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ydb7v8/muse_charm_24hrs_later_a_review_from_your_local/",
+     "author": "u/marcshawco",
+     "posted": "2026-12-05 06:50 UTC / 2026-12-04 23:50 MST",
+     "state": "",
+     "summary": "New: a 24-hour-later Charm review from a user — a fun, premium walkie-talkie-like gadget that works best on Wi-Fi, helps the poster use his phone less, and works as an alarm and camera logger; more a fun toy than a productivity device, a little overpriced, and Spaces support would be the game changer."
+    },
+    {
+     "title": "It's hard to explain just how incredible this Muse Charm device is! From the build quality and attention to detail to the UI/UX, Muse interactions, and games, everything feels so well thought out.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ydb5ck/its_hard_to_explain_just_how_incredible_this_muse/",
+     "author": "u/dilmerv",
+     "posted": "2026-12-05 06:46 UTC / 2026-12-04 23:46 MST",
+     "state": "",
+     "summary": "New: a user's own video praise of his Charm's build quality, UI and Muse interactions — he says he has never used an AI agent that feels this natural and intuitive, and finds it useful in everyday situations. This is a new user report, not the launch story."
+    },
+    {
+     "title": "My Muse made me a random pop quiz.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ydaxuh/my_muse_made_me_a_random_pop_quiz/",
+     "author": "u/T-Millz15",
+     "posted": "2026-12-05 06:34 UTC / 2026-12-04 23:34 MST",
+     "state": "",
+     "summary": "The poster's Muse, Rocky, knowing he is a big NY Giants fan, made him a pop quiz on its own while he was on a plane ride; he found it cool and says Muse makes AI fun."
+    },
+    {
+     "title": "Woke up to this movie poster muse made me",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ydatn7/woke_up_to_this_movie_poster_muse_made_me/",
+     "author": "u/All-the-pizza",
+     "posted": "2026-12-05 06:27 UTC / 2026-12-04 23:27 MST",
+     "state": "",
+     "summary": "The poster woke from a nap to find a movie poster Muse had made for him; he notes he likes horror movies and cooking Mexican food."
+    },
+    {
+     "title": "How do I get a one tap call to Muse on an Android phone?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ydap03/how_do_i_get_a_one_tap_call_to_muse_on_an_android/",
+     "author": "u/AI_mjmjve",
+     "posted": "2026-12-05 06:20 UTC / 2026-12-04 23:20 MST",
+     "state": "",
+     "summary": "The poster cannot get a true one-tap call to Muse on Android — the Muse widget and the programmed side button both take two steps; only his Samsung Galaxy watch does it in one tap. He asks what others are doing differently."
+    },
+    {
+     "title": "What do you actually use Muse for day to day?",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1ydar0t/what_do_you_actually_use_muse_for_day_to_day/",
+     "author": "u/New_Shoe_4474",
+     "posted": "2026-12-05 06:23 UTC / 2026-12-04 23:23 MST",
+     "state": "",
+     "summary": "The poster is trying Muse as a personal AI agent rather than a chatbot, and values that it remembers context from earlier chats and can pull things together across apps — drafting a reply or post, then waiting for his approval before anything goes out. He asks which day-to-day workflows have actually stuck for others."
+    },
+    {
+     "title": "Muse AI – Genuinely impressed so far - Referral code 9W1VLJ",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ydar91/muse_ai_genuinely_impressed_so_far_referral_code/",
+     "author": "u/gek0kuj0",
+     "posted": "2026-12-05 06:24 UTC / 2026-12-04 23:24 MST",
+     "state": "",
+     "summary": "The poster, who has used ChatGPT Codex to build his own applications for some time, says Muse has genuinely impressed him: building working, surprisingly complex data-driven apps simply by describing what he wants, changing them through natural conversation, and a generous weekly token allowance on the free plan. The post also carries his referral code. Not marked token-offer: the post's substance is a use story, not a bare code offer."
+    }
+   ]
+  },
+  {
+   "name": "X",
+   "items": [],
+   "note": "Not read: x.com is blocked by policy on direct read and the social search road returned no X/Twitter items, so no X post in the window could be verified."
+  },
+  {
+   "name": "YouTube",
+   "items": [],
+   "note": "No video could be verified as uploaded in the window: vidIQ credits stand at 0, so the vidIQ road failed, and the fallback web search gives only relative dates — the nearest candidates are dated a day or more before the window. An unindexed in-window upload would have been missed."
+  },
+  {
+   "name": "Stack Overflow",
+   "items": [],
+   "note": "Nothing was found posted in the window on the backup web-search road. The Stack Exchange API road failed with a throttle answer (HTTP 400 throttle_violation), was not retried under the pacing rule, so API confirmation for this window is owed."
+  },
+  {
+   "name": "News",
+   "items": [],
+   "note": "Nothing was posted in the window: news searches returned results and every near candidate's own posted time fell before the window."
+  },
+  {
+   "name": "Blogs and newsletters",
+   "items": [
+    {
+     "title": "I Thought I Was an FDE, but I Turned Out to Be a GTM Engineer — A Story from a Free Paper",
+     "link": "https://muse-hot.pages.dev/en/items/a5ea9153eee6fd452282ee0bb16417b5f11f99c3",
+     "author": "Not named in the text read (Qiita, via MuseHOT listing)",
+     "posted": "2026-12-05 06:04 UTC",
+     "state": "",
+     "summary": "The author recounts having their job title questioned at a tech-book fair booth, and reflects on shifting from field engineering to go-to-market work while finishing the piece with help from Muse and other AI tools. Language could not be told from the text read. Link is the discussion page — the story's own address could not be had."
+    },
+    {
+     "title": "Building WordPress with a Free AI Assistant and Oracle Cloud's Free Tier: From Disk Shortage and Run Command Failures to Serial Console Recovery",
+     "link": "https://muse-hot.pages.dev/en/items/a5ea9153eee6fd452282ee0bb16417b5f11f99c3",
+     "author": "Not named in the text read (Qiita, via MuseHOT listing)",
+     "posted": "2026-12-05 06:35 UTC",
+     "state": "",
+     "summary": "One user built a blog with the free tier of Muse and Oracle's free cloud server, documenting the whole journey from running out of disk space to recovering via the serial console. Language could not be told from the text read. Link is the discussion page — the story's own address could not be had."
+    }
+   ]
+  },
+  {
+   "name": "Product Hunt",
+   "items": [],
+   "note": "Nothing was posted in the window: Product Hunt launches are a daily batch, the newest batch standing is December 4, and no launch in it was published in the window."
+  },
+  {
+   "name": "Hacker News",
+   "items": [],
+   "note": "Nothing was posted in the window: all 20 stories posted in the window were checked and none was about Muse."
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "items": [],
+   "note": "Nothing could be placed in the window: claude.com/changelog is Anthropic Claude, not Muse, and its newest entry is date-only December 4; the Meta Muse Code changelog carries no dates, so no entry can be placed in the window."
+  }
+ ]
+}

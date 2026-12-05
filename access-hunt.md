@@ -7,8 +7,13 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-05
+
+- Idle-watch run (Dec 5, 12:09 AM Arizona time — parallel readers, window Dec 4, 11:00 PM to Dec 5, 12:09 AM Arizona time): no new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window in any source read; GitHub and Discord could not be read (named in the dated log), and the other sources' hunt checks found only pre-window material (Amazon–Meta talks, the standing block, and older roads).
+
 ## 2026-12-04
 
+- Night run (Dec 4, 11:00 PM Arizona time — parallel readers, window Dec 3, 11:00 PM to Dec 4, 11:00 PM Arizona time): 1 claimed road found. Muse now runs in a Chrome sidebar — Bryant Ardal, Fullstack AI Operator, Dec 4, 2026 — https://bryantardal.substack.com/p/muse-chrome-sidebar — Muse as a Chrome extension inside the user's own logged-in Chrome, a road through the user's own browser rather than Meta's cloud browser. Claimed, not proven for Amazon: the post is paywalled past its opening and no Amazon purchase through it is shown. All other sources hunted tonight found no new road dated in the window.
 - First live sections edition run (Dec 4, 11:39 Arizona time order — parallel readers, window Dec 3, 11:39 AM to Dec 4, 11:39 AM Arizona time): no new road found tonight. Every reader hunted its own source; no new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window. One claimed road was named and NOT counted because it is dated before the window: opencommerce for Muse (Product Hunt, Dec 2, 2026, claimed by its maker) — an MCP shopping service said to reach Amazon, Walmart, Target and Best Buy with approval-gated buying.
 - Refresh-2 run (Dec 4, 09:30 Arizona time order — parallel readers): no new road found in the window after Dec 4, 2026, about 09:18 Arizona time. One claimed road was named and NOT counted: Sophtron Browse / Sophtron Access & Action API (sophtron.com) — a claimed unblocking, CAPTCHA-solving, and session-handling layer for Amazon and other blocking sites, found in web search with no post date shown, so it is not dated in the window and not proven.
 
