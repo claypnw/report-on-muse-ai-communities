@@ -9,6 +9,7 @@ topics.
 
 ## 2026-12-05
 
+- Hand run (Dec 5, 7:40 AM Arizona time, Clay's order — parallel readers, full 24-hour window Dec 4, 7:40 AM to Dec 5, 7:40 AM Arizona time): 1 claimed road found. Toat — Product Hunt, Dec 5, 2026 — https://www.producthunt.com/products/toat — Toat says it gave an AI assistant its own phone in the cloud, so it can work in apps first, where many shopping chores live — a road to retailers through their apps, comparing app-only deals and reordering. Claimed, not proven: the launch text claims it; no test of it reaching a retailer that blocks AI access was read. All other sources hunted in this run found no new road dated in the window.
 - Idle-watch run (Dec 5, 12:09 AM Arizona time — parallel readers, window Dec 4, 11:00 PM to Dec 5, 12:09 AM Arizona time): no new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window in any source read; GitHub and Discord could not be read (named in the dated log), and the other sources' hunt checks found only pre-window material (Amazon–Meta talks, the standing block, and older roads).
 
 ## 2026-12-04
