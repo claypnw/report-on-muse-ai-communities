@@ -7,8 +7,13 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-06
+
+- Idle-watch run (Dec 6, 12:09 AM Arizona time — parallel readers, window Dec 5, 12:09 AM to Dec 6, 12:09 AM Arizona time): 1 claimed road found. MCP server that lets an AI read Amazon Seller Central and Ads data — r/ClaudeAI, Dec 5, 2026 — https://www.reddit.com/r/ClaudeAI/comments/1ye3iag/i_built_an_mcp_server_that_lets_claude_read_your/ — a builder posted an MCP server that lets Claude read Amazon Seller Central and Ads data, read-only by default — a new connector road into an Amazon seller service. Only claimed: the post's text stands removed in the archive, so the road itself could not be read or checked tonight. All other sources hunted in this run found no new road dated in the window; the undated Sophtron Browse page was noted again by the news reader and not counted, as in the Dec 4 refresh-2 run.
+
 ## 2026-12-05
 
+- Night run (Dec 5, 11:00 PM Arizona time — parallel readers, window Dec 5, 06:00 UTC to Dec 6, 06:00 UTC): no new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window in any of the nine sources read. One Reddit post in the window (r/MuseAgent, "Walmart with Muse", Dec 5, 2026) reports a first Walmart order placed through Muse going smoothly — a working use of a retailer that already allows Muse, not a new road, and it stands in the Reddit section as a normal item.
 - Hand run (Dec 5, 7:40 AM Arizona time, Clay's order — parallel readers, full 24-hour window Dec 4, 7:40 AM to Dec 5, 7:40 AM Arizona time): 1 claimed road found. Toat — Product Hunt, Dec 5, 2026 — https://www.producthunt.com/products/toat — Toat says it gave an AI assistant its own phone in the cloud, so it can work in apps first, where many shopping chores live — a road to retailers through their apps, comparing app-only deals and reordering. Claimed, not proven: the launch text claims it; no test of it reaching a retailer that blocks AI access was read. All other sources hunted in this run found no new road dated in the window.
 - Idle-watch run (Dec 5, 12:09 AM Arizona time — parallel readers, window Dec 4, 11:00 PM to Dec 5, 12:09 AM Arizona time): no new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window in any source read; GitHub and Discord could not be read (named in the dated log), and the other sources' hunt checks found only pre-window material (Amazon–Meta talks, the standing block, and older roads).
 
