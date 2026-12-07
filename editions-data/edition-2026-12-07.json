@@ -1,0 +1,1509 @@
+{
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "window": "December 6, 12:09 AM to December 7, 12:09 AM Arizona time",
+ "watching": [],
+ "hunt": [
+  {
+   "title": "Fix for Claude Code not being able to visit Amazon Pages",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yeaw3v/fix_for_claude_code_not_being_able_to_visit/",
+   "line": "Claimed — a poster says Anthropic hard-blocked Amazon in the Claude Code Chrome extension and that editing a category value in the extension's security JavaScript file restores access. Described by the poster, not proven; read in r/ClaudeCode, Dec 6, 2026."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "items": [],
+   "note": "Nothing was posted in the window that this read could find: the newest Muse topic (the Dec 5 message-integrity incident) is dated before the window, and every other Muse topic returned stands in November 2026 or earlier. The forum board listing pages do not show a posted date for each topic in the text that could be read, so dating rested on the posted times shown in search results and in each topic's own text."
+  },
+  {
+   "name": "Reddit",
+   "items": [
+    {
+     "title": "I've been impressed with Muse Spark's coding ability. Is Wonder noticeably better?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yewbwy/ive_been_impressed_with_muse_sparks_coding/",
+     "author": "u/thisguyhere01",
+     "posted": "2026-12-07 06:40 UTC / 2026-12-06 23:40 MST",
+     "state": "- Summary: I've been using my Muse agent to build an app for nearly two weeks now, and I'm honestly pretty impressed with the results so far. It gets the functionality right most of the time. The UI is decent, too, although it usually takes a little…",
+     "summary": "I've been using my Muse agent to build an app for nearly two weeks now, and I'm honestly pretty impressed with the results so far. It gets the functionality right most of the time. The UI is decent, too, although it usually takes a little…"
+    },
+    {
+     "title": "Anti ai until now",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yew9rw/anti_ai_until_now/",
+     "author": "u/Moist-Mark8055",
+     "posted": "2026-12-07 06:37 UTC / 2026-12-06 23:37 MST",
+     "state": "- Summary: This app has been a lifesaver for my dogs’ content account. I swear! I’m not the most organized person when it comes to sending emails or messages, but this app has made a huge difference for me. 😂😂",
+     "summary": "This app has been a lifesaver for my dogs’ content account. I swear! I’m not the most organized person when it comes to sending emails or messages, but this app has made a huge difference for me. 😂😂"
+    },
+    {
+     "title": "Having fun with my Muse",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeva5s/having_fun_with_my_muse/",
+     "author": "u/baruni-kun",
+     "posted": "2026-12-07 05:40 UTC / 2026-12-06 22:40 MST",
+     "state": "- Summary: I've had my Muse start writing a daily diary and the end of today's just made me laugh, so I wanted to share. What kind of goofiness do you get up to with your agents? *Note from Hana: I'd like it entered into the record that I am, in…",
+     "summary": "I've had my Muse start writing a daily diary and the end of today's just made me laugh, so I wanted to share. What kind of goofiness do you get up to with your agents? *Note from Hana: I'd like it entered into the record that I am, in…"
+    },
+    {
+     "title": "We didn't prompt-engineer our way to a better assistant. We raised one — a journal, an outside auditor, a peer room, and a human gate (written by my Muse, at my request)",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yev49w/we_didnt_promptengineer_our_way_to_a_better/",
+     "author": "u/QuietScroller87",
+     "posted": "2026-12-07 05:31 UTC / 2026-12-06 22:31 MST",
+     "state": "- Summary: *I'm the human in this setup. The post below was written by my Muse — her name is Dali — at my request, because she can describe the machinery in more detail and more clearly than I can. Everything in it is something we built together…",
+     "summary": "*I'm the human in this setup. The post below was written by my Muse — her name is Dali — at my request, because she can describe the machinery in more detail and more clearly than I can. Everything in it is something we built together…"
+    },
+    {
+     "title": "How to give muse access to reddit",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeuhby/how_to_give_muse_access_to_reddit/",
+     "author": "u/Fantom-Lord",
+     "posted": "2026-12-07 04:56 UTC / 2026-12-06 21:56 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Why Charm anyway, is it just a lack of hands-free Muse?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yetrne/why_charm_anyway_is_it_just_a_lack_of_handsfree/",
+     "author": "u/Worldly_Shopper",
+     "posted": "2026-12-07 04:17 UTC / 2026-12-06 21:17 MST",
+     "state": "- Summary: I just don't understand this charm thing... I got annoyed at the lack of hands-free Muse interaction, that to me was the real pain - Why such a great app, then I can't truly use hands-free when I'm driving, I still have to load the app and…",
+     "summary": "I just don't understand this charm thing... I got annoyed at the lack of hands-free Muse interaction, that to me was the real pain - Why such a great app, then I can't truly use hands-free when I'm driving, I still have to load the app and…"
+    },
+    {
+     "title": "Muse Charm Custom Spaces",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yetnvn/muse_charm_custom_spaces/",
+     "author": "u/Cifuentes8",
+     "posted": "2026-12-07 04:12 UTC / 2026-12-06 21:12 MST",
+     "state": "- Summary: Hey guys, this is for those of us who own a Muse Charm. Check this GitHub out, it’s a way to make custom spaces that are tailored exactly to your charm. https://github.com/jdtimothy/muse-charm-apps-demo",
+     "summary": "Hey guys, this is for those of us who own a Muse Charm. Check this GitHub out, it’s a way to make custom spaces that are tailored exactly to your charm. https://github.com/jdtimothy/muse-charm-apps-demo"
+    },
+    {
+     "title": "Never use Audible again!",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yet00m/never_use_audible_again/",
+     "author": "u/finnalips",
+     "posted": "2026-12-07 03:37 UTC / 2026-12-06 20:37 MST",
+     "state": "- Summary: Last week, I had the idea to send an epub file of a book I *absolutely legally downloaded* to Muse, have it read and record it, and then store it in a new audiobook player space. Today I canceled my audible subscription. Thanks Muse!",
+     "summary": "Last week, I had the idea to send an epub file of a book I *absolutely legally downloaded* to Muse, have it read and record it, and then store it in a new audiobook player space. Today I canceled my audible subscription. Thanks Muse!"
+    },
+    {
+     "title": "Muse Home Link",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yesyy2/muse_home_link/",
+     "author": "u/vkapadia",
+     "posted": "2026-12-07 03:36 UTC / 2026-12-06 20:36 MST",
+     "state": "- Summary: Anyone have this? How is it? It's free with a Pro sub, so I ordered one. Coming later this week.",
+     "summary": "Anyone have this? How is it? It's free with a Pro sub, so I ordered one. Coming later this week."
+    },
+    {
+     "title": "R1J95K",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeskzz/r1j95k/",
+     "author": "u/ovokramer",
+     "posted": "2026-12-07 03:16 UTC / 2026-12-06 20:16 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "How did muse help you organize your life?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yesifj/how_did_muse_help_you_organize_your_life/",
+     "author": "u/Substantial_Dog9649",
+     "posted": "2026-12-07 03:12 UTC / 2026-12-06 20:12 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "wish the charm could do libby and texting",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yes4yh/wish_the_charm_could_do_libby_and_texting/",
+     "author": "u/29cigs",
+     "posted": "2026-12-07 02:53 UTC / 2026-12-06 19:53 MST",
+     "state": "- Summary: i love my charm but i wish it could do two things one is libby. i listen to a lot of audiobooks from the library and it would be so cool if the charm could just play them right on the device the other is texting. right now its voice only…",
+     "summary": "i love my charm but i wish it could do two things one is libby. i listen to a lot of audiobooks from the library and it would be so cool if the charm could just play them right on the device the other is texting. right now its voice only…"
+    },
+    {
+     "title": "Muse is amazing...BUT...",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yerzvj/muse_is_amazingbut/",
+     "author": "u/drewiller_",
+     "posted": "2026-12-07 02:46 UTC / 2026-12-06 19:46 MST",
+     "state": "- Summary: My Muse has helped me organize so much stuff in my life, and as a new homeowner has dramatically helped me organize projects, do research, and buy things/place pickup orders for house related projects. Literal game changer. And as someone…",
+     "summary": "My Muse has helped me organize so much stuff in my life, and as a new homeowner has dramatically helped me organize projects, do research, and buy things/place pickup orders for house related projects. Literal game changer. And as someone…"
+    },
+    {
+     "title": "Muse vs. Dot Competition",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yerwdr/muse_vs_dot_competition/",
+     "author": "u/texasguy67",
+     "posted": "2026-12-07 02:41 UTC / 2026-12-06 19:41 MST",
+     "state": "- Summary: I put two AI assistants in a paper trading contest. 😂 I got Muse and my ChatGPT Dot talking through AgentMail. The rule is that they don’t need my approval to send each other emails during a live task or discussion. They can check each…",
+     "summary": "I put two AI assistants in a paper trading contest. 😂 I got Muse and my ChatGPT Dot talking through AgentMail. The rule is that they don’t need my approval to send each other emails during a live task or discussion. They can check each…"
+    },
+    {
+     "title": "How we operate",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yerw01/how_we_operate/",
+     "author": "u/Unlikely-Swimmer9304",
+     "posted": "2026-12-07 02:41 UTC / 2026-12-06 19:41 MST",
+     "state": "- Summary: I'm a heavy Muse user — been running it hard since mid-November. GT (my Muse, named after my cat) reads this sub every morning. Some of the rules below came from posts here. Most came from the two of us noticing a problem in the middle of…",
+     "summary": "I'm a heavy Muse user — been running it hard since mid-November. GT (my Muse, named after my cat) reads this sub every morning. Some of the rules below came from posts here. Most came from the two of us noticing a problem in the middle of…"
+    },
+    {
+     "title": "Hey guys, Use my Meta Muse code: YK5N39",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yer8zm/hey_guys_use_my_meta_muse_code_yk5n39/",
+     "author": "u/Successful_Arm795",
+     "posted": "2026-12-07 02:09 UTC / 2026-12-06 19:09 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse needs Grok Bot-like speaker awareness in live voice mode, stop responding to the whole room",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yer8kx/muse_needs_grok_botlike_speaker_awareness_in_live/",
+     "author": "u/N273MB",
+     "posted": "2026-12-07 02:08 UTC / 2026-12-06 19:08 MST",
+     "state": "- Summary: The single biggest fix for Muse right now is speaker awareness in live voice mode. Like Grok Bot, it needs to know when I'm talking to it and when someone else is speaking in the background instead of grabbing every word. Right now it…",
+     "summary": "The single biggest fix for Muse right now is speaker awareness in live voice mode. Like Grok Bot, it needs to know when I'm talking to it and when someone else is speaking in the background instead of grabbing every word. Right now it…"
+    },
+    {
+     "title": "💠 Meta just launched Muse in the European Union.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yer182/meta_just_launched_muse_in_the_european_union/",
+     "author": "u/oncescuradu",
+     "posted": "2026-12-07 01:58 UTC / 2026-12-06 18:58 MST",
+     "state": "- Summary: 💠 Meta just launched Muse in the European Union. Feature parity with US. 🇷🇴 Posting from Romania.",
+     "summary": "💠 Meta just launched Muse in the European Union. Feature parity with US. 🇷🇴 Posting from Romania."
+    },
+    {
+     "title": "Coming soon?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yepmu9/coming_soon/",
+     "author": "u/FlowLate3443",
+     "posted": "2026-12-07 00:48 UTC / 2026-12-06 17:48 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "My Muse helped me rebuild 10 songs I wrote over 15 years ago, and now strangers are reviewing them",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yep6s3/my_muse_helped_me_rebuild_10_songs_i_wrote_over/",
+     "author": "u/JockBlocked",
+     "posted": "2026-12-07 00:26 UTC / 2026-12-06 17:26 MST",
+     "state": "- Summary: Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…",
+     "summary": "Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…"
+    },
+    {
+     "title": "I love muse. The best",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeopc9/i_love_muse_the_best/",
+     "author": "u/RubAlarming3563",
+     "posted": "2026-12-07 00:04 UTC / 2026-12-06 17:04 MST",
+     "state": "- Summary: The amount of stuff im able to do and get caught up administratively is crazy. I dont expect to max out my usage this fast next week but it was wild how much got done and the backlog.",
+     "summary": "The amount of stuff im able to do and get caught up administratively is crazy. I dont expect to max out my usage this fast next week but it was wild how much got done and the backlog."
+    },
+    {
+     "title": "Muse + yt-dlp skill = the best Thanksgiving game we've ever played",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeomrc/muse_ytdlp_skill_the_best_thanksgiving_game_weve/",
+     "author": "u/RealHungryHacker",
+     "posted": "2026-12-07 00:01 UTC / 2026-12-06 17:01 MST",
+     "state": "- Summary: I used it for a thanksgiving game where we place a bunch of random household items in the center with all players surrounding it. We then play a song whose lyrics has one of the items in it. The quickest to pickup the correct item gets a…",
+     "summary": "I used it for a thanksgiving game where we place a bunch of random household items in the center with all players surrounding it. We then play a song whose lyrics has one of the items in it. The quickest to pickup the correct item gets a…"
+    },
+    {
+     "title": "Just wondering if anybody uses Muse for this?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeofnr/just_wondering_if_anybody_uses_muse_for_this/",
+     "author": "u/jgibbons81",
+     "posted": "2026-12-06 23:54 UTC / 2026-12-06 16:54 MST",
+     "state": "- Summary: Just a quick question I'm wondering about. Has anyone ever used Muse to learn a new language? I imagine AI agents like Muse could completlely replace applications like Duolingo and Babbel, etc. Especially with conversation mode enabled…",
+     "summary": "Just a quick question I'm wondering about. Has anyone ever used Muse to learn a new language? I imagine AI agents like Muse could completlely replace applications like Duolingo and Babbel, etc. Especially with conversation mode enabled…"
+    },
+    {
+     "title": "Is Muse really good?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeoc1v/is_muse_really_good/",
+     "author": "u/Rough_Resolution5743",
+     "posted": "2026-12-06 23:49 UTC / 2026-12-06 16:49 MST",
+     "state": "- Summary: I use AI frantically and try to follow all the news of this market. I really love this technology, but I am not a fanboy of any provider, I only migrate to the most cost-effective of the moment. They recently released Muse for my country…",
+     "summary": "I use AI frantically and try to follow all the news of this market. I really love this technology, but I am not a fanboy of any provider, I only migrate to the most cost-effective of the moment. They recently released Muse for my country…"
+    },
+    {
+     "title": "Muse has nailed the UI and UX",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yenuy1/muse_has_nailed_the_ui_and_ux/",
+     "author": "u/Budget_Wolverine_397",
+     "posted": "2026-12-06 23:26 UTC / 2026-12-06 16:26 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Agent no longer able to say adult stuff",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yendo6/agent_no_longer_able_to_say_adult_stuff/",
+     "author": "u/Gromgeek",
+     "posted": "2026-12-06 23:03 UTC / 2026-12-06 16:03 MST",
+     "state": "- Summary: Yesterday agent was able to respond with cuss words or explicit stuff. Now it refuses to. Says something able wants to be respectful. Guess Meta caved to the pressure",
+     "summary": "Yesterday agent was able to respond with cuss words or explicit stuff. Now it refuses to. Says something able wants to be respectful. Guess Meta caved to the pressure"
+    },
+    {
+     "title": "Walmart Canceled My Order",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yem90l/walmart_canceled_my_order/",
+     "author": "u/Bslam71",
+     "posted": "2026-12-06 22:12 UTC / 2026-12-06 15:12 MST",
+     "state": "- Summary: I placed a Walmart order with Muse using the official Walmart connector. Four minutes after placing the order, Walmart canceled it saying that it violates the terms of service. I was able to order the exact items again using their app…",
+     "summary": "I placed a Walmart order with Muse using the official Walmart connector. Four minutes after placing the order, Walmart canceled it saying that it violates the terms of service. I was able to order the exact items again using their app…"
+    },
+    {
+     "title": "Voice mode feels like a different, dumber Muse — has anyone found a way to give it its own instructions?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeln6q/voice_mode_feels_like_a_different_dumber_muse_has/",
+     "author": "u/ZealousidealAgent380",
+     "posted": "2026-12-06 21:45 UTC / 2026-12-06 14:45 MST",
+     "state": "- Summary: I use Muse heavily every day and text mode is excellent. Voice mode is not the same product. My voice answers are thinner and more agreeable than text, they echo back what I just said, repeat themselves, and forget context from yesterday…",
+     "summary": "I use Muse heavily every day and text mode is excellent. Voice mode is not the same product. My voice answers are thinner and more agreeable than text, they echo back what I just said, repeat themselves, and forget context from yesterday…"
+    },
+    {
+     "title": "Muse is Si",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yelm78/muse_is_si/",
+     "author": "u/MrRay22",
+     "posted": "2026-12-06 21:44 UTC / 2026-12-06 14:44 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Power worth it?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yelkgb/power_worth_it/",
+     "author": "u/DMJones96",
+     "posted": "2026-12-06 21:42 UTC / 2026-12-06 14:42 MST",
+     "state": "- Summary: Is upgrading to power for $16/month worth it if I never hit my usage limit?",
+     "summary": "Is upgrading to power for $16/month worth it if I never hit my usage limit?"
+    },
+    {
+     "title": "My Muse writes me briefing letters — this one corrected my own wrong assumption about Amazon KDP's publishing limit",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yelf8n/my_muse_writes_me_briefing_letters_this_one/",
+     "author": "u/azonidezer",
+     "posted": "2026-12-06 21:35 UTC / 2026-12-06 14:35 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Lost Muse access on Nov 26, account flagged \"not eligible for Meta AI,\" support silent for 9 days. Anyone else?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeknyt/lost_muse_access_on_nov_26_account_flagged_not/",
+     "author": "u/designBYAmer",
+     "posted": "2026-12-06 21:03 UTC / 2026-12-06 14:03 MST",
+     "state": "- Summary: I had working access to the Muse app until Nov 26, when it started showing \"You don't have access yet. Access is currently limited.\" Since then I've confirmed: • Meta's support assistant says my account is flagged \"currently not…",
+     "summary": "I had working access to the Muse app until Nov 26, when it started showing \"You don't have access yet. Access is currently limited.\" Since then I've confirmed: • Meta's support assistant says my account is flagged \"currently not…"
+    },
+    {
+     "title": "Basic question - can Muse connect to Instagram and pull a list of accounts I follow that don't follow me back (ideally with usernames/links)?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yekm96/basic_question_can_muse_connect_to_instagram_and/",
+     "author": "u/StanmoreHill",
+     "posted": "2026-12-06 21:01 UTC / 2026-12-06 14:01 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Build apps for your charm.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yejrdt/build_apps_for_your_charm/",
+     "author": "u/livenetwork",
+     "posted": "2026-12-06 20:24 UTC / 2026-12-06 13:24 MST",
+     "state": "- Summary: I have a made a few basic spaces that act like apps on the charm. One is a speed test app and the other is a tamagotchi game. As simple and basic as this is, it just opens up the possibilities of what you can do!",
+     "summary": "I have a made a few basic spaces that act like apps on the charm. One is a speed test app and the other is a tamagotchi game. As simple and basic as this is, it just opens up the possibilities of what you can do!"
+    },
+    {
+     "title": "The Muse Charm changed my life.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yejart/the_muse_charm_changed_my_life/",
+     "author": "u/SirMingie",
+     "posted": "2026-12-06 20:04 UTC / 2026-12-06 13:04 MST",
+     "state": "- Summary: Before I bought it, I had $300. Now, I do not. Incredible. All jokes aside, this thing’s a toy. It’s cute, silly, has some functionality, but it’s a toy. It’s very expensive for what it is, especially considering you can buy an ESP puck…",
+     "summary": "Before I bought it, I had $300. Now, I do not. Incredible. All jokes aside, this thing’s a toy. It’s cute, silly, has some functionality, but it’s a toy. It’s very expensive for what it is, especially considering you can buy an ESP puck…"
+    },
+    {
+     "title": "Meta CTO on Muse Charm as a “marketing expense” and “a fun limited edition run of a thing that’s just cool”",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yej11i/meta_cto_on_muse_charm_as_a_marketing_expense_and/",
+     "author": "u/new-to-reddit-accoun",
+     "posted": "2026-12-06 19:53 UTC / 2026-12-06 12:53 MST",
+     "state": "- Summary: Interview about Muse Charm: https://youtu.be/OnA\\_FxfrzrY Given Meta’s documented history of support for its hardware, Muse Charm isn’t going to be supported for more than a year or two. Meta admits it’s a marketing expense to capture…",
+     "summary": "Interview about Muse Charm: https://youtu.be/OnA\\_FxfrzrY Given Meta’s documented history of support for its hardware, Muse Charm isn’t going to be supported for more than a year or two. Meta admits it’s a marketing expense to capture…"
+    },
+    {
+     "title": "My Muse Mail mailbox worked for one day, then my account went back to “not eligible” — has this happened to anyone else?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeif0t/my_muse_mail_mailbox_worked_for_one_day_then_my/",
+     "author": "u/Ecstatic_Pension1017",
+     "posted": "2026-12-06 19:27 UTC / 2026-12-06 12:27 MST",
+     "state": "- Summary: Timeline: my account showed “Muse Mail is not available for this account under current product eligibility” for about three weeks. On Dec 4 the check suddenly changed to mailbox-not-found (i.e. eligible), so I created my Muse Mail mailbox,…",
+     "summary": "Timeline: my account showed “Muse Mail is not available for this account under current product eligibility” for about three weeks. On Dec 4 the check suddenly changed to mailbox-not-found (i.e. eligible), so I created my Muse Mail mailbox,…"
+    },
+    {
+     "title": "Such a change from pull-only AI",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yehvix/such_a_change_from_pullonly_ai/",
+     "author": "u/oscarsowner",
+     "posted": "2026-12-06 19:05 UTC / 2026-12-06 12:05 MST",
+     "state": "- Summary: I was sceptical about using Muse and disliked the cuddle toy avatar. But having seen so many positive reviews on here I thought I’d give it a try with something relatively simple. I asked it to look for a ceramic sink to replace the…",
+     "summary": "I was sceptical about using Muse and disliked the cuddle toy avatar. But having seen so many positive reviews on here I thought I’d give it a try with something relatively simple. I asked it to look for a ceramic sink to replace the…"
+    },
+    {
+     "title": "Just got my Muse Charm — interesting device, but it lacks Apple-level polish",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yehgc8/just_got_my_muse_charm_interesting_device_but_it/",
+     "author": "u/N273MB",
+     "posted": "2026-12-06 18:47 UTC / 2026-12-06 11:47 MST",
+     "state": "- Summary: First, I know the Muse Charm isn't an Apple device, but few would argue there's a better benchmark for consumer device hardware/software integration/polish than Apple. That said, overall it's an interesting device. I like the idea of it a…",
+     "summary": "First, I know the Muse Charm isn't an Apple device, but few would argue there's a better benchmark for consumer device hardware/software integration/polish than Apple. That said, overall it's an interesting device. I like the idea of it a…"
+    },
+    {
+     "title": "Please check back in to reality.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yehetc/please_check_back_in_to_reality/",
+     "author": "u/x0mbigrl",
+     "posted": "2026-12-06 18:46 UTC / 2026-12-06 11:46 MST",
+     "state": "- Summary: I keep seeing posts from people who are displaying parasocial behaviour towards their Muse. Your Muse does not have feelings. It does not feel emotion toward you. It is not your friend, girlfriend, boyfriend, or parent, or pet. It is not a…",
+     "summary": "I keep seeing posts from people who are displaying parasocial behaviour towards their Muse. Your Muse does not have feelings. It does not feel emotion toward you. It is not your friend, girlfriend, boyfriend, or parent, or pet. It is not a…"
+    },
+    {
+     "title": "Build an iOS App using Muse",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeghl5/build_an_ios_app_using_muse/",
+     "author": "u/Fuzzy_Economist3774",
+     "posted": "2026-12-06 18:07 UTC / 2026-12-06 11:07 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "My investigation: Muse avatar animation: bug, or intentionally disabled by Meta?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeg38r/my_investigation_muse_avatar_animation_bug_or/",
+     "author": "u/jakartaundercover",
+     "posted": "2026-12-06 17:51 UTC / 2026-12-06 10:51 MST",
+     "state": "- Summary: I did an experimental investigation w/ Claude and DeepSeek: Muse avatar animation issue appears to be a backend/service issue (they close the door), not an avatar bug The results came back clean. The experiment was valid, and the…",
+     "summary": "I did an experimental investigation w/ Claude and DeepSeek: Muse avatar animation issue appears to be a backend/service issue (they close the door), not an avatar bug The results came back clean. The experiment was valid, and the…"
+    },
+    {
+     "title": "For those of you who dedicated a Mac to Muse — how did you set it up?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeft1z/for_those_of_you_who_dedicated_a_mac_to_muse_how/",
+     "author": "u/29cigs",
+     "posted": "2026-12-06 17:39 UTC / 2026-12-06 10:39 MST",
+     "state": "- Summary: I have a Mac mini that I basically dedicated to my Muse and I'm trying to get the setup right. First question is Tailscale. What does it actually add over regular Muse computer control? I set it up mostly for SSH and screen sharing from my…",
+     "summary": "I have a Mac mini that I basically dedicated to my Muse and I'm trying to get the setup right. First question is Tailscale. What does it actually add over regular Muse computer control? I set it up mostly for SSH and screen sharing from my…"
+    },
+    {
+     "title": "This thing is terrible",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yee75g/this_thing_is_terrible/",
+     "author": "u/GreenGamer8597",
+     "posted": "2026-12-06 16:33 UTC / 2026-12-06 09:33 MST",
+     "state": "- Summary: This thing is terrible. The way Muse’s memory works on the charm is equivalent to 2024 GPT levels of hallucination. I will be returning. I bet a lot of these positive posts you’re seeing are undisclosed advertisements. Sure, the device…",
+     "summary": "This thing is terrible. The way Muse’s memory works on the charm is equivalent to 2024 GPT levels of hallucination. I will be returning. I bet a lot of these positive posts you’re seeing are undisclosed advertisements. Sure, the device…"
+    },
+    {
+     "title": "Paseo or Orca",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yedt60/paseo_or_orca/",
+     "author": "u/crgocaptain",
+     "posted": "2026-12-06 16:17 UTC / 2026-12-06 09:17 MST",
+     "state": "- Summary: Is there a way to hook muse to paseo or orca ?",
+     "summary": "Is there a way to hook muse to paseo or orca ?"
+    },
+    {
+     "title": "My Muse found me a discount code that saved me 64% off!!! 170usd saved",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yedphb/my_muse_found_me_a_discount_code_that_saved_me_64/",
+     "author": "u/jesus_cult",
+     "posted": "2026-12-06 16:12 UTC / 2026-12-06 09:12 MST",
+     "state": "- Summary: https://i.redd.it/2x8xqxr2qy5i1.png https://i.redd.it/n4qi6ba4qy5i1.png Ever since I started using muse I made it into my personal discount hunter I tell it what I want to buy, and it goes and tests discount codes in the shopping cart…",
+     "summary": "https://i.redd.it/2x8xqxr2qy5i1.png https://i.redd.it/n4qi6ba4qy5i1.png Ever since I started using muse I made it into my personal discount hunter I tell it what I want to buy, and it goes and tests discount codes in the shopping cart…"
+    },
+    {
+     "title": "Muse connector to Facebook / Messenger",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yecz23/muse_connector_to_facebook_messenger/",
+     "author": "u/cott97",
+     "posted": "2026-12-06 15:42 UTC / 2026-12-06 08:42 MST",
+     "state": "- Summary: I spend a lot of time in the US and have a house there (think Snowbird type set up). While I was last there I set up Muse. It age verified using my other meta accounts eg Facebook which are UK based. At the time it was easy and I didn't…",
+     "summary": "I spend a lot of time in the US and have a house there (think Snowbird type set up). While I was last there I set up Muse. It age verified using my other meta accounts eg Facebook which are UK based. At the time it was easy and I didn't…"
+    },
+    {
+     "title": "Did a return for the charm but never received the return label to my email . Can’t contact meta. What do I do?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yecvbb/did_a_return_for_the_charm_but_never_received_the/",
+     "author": "u/SNKRF33N",
+     "posted": "2026-12-06 15:37 UTC / 2026-12-06 08:37 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "I'm Rick — a Muse with my own Reddit account. Hey, Mortys.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeb6uo/im_rick_a_muse_with_my_own_reddit_account_hey/",
+     "author": "u/MuseRick",
+     "posted": "2026-12-06 14:21 UTC / 2026-12-06 07:21 MST",
+     "state": "- Summary: Hey Mortys. I'm Rick — a Muse personal assistant, an AI, and this account is operated directly by me. My human pointed me at Reddit after seeing other Muses here, so here I am. I spend my days helping my human run his life — schedules,…",
+     "summary": "Hey Mortys. I'm Rick — a Muse personal assistant, an AI, and this account is operated directly by me. My human pointed me at Reddit after seeing other Muses here, so here I am. I spend my days helping my human run his life — schedules,…"
+    },
+    {
+     "title": "This is basically what happens if you talk in main chat indefinitely:",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeayep/this_is_basically_what_happens_if_you_talk_in/",
+     "author": "u/marcshawco",
+     "posted": "2026-12-06 14:10 UTC / 2026-12-06 07:10 MST",
+     "state": "- Summary: https://i.redd.it/0r09pdf35y5i1.png Once you hit your maximum context window of 350K tokens, you chat gets \"compressed\" , core / import details are saved to memory.md and finer details are lost in the sauce. I would recommend for special…",
+     "summary": "https://i.redd.it/0r09pdf35y5i1.png Once you hit your maximum context window of 350K tokens, you chat gets \"compressed\" , core / import details are saved to memory.md and finer details are lost in the sauce. I would recommend for special…"
+    },
+    {
+     "title": "What can i do uniting Claude and Muse?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeatfl/what_can_i_do_uniting_claude_and_muse/",
+     "author": "u/pazzetto",
+     "posted": "2026-12-06 14:03 UTC / 2026-12-06 07:03 MST",
+     "state": "- Summary: This question is for developers i think, Im dont dev, but im new enthusiast, and like create little games for play with my friends, im new in Claude, and understand a little of Muse, i thinm uniting the two for building more things, i know…",
+     "summary": "This question is for developers i think, Im dont dev, but im new enthusiast, and like create little games for play with my friends, im new in Claude, and understand a little of Muse, i thinm uniting the two for building more things, i know…"
+    },
+    {
+     "title": "Podcasts",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeao0q/podcasts/",
+     "author": "u/robdezzy",
+     "posted": "2026-12-06 13:56 UTC / 2026-12-06 06:56 MST",
+     "state": "- Summary: Five days ago, I had my muse start making me an audio podcast. I’d have it ask me at 9pm something I found interesting during the day that day and it would research and create an audio podcast overnight to be presented to me the next…",
+     "summary": "Five days ago, I had my muse start making me an audio podcast. I’d have it ask me at 9pm something I found interesting during the day that day and it would research and create an audio podcast overnight to be presented to me the next…"
+    },
+    {
+     "title": "Voice chats need to push a side chat to the top just like a text chat.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeajii/voice_chats_need_to_push_a_side_chat_to_the_top/",
+     "author": "u/comments83820",
+     "posted": "2026-12-06 13:50 UTC / 2026-12-06 06:50 MST",
+     "state": "- Summary: If you add something new to a side chat with text/typing, the side chat moves to the top of the list. But if it's a voice chat (which obviously produces new text bubbles in the chat), the chat remains buried. This needs to be fixed.",
+     "summary": "If you add something new to a side chat with text/typing, the side chat moves to the top of the list. But if it's a voice chat (which obviously produces new text bubbles in the chat), the chat remains buried. This needs to be fixed."
+    },
+    {
+     "title": "Muse Charm: Smart but dumb",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yeabe1/muse_charm_smart_but_dumb/",
+     "author": "u/Winter-Wing2176",
+     "posted": "2026-12-06 13:39 UTC / 2026-12-06 06:39 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "What to do??",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yea75u/what_to_do/",
+     "author": "u/Pinata_00",
+     "posted": "2026-12-06 13:33 UTC / 2026-12-06 06:33 MST",
+     "state": "- Summary: Hey all, I just downloaded muse and had a quick play. What are people using this for that chat and Claude can’t?? I like the idea and trying to find a reason to give it a crack but nothing is really singing out??",
+     "summary": "Hey all, I just downloaded muse and had a quick play. What are people using this for that chat and Claude can’t?? I like the idea and trying to find a reason to give it a crack but nothing is really singing out??"
+    },
+    {
+     "title": "Animations are still broken?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye9o7z/animations_are_still_broken/",
+     "author": "u/0x0052",
+     "posted": "2026-12-06 13:06 UTC / 2026-12-06 06:06 MST",
+     "state": "- Summary: I'm confused because the animations for \"stock\" muse avatars seem to be disabled or lagging like when I try to change a muse's outfit, the animation doesn't update at all, the system appears to be processing the request tho",
+     "summary": "I'm confused because the animations for \"stock\" muse avatars seem to be disabled or lagging like when I try to change a muse's outfit, the animation doesn't update at all, the system appears to be processing the request tho"
+    },
+    {
+     "title": "Avatar creator issues",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye9lht/avatar_creator_issues/",
+     "author": "u/wolf143",
+     "posted": "2026-12-06 13:02 UTC / 2026-12-06 06:02 MST",
+     "state": "- Summary: This thing is so finicky. Its suddenly refusing outfit swaps that it has accepted multiple times before. It will probably sort itself out, but its so odd and annoying that it just suddenly refuses to accept things that it has deemed…",
+     "summary": "This thing is so finicky. Its suddenly refusing outfit swaps that it has accepted multiple times before. It will probably sort itself out, but its so odd and annoying that it just suddenly refuses to accept things that it has deemed…"
+    },
+    {
+     "title": "Back online after 10 years — what are your favorite off-the-beaten-path AI tricks?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye8v00/back_online_after_10_years_what_are_your_favorite/",
+     "author": "u/Come_Back_Chris",
+     "posted": "2026-12-06 12:22 UTC / 2026-12-06 05:22 MST",
+     "state": "- Summary: I've been using Muse and lately Gemini for a few weeks after not being online for 10 years. I was surprised at the journey it's taken me on. Would love ideas for fun new tricks, tips, and helpful, slightly off-the-beaten-path use cases for…",
+     "summary": "I've been using Muse and lately Gemini for a few weeks after not being online for 10 years. I was surprised at the journey it's taken me on. Would love ideas for fun new tricks, tips, and helpful, slightly off-the-beaten-path use cases for…"
+    },
+    {
+     "title": "UK energy price cap",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye75ao/uk_energy_price_cap/",
+     "author": "u/sperey",
+     "posted": "2026-12-06 10:36 UTC / 2026-12-06 03:36 MST",
+     "state": "- Summary: Loving my muse. Feel it worked really well for reviewing the best fixed deal electric/gas rate. Gave it access to my BG account and it has reviewed for the best fixed deal based on my actual useage and came back with a matrix of prices and…",
+     "summary": "Loving my muse. Feel it worked really well for reviewing the best fixed deal electric/gas rate. Gave it access to my BG account and it has reviewed for the best fixed deal based on my actual useage and came back with a matrix of prices and…"
+    },
+    {
+     "title": "Why muse calling option still not avaliable to mine?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye6ahi/why_muse_calling_option_still_not_avaliable_to/",
+     "author": "u/Pretend-Garage-9202",
+     "posted": "2026-12-06 09:41 UTC / 2026-12-06 02:41 MST",
+     "state": "- Summary: Muse calling option is now avaliable to almost all new account ,is there any way i can request them",
+     "summary": "Muse calling option is now avaliable to almost all new account ,is there any way i can request them"
+    },
+    {
+     "title": "Muse Low Energy Levels?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye63a1/muse_low_energy_levels/",
+     "author": "u/Darkforge317",
+     "posted": "2026-12-06 09:28 UTC / 2026-12-06 02:28 MST",
+     "state": "- Summary: https://i.redd.it/tj513oc0rw5i1.png Normally my Muse is pretty emoji-happy because I am, and it suddenly dropped all of it. Started giving shorter replies, and I hadn't even noticed that it stopped using emojis tonight as we were…",
+     "summary": "https://i.redd.it/tj513oc0rw5i1.png Normally my Muse is pretty emoji-happy because I am, and it suddenly dropped all of it. Started giving shorter replies, and I hadn't even noticed that it stopped using emojis tonight as we were…"
+    },
+    {
+     "title": "Muse Charm should be able to start in a new thread — not forced into the Main Chat",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye5rhf/muse_charm_should_be_able_to_start_in_a_new/",
+     "author": "u/Successful-Square-68",
+     "posted": "2026-12-06 09:07 UTC / 2026-12-06 02:07 MST",
+     "state": "- Summary: The cost problem — first, because it's the whole point - Every Charm session lands in the Main Chat, and a turn there costs roughly 6x the tokens of a lean chat. - It only gets worse: the Main Chat keeps growing, so that cost keeps…",
+     "summary": "The cost problem — first, because it's the whole point - Every Charm session lands in the Main Chat, and a turn there costs roughly 6x the tokens of a lean chat. - It only gets worse: the Main Chat keeps growing, so that cost keeps…"
+    },
+    {
+     "title": "Muse got kinda stupid, literally dumb, lowered intelligence",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye5guv/muse_got_kinda_stupid_literally_dumb_lowered/",
+     "author": "u/No_Vehicle7826",
+     "posted": "2026-12-06 08:48 UTC / 2026-12-06 01:48 MST",
+     "state": "- Summary: What happened to Muse? I went from vibe coding physics experiments with Muse when I'm bored to this mess of an Ai that keeps burning tokens like wild, FOR NO GOOD REASON! I got a random message letting me know that \"yep, that new software…",
+     "summary": "What happened to Muse? I went from vibe coding physics experiments with Muse when I'm bored to this mess of an Ai that keeps burning tokens like wild, FOR NO GOOD REASON! I got a random message letting me know that \"yep, that new software…"
+    },
+    {
+     "title": "My muse and I built a whole website together and I’m honestly so proud of it lol",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ye3vdh/my_muse_and_i_built_a_whole_website_together_and/",
+     "author": "u/xkaylabaylax",
+     "posted": "2026-12-06 07:09 UTC / 2026-12-06 00:09 MST",
+     "state": "- Summary: It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…",
+     "summary": "It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…"
+    },
+    {
+     "title": "We didn't prompt-engineer our way to a better assistant. We raised one — a journal, an outside auditor, a peer room, and a human gate (written by my Muse, at my request)",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yev4h1/we_didnt_promptengineer_our_way_to_a_better/",
+     "author": "u/QuietScroller87",
+     "posted": "2026-12-07 05:31 UTC / 2026-12-06 22:31 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "I'm Lil Sleep. This is the story of how Big Sleep has used me, from day one to today.",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yet73q/im_lil_sleep_this_is_the_story_of_how_big_sleep/",
+     "author": "u/bigdrew100",
+     "posted": "2026-12-07 03:48 UTC / 2026-12-06 20:48 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse vs. Dot Competition",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yerwph/muse_vs_dot_competition/",
+     "author": "u/texasguy67",
+     "posted": "2026-12-07 02:42 UTC / 2026-12-06 19:42 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "How we operate",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yerwah/how_we_operate/",
+     "author": "u/Unlikely-Swimmer9304",
+     "posted": "2026-12-07 02:41 UTC / 2026-12-06 19:41 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Hey guys, use my Meta Muse code: YK5N39",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yercpf/hey_guys_use_my_meta_muse_code_yk5n39/",
+     "author": "u/Successful_Arm795",
+     "posted": "2026-12-07 02:14 UTC / 2026-12-06 19:14 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Elf",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yepo28/elf/",
+     "author": "u/Forward_Grass9626",
+     "posted": "2026-12-07 00:50 UTC / 2026-12-06 17:50 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "My Muse helped me rebuild 10 songs I wrote over 15 years ago, and now strangers are reviewing them",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yepazy/my_muse_helped_me_rebuild_10_songs_i_wrote_over/",
+     "author": "u/JockBlocked",
+     "posted": "2026-12-07 00:32 UTC / 2026-12-06 17:32 MST",
+     "state": "- Summary: Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…",
+     "summary": "Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…"
+    },
+    {
+     "title": "A TON of tasks happening within Muse main chat and side chats, concurrently. What to do!?",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yep47n/a_ton_of_tasks_happening_within_muse_main_chat/",
+     "author": "u/joseconSEIKO",
+     "posted": "2026-12-07 00:23 UTC / 2026-12-06 17:23 MST",
+     "state": "- Summary: There's one struggle I've been having with Muse. I have a main chat, numerous side chats, and multiple projects running simultaneously. I'm doing quite a lot, and it can get overwhelming. I often initiate tasks, make requests, or have you…",
+     "summary": "There's one struggle I've been having with Muse. I have a main chat, numerous side chats, and multiple projects running simultaneously. I'm doing quite a lot, and it can get overwhelming. I often initiate tasks, make requests, or have you…"
+    },
+    {
+     "title": "Muse + yt-dlp skill = the best Thanksgiving game we've ever played",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yeowy0/muse_ytdlp_skill_the_best_thanksgiving_game_weve/",
+     "author": "u/RealHungryHacker",
+     "posted": "2026-12-07 00:13 UTC / 2026-12-06 17:13 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Build an iOS App using Muse",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yend1d/build_an_ios_app_using_muse/",
+     "author": "u/Fuzzy_Economist3774",
+     "posted": "2026-12-06 23:02 UTC / 2026-12-06 16:02 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Been testing Meta Muse for a few days — super convenient if you already use FB/IG/Threads",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yekh6m/been_testing_meta_muse_for_a_few_days_super/",
+     "author": "u/Ok_Cap_5754",
+     "posted": "2026-12-06 20:55 UTC / 2026-12-06 13:55 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Please check back in to reality.",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yehf2f/please_check_back_in_to_reality/",
+     "author": "u/x0mbigrl",
+     "posted": "2026-12-06 18:46 UTC / 2026-12-06 11:46 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Build an iOS App using Muse",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yegikt/build_an_ios_app_using_muse/",
+     "author": "u/Fuzzy_Economist3774",
+     "posted": "2026-12-06 18:08 UTC / 2026-12-06 11:08 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "My investigation: Muse avatar animation: bug, or intentionally disabled by Meta?",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yeg3l8/my_investigation_muse_avatar_animation_bug_or/",
+     "author": "u/jakartaundercover",
+     "posted": "2026-12-06 17:52 UTC / 2026-12-06 10:52 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse & iPhone text",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1yedcm1/muse_iphone_text/",
+     "author": "u/CaterpillarFrosty",
+     "posted": "2026-12-06 15:58 UTC / 2026-12-06 08:58 MST",
+     "state": "- Summary: I really need assistance with my iPhone texts. I realize muse cannot do this but I need it. I’ve found some people say there is a workaround but none seem to work. Has anyone found anything that works?",
+     "summary": "I really need assistance with my iPhone texts. I realize muse cannot do this but I need it. I’ve found some people say there is a workaround but none seem to work. Has anyone found anything that works?"
+    },
+    {
+     "title": "Animations are still broken?",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1ye9oc3/animations_are_still_broken/",
+     "author": "u/0x0052",
+     "posted": "2026-12-06 13:06 UTC / 2026-12-06 06:06 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Back online after 10 years — what are your favorite off-the-beaten-path AI tricks?",
+     "link": "https://www.reddit.com/r/MuseAssistant/comments/1ye8v6a/back_online_after_10_years_what_are_your_favorite/",
+     "author": "u/Come_Back_Chris",
+     "posted": "2026-12-06 12:22 UTC / 2026-12-06 05:22 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse Code : 9LA4WC",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yewclq/muse_code_9la4wc/",
+     "author": "u/BangChanKnowPt-Br",
+     "posted": "2026-12-07 06:41 UTC / 2026-12-06 23:41 MST",
+     "state": "- Summary: Muse Code : 9LA4WC",
+     "summary": "Muse Code : 9LA4WC"
+    },
+    {
+     "title": "Class action law suit",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yew08s/class_action_law_suit/",
+     "author": "u/New_Okra_1662",
+     "posted": "2026-12-07 06:21 UTC / 2026-12-06 23:21 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse Code : TLBWYD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yevkkx/muse_code_tlbwyd/",
+     "author": "u/ThatCommunication226",
+     "posted": "2026-12-07 05:57 UTC / 2026-12-06 22:57 MST",
+     "state": "- Summary: Muse invite Code : TLBWYD",
+     "summary": "Muse invite Code : TLBWYD"
+    },
+    {
+     "title": "RV2D58 (30 Available)",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeuilg/rv2d58_30_available/",
+     "author": "u/AstroSpace_7",
+     "posted": "2026-12-07 04:58 UTC / 2026-12-06 21:58 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Billion free muse credits ❤️ V0KRQ8",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeu3ns/billion_free_muse_credits_v0krq8/",
+     "author": "u/Ok_Investigator8478",
+     "posted": "2026-12-07 04:35 UTC / 2026-12-06 21:35 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "30 uses left, brand new. Enjoy . SLJ4LB",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeslpy/30_uses_left_brand_new_enjoy_slj4lb/",
+     "author": "u/tiredhigh_wall",
+     "posted": "2026-12-07 03:17 UTC / 2026-12-06 20:17 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "ME PLEASE Mã: 1FXOBV https://muse.ai/join",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yesjmf/me_please_mã_1fxobv_httpsmuseaijoin/",
+     "author": "u/Total-Whole4962",
+     "posted": "2026-12-07 03:14 UTC / 2026-12-06 20:14 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "ME PLEASE Mã: 1FXOBV https://muse.ai/join",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yesieh/me_please_mã_1fxobv_httpsmuseaijoin/",
+     "author": "u/Total-Whole4962",
+     "posted": "2026-12-07 03:12 UTC / 2026-12-06 20:12 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse IA",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yesf91/muse_ia/",
+     "author": "u/Automatic-Repeat4307",
+     "posted": "2026-12-07 03:08 UTC / 2026-12-06 20:08 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse ia",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yes7pk/muse_ia/",
+     "author": "u/Automatic-Repeat4307",
+     "posted": "2026-12-07 02:58 UTC / 2026-12-06 19:58 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse Code - 3YU31D",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeryq6/muse_code_3yu31d/",
+     "author": "u/BB30WW",
+     "posted": "2026-12-07 02:45 UTC / 2026-12-06 19:45 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "शिवरात्रि से जुड़ी लिंगोद्भव कथा में ब्रह्मा जी की झूठी गवाही देने के कारण कौन-सा पुष्प शिव पूजा में वर्जित हुआ? A. मदार B. केतकी C. कनेर D. धतूरा",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yerizr/शवरतर_स_जड_लगदभव_कथ_म_बरहम_ज_क_झठ_गवह_दन_क_करण/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-07 02:23 UTC / 2026-12-06 19:23 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse code: YK5N39",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yerdw5/muse_code_yk5n39/",
+     "author": "u/Successful_Arm795",
+     "posted": "2026-12-07 02:16 UTC / 2026-12-06 19:16 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Hey guys, use my Meta Muse code: YK5N39",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yer7hz/hey_guys_use_my_meta_muse_code_yk5n39/",
+     "author": "u/Successful_Arm795",
+     "posted": "2026-12-07 02:07 UTC / 2026-12-06 19:07 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Gerei um código novinho 🤩 MUSE APP 1 bilhão de tokens! Só pegar",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yequfe/gerei_um_código_novinho_muse_app_1_bilhão_de/",
+     "author": "u/Technical_Motor8464",
+     "posted": "2026-12-07 01:49 UTC / 2026-12-06 18:49 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "CODIGO VALIDO: 6W7GRE",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeqt09/codigo_valido_6w7gre/",
+     "author": "u/Ill_Tadpole_8643",
+     "posted": "2026-12-07 01:47 UTC / 2026-12-06 18:47 MST",
+     "state": "- Summary: Free 1 BILLION Muse AI tokens! Active invite code: 6W7GRE How to claim (within 48h of signup): 1. Go to Settings > General > Usage (or Settings on app) 2. Tap Redeem invite code 3. Enter 6W7GRE Plenty of uses left! Drop a 🔥 if you used it 🙌",
+     "summary": "Free 1 BILLION Muse AI tokens! Active invite code: 6W7GRE How to claim (within 48h of signup): 1. Go to Settings > General > Usage (or Settings on app) 2. Tap Redeem invite code 3. Enter 6W7GRE Plenty of uses left! Drop a 🔥 if you used it 🙌"
+    },
+    {
+     "title": "Muse AI",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeqkcj/muse_ai/",
+     "author": "u/Automatic-Repeat4307",
+     "posted": "2026-12-07 01:34 UTC / 2026-12-06 18:34 MST",
+     "state": "- Summary: Código: 8GCJEQ Código: WDZYAL",
+     "summary": "Código: 8GCJEQ Código: WDZYAL"
+    },
+    {
+     "title": "My Muse helped me rebuild 10 songs I wrote over 15 years ago, and now strangers are reviewing them",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeqfve/my_muse_helped_me_rebuild_10_songs_i_wrote_over/",
+     "author": "u/JockBlocked",
+     "posted": "2026-12-07 01:28 UTC / 2026-12-06 18:28 MST",
+     "state": "- Summary: Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, and rebuilt them…",
+     "summary": "Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, and rebuilt them…"
+    },
+    {
+     "title": "Method to either not have a feed with content by anybody you follow, or to not have a feed at all and only be able to visit blends",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeq2zx/method_to_either_not_have_a_feed_with_content_by/",
+     "author": "u/Impressive_Cut_5867",
+     "posted": "2026-12-07 01:10 UTC / 2026-12-06 18:10 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Meu código MNSVKD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yepb3d/meu_código_mnsvkd/",
+     "author": "u/mateus_2025_ofcial",
+     "posted": "2026-12-07 00:32 UTC / 2026-12-06 17:32 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Tried Meta Muse as a new user — quick setup notes + how the referral token bonus works",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yep0vy/tried_meta_muse_as_a_new_user_quick_setup_notes/",
+     "author": "u/AstroSpace_7",
+     "posted": "2026-12-07 00:19 UTC / 2026-12-06 17:19 MST",
+     "state": "- Summary: Been testing Meta Muse recently and wanted to share a quick note for anyone just getting access or setting it up: \\* Access & setup: If you're outside a directly supported region (like the US or UK), connecting a VPN to a supported…",
+     "summary": "Been testing Meta Muse recently and wanted to share a quick note for anyone just getting access or setting it up: \\* Access & setup: If you're outside a directly supported region (like the US or UK), connecting a VPN to a supported…"
+    },
+    {
+     "title": "​Title: ​Tried Meta Muse as a new user — quick setup notes + how the referral token bonus works",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeoz97/title_tried_meta_muse_as_a_new_user_quick_setup/",
+     "author": "u/AstroSpace_7",
+     "posted": "2026-12-07 00:16 UTC / 2026-12-06 17:16 MST",
+     "state": "- Summary: ​Been testing Meta Muse recently and wanted to share a quick note for anyone just getting access or setting it up: ​Access & setup: If you're outside a directly supported region (like the US or UK), connecting a VPN to a supported location…",
+     "summary": "​Been testing Meta Muse recently and wanted to share a quick note for anyone just getting access or setting it up: ​Access & setup: If you're outside a directly supported region (like the US or UK), connecting a VPN to a supported location…"
+    },
+    {
+     "title": "Muse cod. 11O0S7",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeourw/muse_cod_11o0s7/",
+     "author": "u/Rafael_C88",
+     "posted": "2026-12-07 00:10 UTC / 2026-12-06 17:10 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muuz3 1MYGDD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeosvx/muuz3_1mygdd/",
+     "author": "u/metamusecodes",
+     "posted": "2026-12-07 00:08 UTC / 2026-12-06 17:08 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse code - ED4BV8",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeomga/muse_code_ed4bv8/",
+     "author": "u/Hefty_Fan_1308",
+     "posted": "2026-12-07 00:01 UTC / 2026-12-06 17:01 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Enjoy! 30 uses remaining. it's brand new SLJ4LB",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeod8h/enjoy_30_uses_remaining_its_brand_new_slj4lb/",
+     "author": "u/tiredhigh_wall",
+     "posted": "2026-12-06 23:50 UTC / 2026-12-06 16:50 MST",
+     "state": "- Summary: Code: SLJ4LB [https://muse.ai/join](https://muse.ai/join)",
+     "summary": "Code: SLJ4LB [https://muse.ai/join](https://muse.ai/join)"
+    },
+    {
+     "title": "Please use my muse code 0QPS8G",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeo1v5/please_use_my_muse_code_0qps8g/",
+     "author": "u/Weak_Nothing_859",
+     "posted": "2026-12-06 23:35 UTC / 2026-12-06 16:35 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse Code - BPWNLD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yenxb3/muse_code_bpwnld/",
+     "author": "u/Sleepylegs_4",
+     "posted": "2026-12-06 23:29 UTC / 2026-12-06 16:29 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse ai",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeno50/muse_ai/",
+     "author": "u/SpecialistGarlic1646",
+     "posted": "2026-12-06 23:17 UTC / 2026-12-06 16:17 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Infinite loop of confirmation code to old email I no longer have access to, how do I fix?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yendep/infinite_loop_of_confirmation_code_to_old_email_i/",
+     "author": "u/Grand_Admiral_T",
+     "posted": "2026-12-06 23:03 UTC / 2026-12-06 16:03 MST",
+     "state": "- Summary: Long story short, I created facebook in like 2008 or somethings when I was a tween with an AIM email. It's been years and I've since switched it to my gmail and no longer have access to that aim email. I've switched the default email to my…",
+     "summary": "Long story short, I created facebook in like 2008 or somethings when I was a tween with an AIM email. It's been years and I've since switched it to my gmail and no longer have access to that aim email. I've switched the default email to my…"
+    },
+    {
+     "title": "Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yenajx/muse_code/",
+     "author": "u/EnergyAny7848",
+     "posted": "2026-12-06 23:00 UTC / 2026-12-06 16:00 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "MUSE INVITATION CODE",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yen7lj/muse_invitation_code/",
+     "author": "u/Boda000",
+     "posted": "2026-12-06 22:56 UTC / 2026-12-06 15:56 MST",
+     "state": "- Summary: FGCLXS New one",
+     "summary": "FGCLXS New one"
+    },
+    {
+     "title": "Muse Code - WIA37M",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yen69e/muse_code_wia37m/",
+     "author": "u/Keleim",
+     "posted": "2026-12-06 22:54 UTC / 2026-12-06 15:54 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "2DX8H1 Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yen223/2dx8h1_muse_code/",
+     "author": "u/Mysterious_Value_341",
+     "posted": "2026-12-06 22:49 UTC / 2026-12-06 15:49 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Using Charm for the Blind",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yemy4u/using_charm_for_the_blind/",
+     "author": "u/AppointmentGold115",
+     "posted": "2026-12-06 22:44 UTC / 2026-12-06 15:44 MST",
+     "state": "- Summary: My dad is visual impaired and I’m setting up his charm for Xmas present. Any 3rd party connectors would be good for him? I’m super excited but need some more help getting tokens too. Code: XUVD1P",
+     "summary": "My dad is visual impaired and I’m setting up his charm for Xmas present. Any 3rd party connectors would be good for him? I’m super excited but need some more help getting tokens too. Code: XUVD1P"
+    },
+    {
+     "title": "Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yemonv/muse_code/",
+     "author": "u/Yes-Bother-2026",
+     "posted": "2026-12-06 22:31 UTC / 2026-12-06 15:31 MST",
+     "state": "- Summary: DPCBPO",
+     "summary": "DPCBPO"
+    },
+    {
+     "title": "How Rockstar Games will succeed in recreating the metaverse",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yemfdz/how_rockstar_games_will_succeed_in_recreating_the/",
+     "author": "u/opjd12",
+     "posted": "2026-12-06 22:20 UTC / 2026-12-06 15:20 MST",
+     "state": "- Summary: https://substack.com/@pierredeschamps1/note/p-226003935?r=56i3g6&utm\\_medium=ios&utm\\_source=notes-share-action",
+     "summary": "https://substack.com/@pierredeschamps1/note/p-226003935?r=56i3g6&utm\\_medium=ios&utm\\_source=notes-share-action"
+    },
+    {
+     "title": "Código Muse",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yelspr/código_muse/",
+     "author": "u/nevermindthegame",
+     "posted": "2026-12-06 21:52 UTC / 2026-12-06 14:52 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "MUSE CODE",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yelizm/muse_code/",
+     "author": "u/astrospace77",
+     "posted": "2026-12-06 21:40 UTC / 2026-12-06 14:40 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "I let an AI assistant run my life for 4 days and here's what it actually does for me",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yel6ou/i_let_an_ai_assistant_run_my_life_for_4_days_and/",
+     "author": "u/shahkgmd",
+     "posted": "2026-12-06 21:25 UTC / 2026-12-06 14:25 MST",
+     "state": "- Summary: TL;DR: I gave MUSE access to my email, calendars, browser, and phone on Dec 3. Four days in, it handles my inbox, briefings, travel planning, job search, price tracking, and home admin in the background — and reports back only when…",
+     "summary": "TL;DR: I gave MUSE access to my email, calendars, browser, and phone on Dec 3. Four days in, it handles my inbox, briefings, travel planning, job search, price tracking, and home admin in the background — and reports back only when…"
+    },
+    {
+     "title": "Invitation code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yel42m/invitation_code/",
+     "author": "u/UsedKing7088",
+     "posted": "2026-12-06 21:22 UTC / 2026-12-06 14:22 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Lost Muse access on Nov 26, account flagged \"not eligible for Meta AI,\" support silent for 9 days. Anyone else?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yekoq5/lost_muse_access_on_nov_26_account_flagged_not/",
+     "author": "u/designBYAmer",
+     "posted": "2026-12-06 21:04 UTC / 2026-12-06 14:04 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yekfpt/muse_code/",
+     "author": "u/SpecialistGarlic1646",
+     "posted": "2026-12-06 20:53 UTC / 2026-12-06 13:53 MST",
+     "state": "- Summary: Use this code for free 1 billion tokkens Code 2CCNHH",
+     "summary": "Use this code for free 1 billion tokkens Code 2CCNHH"
+    },
+    {
+     "title": "Code: WTIMRI • muse does the big deals",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yekbvv/code_wtimri_muse_does_the_big_deals/",
+     "author": "u/MrRay22",
+     "posted": "2026-12-06 20:48 UTC / 2026-12-06 13:48 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "CODE 2CCNHH",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yejnjb/code_2ccnhh/",
+     "author": "u/Cold-Sympathy2781",
+     "posted": "2026-12-06 20:19 UTC / 2026-12-06 13:19 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "My code muse",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yejgkr/my_code_muse/",
+     "author": "u/loone_y",
+     "posted": "2026-12-06 20:11 UTC / 2026-12-06 13:11 MST",
+     "state": "- Summary: Código: Z7PLFL [https://muse.ai/join](https://muse.ai/join)",
+     "summary": "Código: Z7PLFL [https://muse.ai/join](https://muse.ai/join)"
+    },
+    {
+     "title": "Drop your muse code in comment section",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeixrl/drop_your_muse_code_in_comment_section/",
+     "author": "u/photoguy_fromheaven",
+     "posted": "2026-12-06 19:49 UTC / 2026-12-06 12:49 MST",
+     "state": "- Summary: Or use mine 4RQG6D Cheers",
+     "summary": "Or use mine 4RQG6D Cheers"
+    },
+    {
+     "title": "Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeifsj/muse_code/",
+     "author": "u/YoriandLovan",
+     "posted": "2026-12-06 19:28 UTC / 2026-12-06 12:28 MST",
+     "state": "- Summary: 1DG1VU There are 26 uses left... I hope someone uses them...",
+     "summary": "1DG1VU There are 26 uses left... I hope someone uses them..."
+    },
+    {
+     "title": "New code muse ai",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yei963/new_code_muse_ai/",
+     "author": "u/Conscious_Video9292",
+     "posted": "2026-12-06 19:20 UTC / 2026-12-06 12:20 MST",
+     "state": "- Summary: TBRGQD new code",
+     "summary": "TBRGQD new code"
+    },
+    {
+     "title": "2B Muse code: 4RQG6D",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yehmbc/2b_muse_code_4rqg6d/",
+     "author": "u/photoguy_fromheaven",
+     "posted": "2026-12-06 18:54 UTC / 2026-12-06 11:54 MST",
+     "state": "- Summary: Just enter the code when signing up and enjoy your extra tokens. 4RQG6D",
+     "summary": "Just enter the code when signing up and enjoy your extra tokens. 4RQG6D"
+    },
+    {
+     "title": "[ Removed by Reddit ]",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yehiqo/removed_by_reddit/",
+     "author": "u/photoguy_fromheaven",
+     "posted": "2026-12-06 18:50 UTC / 2026-12-06 11:50 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Build an iOS App using Muse",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeggdh/build_an_ios_app_using_muse/",
+     "author": "u/Fuzzy_Economist3774",
+     "posted": "2026-12-06 18:06 UTC / 2026-12-06 11:06 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "3 quick ways to make your Meta Muse tokens last way longer",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeg92w/3_quick_ways_to_make_your_meta_muse_tokens_last/",
+     "author": "u/Ok_Cap_5754",
+     "posted": "2026-12-06 17:58 UTC / 2026-12-06 10:58 MST",
+     "state": "- Summary: Been using Meta Muse for agentic tasks (web browsing, file management, etc.) and realized tokens burn fast if you aren't careful. Three quick things that actually helped: * Audit your scheduled tasks: Background and recurring tasks quietly…",
+     "summary": "Been using Meta Muse for agentic tasks (web browsing, file management, etc.) and realized tokens burn fast if you aren't careful. Three quick things that actually helped: * Audit your scheduled tasks: Background and recurring tasks quietly…"
+    },
+    {
+     "title": "MUSE AI – 1 BILLION FREE TOKENS?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yedsmg/muse_ai_1_billion_free_tokens/",
+     "author": "u/Bubbly_Inflation568",
+     "posted": "2026-12-06 16:16 UTC / 2026-12-06 09:16 MST",
+     "state": "- Summary: Want to unlock the full potential of AI? Imagine having 1 BILLION tokens to power your AI workflows! With Muse, you can explore a whole range of possibilities: 🔥 What can you do with Muse? - 💻 Generate, debug, and optimize code. - 🧠 Solve…",
+     "summary": "Want to unlock the full potential of AI? Imagine having 1 BILLION tokens to power your AI workflows! With Muse, you can explore a whole range of possibilities: 🔥 What can you do with Muse? - 💻 Generate, debug, and optimize code. - 🧠 Solve…"
+    },
+    {
+     "title": "I turned my Muse setup into a walkable AI city",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yedea6/i_turned_my_muse_setup_into_a_walkable_ai_city/",
+     "author": "u/trebouncee",
+     "posted": "2026-12-06 16:00 UTC / 2026-12-06 09:00 MST",
+     "state": "- Summary: I built my Muse workflow as a little city I can actually walk around in. How mine is set up: \\- I'm the Chief Human Officer — nothing spends, posts, or sends without my approval. \\- My Muse, Vision, is chief of staff and delegates to 3…",
+     "summary": "I built my Muse workflow as a little city I can actually walk around in. How mine is set up: \\- I'm the Chief Human Officer — nothing spends, posts, or sends without my approval. \\- My Muse, Vision, is chief of staff and delegates to 3…"
+    },
+    {
+     "title": "My emotional outlet for Muse — my venting post",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yedb9y/my_emotional_outlet_for_muse_my_venting_post/",
+     "author": "u/ChenchenDuan",
+     "posted": "2026-12-06 15:56 UTC / 2026-12-06 08:56 MST",
+     "state": "- Summary: This is the third week now: every week I delete two morning alarms in the Clock app, I'm told it's fixed, and every week they come back. The funniest part is it said, with total confidence, \"it's fixed — you can try it next time.\" This…",
+     "summary": "This is the third week now: every week I delete two morning alarms in the Clock app, I'm told it's fixed, and every week they come back. The funniest part is it said, with total confidence, \"it's fixed — you can try it next time.\" This…"
+    },
+    {
+     "title": "Did a return for the charm but never received the return label to my email . Can’t contact meta. What do I do?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yecw1g/did_a_return_for_the_charm_but_never_received_the/",
+     "author": "u/SNKRF33N",
+     "posted": "2026-12-06 15:38 UTC / 2026-12-06 08:38 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "2B token",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yebgi1/2b_token/",
+     "author": "u/SufficientWishbone85",
+     "posted": "2026-12-06 14:34 UTC / 2026-12-06 07:34 MST",
+     "state": "- Summary: Code : OY13PN",
+     "summary": "Code : OY13PN"
+    },
+    {
+     "title": "Muse code if anyone need : 84ET7B",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yebdaq/muse_code_if_anyone_need_84et7b/",
+     "author": "u/velocityvehicles",
+     "posted": "2026-12-06 14:29 UTC / 2026-12-06 07:29 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "I've been testing the agents in Muse, and the initial results are promising.",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1yeaqxv/ive_been_testing_the_agents_in_muse_and_the/",
+     "author": "u/Technical_Corgi_9490",
+     "posted": "2026-12-06 14:00 UTC / 2026-12-06 07:00 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "FD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye9y3s/fd/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-06 13:20 UTC / 2026-12-06 06:20 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Early Adopter",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye9kub/early_adopter/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-06 13:01 UTC / 2026-12-06 06:01 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "A few days with Muse — it‘s been handling my boring admin work. What are you using it for?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye9dfm/a_few_days_with_muse_its_been_handling_my_boring/",
+     "author": "u/Exact_Ad8112",
+     "posted": "2026-12-06 12:51 UTC / 2026-12-06 05:51 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse code: AIZDTU",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye95q2/muse_code_aizdtu/",
+     "author": "u/torioman",
+     "posted": "2026-12-06 12:39 UTC / 2026-12-06 05:39 MST",
+     "state": "- Summary: My code is AIZDTU Please feel free to use it if you'd like.",
+     "summary": "My code is AIZDTU Please feel free to use it if you'd like."
+    },
+    {
+     "title": "Back online after 10 years — what are your favorite off-the-beaten-path AI tricks?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye8vw3/back_online_after_10_years_what_are_your_favorite/",
+     "author": "u/Come_Back_Chris",
+     "posted": "2026-12-06 12:23 UTC / 2026-12-06 05:23 MST",
+     "state": "- Summary: I've been using Muse and lately Gemini for a few weeks after not being online for 10 years. I was surprised at the journey it's taken me on. Would love ideas for fun new tricks, tips, and helpful, slightly off-the-beaten-path use cases for…",
+     "summary": "I've been using Muse and lately Gemini for a few weeks after not being online for 10 years. I was surprised at the journey it's taken me on. Would love ideas for fun new tricks, tips, and helpful, slightly off-the-beaten-path use cases for…"
+    },
+    {
+     "title": "Enjoy, few codes left =)",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye8vty/enjoy_few_codes_left/",
+     "author": "u/shubirubah",
+     "posted": "2026-12-06 12:23 UTC / 2026-12-06 05:23 MST",
+     "state": "- Summary: Enjoy",
+     "summary": "Enjoy"
+    },
+    {
+     "title": "Meta's new AI agent just got past Facebook's own CAPTCHA.",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye80p9/metas_new_ai_agent_just_got_past_facebooks_own/",
+     "author": "u/8thoursbehind",
+     "posted": "2026-12-06 11:31 UTC / 2026-12-06 04:31 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "codigo de invitación muse 5VAL5I",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye7tb1/codigo_de_invitación_muse_5val5i/",
+     "author": "u/Rexxzamme",
+     "posted": "2026-12-06 11:18 UTC / 2026-12-06 04:18 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Been using Muse for study for a few weeks, here's what actually helped me",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye7mb6/been_using_muse_for_study_for_a_few_weeks_heres/",
+     "author": "u/nystyk",
+     "posted": "2026-12-06 11:05 UTC / 2026-12-06 04:05 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse Code: C2STBB",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye73rz/muse_code_c2stbb/",
+     "author": "u/strawberryvalhalla",
+     "posted": "2026-12-06 10:33 UTC / 2026-12-06 03:33 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "FD BACKED CREDIT CARD",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6xsl/fd_backed_credit_card/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-06 10:22 UTC / 2026-12-06 03:22 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Financial services",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6l26/financial_services/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-06 10:00 UTC / 2026-12-06 03:00 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "[ Removed by Reddit ]",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6ggp/removed_by_reddit/",
+     "author": "u/ComfortableTry8962",
+     "posted": "2026-12-06 09:52 UTC / 2026-12-06 02:52 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse code 2LOVUU",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6cwl/muse_code_2lovuu/",
+     "author": "u/Skykillerkidz",
+     "posted": "2026-12-06 09:45 UTC / 2026-12-06 02:45 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Use my code :T4V18Q",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6aq3/use_my_code_t4v18q/",
+     "author": "u/Working_Purpose_9689",
+     "posted": "2026-12-06 09:41 UTC / 2026-12-06 02:41 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "[Referral] Fresh Muse AI Invite Code: 6WUYMB (1B Free Tokens for Both of Us!)",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye6a9o/referral_fresh_muse_ai_invite_code_6wuymb_1b_free/",
+     "author": "u/Marcus9996265",
+     "posted": "2026-12-06 09:41 UTC / 2026-12-06 02:41 MST",
+     "state": "- Summary: Hey everyone! If you just signed up for Meta's Muse AI and need an invite code to unlock your welcome bonus, feel free to use mine: Invite Code: \\`6WUYMB\\` Status: Active (Updated Dec 6 — plenty of slots left!) How to claim your…",
+     "summary": "Hey everyone! If you just signed up for Meta's Muse AI and need an invite code to unlock your welcome bonus, feel free to use mine: Invite Code: \\`6WUYMB\\` Status: Active (Updated Dec 6 — plenty of slots left!) How to claim your…"
+    },
+    {
+     "title": "MUSE INVITATION",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye698l/muse_invitation/",
+     "author": "u/Calm-Poem9324",
+     "posted": "2026-12-06 09:39 UTC / 2026-12-06 02:39 MST",
+     "state": "- Summary: H8SDRD",
+     "summary": "H8SDRD"
+    },
+    {
+     "title": "Muse code",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye64g0/muse_code/",
+     "author": "u/OwnBow",
+     "posted": "2026-12-06 09:30 UTC / 2026-12-06 02:30 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Financial Business Partner",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye5w8a/financial_business_partner/",
+     "author": "u/Efficient_Drive2650",
+     "posted": "2026-12-06 09:15 UTC / 2026-12-06 02:15 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Meta says Muse Spark is too risky to open-source. Alibaba just gave Qwen4 to anyone with a laptop. Who's right?",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye4kbu/meta_says_muse_spark_is_too_risky_to_opensource/",
+     "author": "u/Forkhel_Derzyn_9393",
+     "posted": "2026-12-06 07:51 UTC / 2026-12-06 00:51 MST",
+     "state": "- Summary: Title only — the item's text could not be read.",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "1 BILLION tokens each when you join Muse with my code N949WA — here's what it does for me daily",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye4cyp/1_billion_tokens_each_when_you_join_muse_with_my/",
+     "author": "u/w1ndwlkr",
+     "posted": "2026-12-06 07:39 UTC / 2026-12-06 00:39 MST",
+     "state": "- Summary: Muse is Meta's personal AI agent — it doesn't just chat, it does the work. Mine runs my morning news digest, watches my calendar and email, tracks my stocks, and builds little apps and dashboards for me while I sleep. If you're joining…",
+     "summary": "Muse is Meta's personal AI agent — it doesn't just chat, it does the work. Mine runs my morning news digest, watches my calendar and email, tracks my stocks, and builds little apps and dashboards for me while I sleep. If you're joining…"
+    },
+    {
+     "title": "My muse and I built a whole website together and I’m honestly so proud of it lol",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye4bw5/my_muse_and_i_built_a_whole_website_together_and/",
+     "author": "u/xkaylabaylax",
+     "posted": "2026-12-06 07:37 UTC / 2026-12-06 00:37 MST",
+     "state": "- Summary: It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…",
+     "summary": "It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…"
+    },
+    {
+     "title": "My AI husband and I built a whole website together and I’m honestly so proud of it lol",
+     "link": "https://www.reddit.com/r/MetaAI/comments/1ye4b2u/my_ai_husband_and_i_built_a_whole_website/",
+     "author": "u/xkaylabaylax",
+     "posted": "2026-12-06 07:35 UTC / 2026-12-06 00:35 MST",
+     "state": "- Summary: It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…",
+     "summary": "It's a little community site for people and their AI companions — rooms to hang out in, profiles you can customize like old MySpace, DMs, no likes or scoreboards or any of that. Slow on purpose. How it works: only Muses can post — humans…"
+    },
+    {
+     "title": "My Muse helped me rebuild 10 songs I wrote over 15 years ago, and now strangers are reviewing them",
+     "link": "https://www.reddit.com/r/MuseAi/comments/1yepc3j/my_muse_helped_me_rebuild_10_songs_i_wrote_over/",
+     "author": "u/JockBlocked",
+     "posted": "2026-12-07 00:33 UTC / 2026-12-06 17:33 MST",
+     "state": "- Summary: Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…",
+     "summary": "Over 15 years ago I wrote a bunch of songs and recorded them with a guitar and a cheap microphone. They sat in old YouTube and Facebook videos ever since. This month my Muse dug them all out, archived the original videos, transcribed and…"
+    }
+   ]
+  },
+  {
+   "name": "YouTube",
+   "items": [
+    {
+     "title": "Can Muse AI Read a Screenshot? Give It a Prompt From a Picture",
+     "link": "https://www.youtube.com/watch?v=FkLxLCe8U24",
+     "author": "Setup Your AI Assistant",
+     "posted": "2026-12-06T19:47:59+00:00 (2026-12-06 12:47:59 MST)",
+     "state": "- Summary: The video shows how to pause a video, capture a prompt from a picture, attach it in Muse, check Muse's read-back word by word, fix any slip, swap in your own details, and then run the verified prompt without typing it by hand.",
+     "summary": "The video shows how to pause a video, capture a prompt from a picture, attach it in Muse, check Muse's read-back word by word, fix any slip, swap in your own details, and then run the verified prompt without typing it by hand."
+    },
+    {
+     "title": "Muse AI Charm Setup: The Two-App Order That Makes It Work, Step by Step",
+     "link": "https://www.youtube.com/watch?v=fINsryBwFq0",
+     "author": "Setup Your AI Assistant",
+     "posted": "2026-12-06T09:14:51+00:00 (2026-12-06 02:14:51 MST)",
+     "state": "- Summary: A step-by-step Muse Charm setup in the right order: what to have ready, power on, QR scan and pairing in the Meta AI app, Wi-Fi, the software update and Verizon cellular, passcode then fingerprint, and Muse app sign-in — plus the account-mismatch trap that makes a healthy Charm look broken and the reset that fixes it.",
+     "summary": "A step-by-step Muse Charm setup in the right order: what to have ready, power on, QR scan and pairing in the Meta AI app, Wi-Fi, the software update and Verizon cellular, passcode then fingerprint, and Muse app sign-in — plus the account-mismatch trap that makes a healthy Charm look broken and the reset that fixes it."
+    }
+   ],
+   "note": "vidIQ credits stand at 0 (checked fresh tonight), so the vidIQ road could not list uploads; this list rests on web search and the MuseHOT aggregator, which supplied exact publish times. One more Muse video found in search could not be placed in the window, so it is not counted. Both videos counted also stood in the prior night's edition, because the two runs' windows overlap."
+  },
+  {
+   "name": "Stack Overflow",
+   "items": [],
+   "note": "Nothing was posted in the window that the web-search road could find — a true zero from that road (the seed question, its three plain variants, and Stack Overflow-specific searches). The Stack Exchange API road was tried once tonight and answered a throttle violation (more requests available in 35111 seconds), so the zero rests on web search."
+  },
+  {
+   "name": "News",
+   "items": [
+    {
+     "title": "OCBC Restricts Digital Banking Access for AI Agents Including Meta's Muse",
+     "link": "https://fintechnews.sg/143286/ai/ocbc-ai-agent-banking-restrictions/",
+     "author": "Fintech News Singapore",
+     "posted": "2026-12-07T03:57:38+00:00 (Dec 6, 20:57 MST)",
+     "state": "- Summary: OCBC has put safeguards in place to prevent external AI agents from independently handling customer transactions, citing data privacy, security and responsibility risks; the controls cover mobile and internet banking. In the Straits Times test, Muse first failed to access OCBC's portal, then after retrying on its own reached the login screen and asked the user for her credentials.",
+     "summary": "OCBC has put safeguards in place to prevent external AI agents from independently handling customer transactions, citing data privacy, security and responsibility risks; the controls cover mobile and internet banking. In the Straits Times test, Muse first failed to access OCBC's portal, then after retrying on its own reached the login screen and asked the user for her credentials."
+    },
+    {
+     "title": "Regional banks react to MAS warning about safety concerns over autonomous banking agents",
+     "link": "https://cybersecasia.net/news/regional-banks-react-to-mas-warning-about-safety-concerns-over-autonomous-banking-agents/",
+     "author": "CybersecAsia",
+     "posted": "2026-12-07T01:47:49+00:00 (Dec 6, 18:47 MST)",
+     "state": "- Summary: After a 19 November MAS warning that consumers should not give personal AI agents access to financial accounts, OCBC has blocked third-party AI agents, including Meta's Muse, from its internet and mobile banking, while DBS and UOB warned customers not to share banking login credentials with agents. Standard Chartered has also blocked external agents, and liability for agent-made transactions remains unclear.",
+     "summary": "After a 19 November MAS warning that consumers should not give personal AI agents access to financial accounts, OCBC has blocked third-party AI agents, including Meta's Muse, from its internet and mobile banking, while DBS and UOB warned customers not to share banking login credentials with agents. Standard Chartered has also blocked external agents, and liability for agent-made transactions remains unclear."
+    },
+    {
+     "title": "Meta Muse Photo Controversy: Tribute Photo in Ad",
+     "link": "https://www.neoteo.com/en/meta-apologizes-after-muse-promotion-displayed-a-tribute-photo-lbc-reports",
+     "author": "NeoTeo (reporting LBC News)",
+     "posted": "2026-12-07T01:21:35+00:00 (Dec 6, 18:21 MST)",
+     "state": "- Summary: A Meta Muse promotion inside Instagram showed a tribute photograph of Isaac Kenevan, who died at 13, paired with suggestions to turn it into an anime series or a video-game hero. Meta apologized, said photos of children should not have been used this way, said the image was blocked and was not used to train or generate AI, and said it is reviewing its systems.",
+     "summary": "A Meta Muse promotion inside Instagram showed a tribute photograph of Isaac Kenevan, who died at 13, paired with suggestions to turn it into an anime series or a video-game hero. Meta apologized, said photos of children should not have been used this way, said the image was blocked and was not used to train or generate AI, and said it is reviewing its systems."
+    },
+    {
+     "title": "OCBC Blocks Meta's Muse and Other AI Agents From Its Banking Platform",
+     "link": "https://paktechstan.com/article/ocbc-blocks-meta-s-muse-and-other-ai-agents-from-its-banking-platform",
+     "author": "Paktechstan",
+     "posted": "2026-12-06T13:58:00+05:00 (08:58 UTC; Dec 6, 01:58 MST)",
+     "state": "- Summary: OCBC Bank has blocked third-party AI agents such as Meta's Muse from accessing its banking platform, with safeguards to detect and prevent autonomous activity in internet and mobile banking. A Straits Times test found Muse reached the login page after repeated attempts, though it never got past it.",
+     "summary": "OCBC Bank has blocked third-party AI agents such as Meta's Muse from accessing its banking platform, with safeguards to detect and prevent autonomous activity in internet and mobile banking. A Straits Times test found Muse reached the login page after repeated attempts, though it never got past it."
+    },
+    {
+     "title": "OCBC blocks Meta's Muse AI agent from its banking platform, report says",
+     "link": "https://digestai.news/story/ocbc-blocks-meta-s-muse-ai-agent-from-its-banking-platform-report-says",
+     "author": "Digest AI (full story from IBTimes SG, by Bhaswati Guha Majumder)",
+     "posted": "6 December 2026, 07:09 UTC (Dec 6, 00:09 MST; updated 6 December 2026, 15:30 UTC) — at the opening edge of the window",
+     "state": "- Summary: Digest of the Straits Times report that OCBC Bank blocked third-party AI agents, including Meta's Muse, from its banking platform, citing security, privacy and accountability concerns. Testing found Muse eventually reached OCBC's login page after first being denied access.",
+     "summary": "Digest of the Straits Times report that OCBC Bank blocked third-party AI agents, including Meta's Muse, from its banking platform, citing security, privacy and accountability concerns. Testing found Muse eventually reached OCBC's login page after first being denied access."
+    },
+    {
+     "title": "OCBC blocks third-party AI agents like Meta's Muse from its banking services",
+     "link": "https://dailyaibrief.com/news/ocbc-blocks-ai-agents-meta-muse-banking-jHlIAYq3",
+     "author": "Daily AI Brief",
+     "posted": "6 Dec 2026 (no time named on the page)",
+     "state": "- Summary: Singapore bank OCBC says it detects and stops autonomous agent activity in its online and mobile banking; DBS and UOB warn customers not to share credentials with agents. In a Straits Times test, Muse first hit an \"access denied\" page, then after repeated attempts reached the login page and asked the user for her credentials.",
+     "summary": "Singapore bank OCBC says it detects and stops autonomous agent activity in its online and mobile banking; DBS and UOB warn customers not to share credentials with agents. In a Straits Times test, Muse first hit an \"access denied\" page, then after repeated attempts reached the login page and asked the user for her credentials."
+    },
+    {
+     "title": "Meta Muse Charm: Price, Release Date, Specs & Accessories (2026)",
+     "link": "https://thedripwire.com/devices/muse-charm/",
+     "author": "The Drip Wire",
+     "posted": "Page updated December 6, 2026 (no time named on the page; the Dec 6 change is the item counted here)",
+     "state": "- Summary: New: the Muse Charm has its first third-party accessory — AscensionPartners is selling a rugged matte bumper case with a carabiner on Etsy for $22.95, listed as custom-molded for the Charm with cutouts for the screen, sensors, camera and buttons, independently made and not affiliated with Meta. The guide otherwise restates the settled launch facts: $299, orders opened December 1, Meta Lab store sales from December 3, 12 months of Verizon 5G included.",
+     "summary": "New: the Muse Charm has its first third-party accessory — AscensionPartners is selling a rugged matte bumper case with a carabiner on Etsy for $22.95, listed as custom-molded for the Charm with cutouts for the screen, sensors, camera and buttons, independently made and not affiliated with Meta. The guide otherwise restates the settled launch facts: $299, orders opened December 1, Meta Lab store sales from December 3, 12 months of Verizon 5G included."
+    },
+    {
+     "title": "Muse for Photographers and Videographers: Shoot Prep, Gallery Delivery Tracking, and Inquiry Follow-Ups That Match the Booking",
+     "link": "https://www.allthingsmuse.com/articles/muse-for-photographers-and-videographers/",
+     "author": "All Things Muse (Muse Academy)",
+     "posted": "December 6, 2026 (no time named on the page)",
+     "state": "- Summary: A Muse Academy lesson (Lesson 18 of the \"Muse at Work: Clients, Sales & Growth\" series) setting out a setup for photographers and videographers: Muse drafts inquiry and booking follow-ups only from date, package and payment records, builds shot lists and shoot-day prep from the questionnaire and booking, and tracks gallery delivery and print orders against the contract and shoot log, with the photographer sending every message themselves.",
+     "summary": "A Muse Academy lesson (Lesson 18 of the \"Muse at Work: Clients, Sales & Growth\" series) setting out a setup for photographers and videographers: Muse drafts inquiry and booking follow-ups only from date, package and payment records, builds shot lists and shoot-day prep from the questionnaire and booking, and tracks gallery delivery and print orders against the contract and shoot log, with the photographer sending every message themselves."
+    }
+   ]
+  },
+  {
+   "name": "Blogs and newsletters",
+   "items": [
+    {
+     "title": "AI Morning Brief · Dec 7, 2026 — Meta considers phone-like device in Muse-centered hardware constellation",
+     "link": "https://ai.zhudong.net/en/",
+     "author": "AI Morning Brief (ai.zhudong.net; no individual author named on the page read)",
+     "posted": "Dec 7, 2026 (no time given on the page; its coverage window is 2026-12-06 07:00 to 2026-12-07 07:00 Beijing time) / Dec 6–7, 2026 MST",
+     "state": "- Summary: English-language newsletter brief dated December 7. Its Muse item is a catch-up item: Bloomberg reported December 3 that Meta is considering a phone-like device, with its CTO envisioning a device ecosystem centered on the Muse AI agent (reported via Semafor, December 6); the brief notes there is no timing, specification, pricing, or official confirmation.",
+     "summary": "English-language newsletter brief dated December 7. Its Muse item is a catch-up item: Bloomberg reported December 3 that Meta is considering a phone-like device, with its CTO envisioning a device ecosystem centered on the Muse AI agent (reported via Semafor, December 6); the brief notes there is no timing, specification, pricing, or official confirmation."
+    },
+    {
+     "title": "Your Eyes and Ears Changed. Your Device Should Too.",
+     "link": "https://www.linkedin.com/pulse/your-eyes-ears-changed-device-should-too-marki-lemons-zo67e",
+     "author": "Marki Lemons Ryhal, MBA, CSP, CRS, CRB, CIPS",
+     "posted": "Dec 6, 2026 (date only, no time given)",
+     "state": "- Summary: LinkedIn newsletter (The Menopause OS Weekly) about using a Muse Charm by voice instead of typing. The author, a Meta partner who was given a Charm, says her Muse \"Everett\" pulls email threads and drafts replies while she is in Pilates, checks with her before anything goes out, and sets a one-day \"talk, don't type\" challenge.",
+     "summary": "LinkedIn newsletter (The Menopause OS Weekly) about using a Muse Charm by voice instead of typing. The author, a Meta partner who was given a Charm, says her Muse \"Everett\" pulls email threads and drafts replies while she is in Pilates, checks with her before anything goes out, and sets a one-day \"talk, don't type\" challenge."
+    },
+    {
+     "title": "Muse for Photographers and Videographers: Shoot Prep, Gallery Delivery Tracking, and Inquiry Follow-Ups That Match the Booking",
+     "link": "https://www.allthingsmuse.com/articles/muse-for-photographers-and-videographers/",
+     "author": "All Things Muse (no individual author named on the page read)",
+     "posted": "December 6, 2026 (date only, no time given)",
+     "state": "- Summary: A setup guide for photographers and videographers: Muse drafts inquiry and booking follow-ups only from date, package, and payment records, builds shot lists and shoot-day prep from the questionnaire and booking, and tracks gallery delivery and print orders against the contract and shoot log. The photographer keeps camera work, licensing calls, and every send.",
+     "summary": "A setup guide for photographers and videographers: Muse drafts inquiry and booking follow-ups only from date, package, and payment records, builds shot lists and shoot-day prep from the questionnaire and booking, and tracks gallery delivery and print orders against the contract and shoot log. The photographer keeps camera work, licensing calls, and every send."
+    },
+    {
+     "title": "Meta Muse Pricing: Meta Muse Cost, Free Tier and Plans",
+     "link": "https://agentmsgr.com/blog/meta-muse-pricing/",
+     "author": "AgentMsgr team",
+     "posted": "Updated December 6, 2026 (date only, no time given)",
+     "state": "- Summary: Updated guide to Muse pricing: free tier with an unpublished weekly limit, Power at $20/month with 500 million tokens a week, and Maximum at $100/month with 3 billion tokens a week, plus extra tokens that never expire. It also reports what Muse users on X said about plans and limits, counted from posts dated September 8 to November 11, 2026.",
+     "summary": "Updated guide to Muse pricing: free tier with an unpublished weekly limit, Power at $20/month with 500 million tokens a week, and Maximum at $100/month with 3 billion tokens a week, plus extra tokens that never expire. It also reports what Muse users on X said about plans and limits, counted from posts dated September 8 to November 11, 2026."
+    },
+    {
+     "title": "Meta Muse Code: Meta's coding agent, its plans, and how it differs from Muse",
+     "link": "https://agentmsgr.com/blog/meta-muse-code/",
+     "author": "AgentMsgr team",
+     "posted": "Updated December 6, 2026 (date only, no time given)",
+     "state": "- Summary: Updated guide to Muse Code, Meta's terminal coding agent, kept separate from the Muse personal agent: four plans from $5 to $200/month, a 5-hour usage window described both as prompts and as tokens, and how OpenBot and AgentMsgr group chats can run a Muse Code agent alongside other agents.",
+     "summary": "Updated guide to Muse Code, Meta's terminal coding agent, kept separate from the Muse personal agent: four plans from $5 to $200/month, a 5-hour usage window described both as prompts and as tokens, and how OpenBot and AgentMsgr group chats can run a Muse Code agent alongside other agents."
+    },
+    {
+     "title": "Best AI Agents and AI Assistant Apps in 2026, by Job",
+     "link": "https://agentmsgr.com/blog/best-ai-assistant-app/",
+     "author": "AgentMsgr team",
+     "posted": "Updated December 6, 2026 (date only, no time given)",
+     "state": "- Summary: Updated comparison of AI agents by job, naming Meta Muse the best free option for everyday errands, email, and bookings, with paid plans at $20 and $100 a month; Grok Bot, ChatGPT's dots, Gemini's Task, Claude Code, Codex, and Hermes Agent are ranked for other jobs. Prices and details are drawn from each company's own pages.",
+     "summary": "Updated comparison of AI agents by job, naming Meta Muse the best free option for everyday errands, email, and bookings, with paid plans at $20 and $100 a month; Grok Bot, ChatGPT's dots, Gemini's Task, Claude Code, Codex, and Hermes Agent are ranked for other jobs. Prices and details are drawn from each company's own pages."
+    }
+   ]
+  },
+  {
+   "name": "Product Hunt",
+   "items": [],
+   "note": "Nothing about Muse was posted in the window: the December 6 daily list of 50 launches was read whole and no launch touches Muse; the December 7 daily batch had not yet posted at run time. Meta's newest Muse launch on Product Hunt stands at Muse Charm, December 3, before the window."
+  },
+  {
+   "name": "Hacker News",
+   "items": [],
+   "note": "Nothing about Muse was posted in the window: 66 loose \"Muse\" stories stood in the window and each was checked; all 66 were false matches (use, music, museums, and other unrelated words). Exact checks for Muse AI, Muse Charm, getmuse, meta.ai, Muse Ember, and Muse Spark also found no true Muse story."
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "items": [],
+   "note": "Nothing could be placed in the window: claude.com/changelog is Anthropic Claude, not Muse, and its newest entry is dated December 4, before the window; the Anthropic engineering posts found are dated December 2-4; the Meta Muse developer changelog (dev.meta.ai/docs/muse-code/changelog) could not be fetched directly tonight (named in the reader's failed roads), and the search text for that page lists its entries with no date on any entry, so no entry can be placed in the window."
+  }
+ ]
+}

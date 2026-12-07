@@ -7,8 +7,13 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-07
+
+- Idle-watch run (Dec 7, 12:09 AM Arizona time — parallel readers, window Dec 6, 12:09 AM to Dec 7, 12:09 AM Arizona time): 1 claimed road found. Fix for Claude Code not being able to visit Amazon Pages — r/ClaudeCode, Dec 6, 2026 — https://www.reddit.com/r/ClaudeCode/comments/1yeaw3v/fix_for_claude_code_not_being_able_to_visit/ — a poster says Anthropic hard-blocked Amazon in the Claude Code Chrome extension and that editing a category value in the extension's security JavaScript file restores access. Claimed, not proven: described by the poster, not tested in this hunt. Two other r/ClaudeAI posts in the window report Amazon blocking Claude — block reports, not roads. All other sources hunted in this run found no new road dated in the window; the dev.to "Agentic Shopping Flopped, and Amazon Is Why" piece was published 42 minutes before the window opened and is not counted.
+
 ## 2026-12-06
 
+- Night run (Dec 6, 11:00 PM Arizona time — parallel readers, window Dec 5, 11:00 PM to Dec 6, 11:00 PM Arizona time): no new road found tonight. No new connector, tool, service, or published method for reaching Amazon or another blocking retailer was dated in the window in any of the nine sources read. Near items, not roads: a r/MuseAgent post reports a Walmart order placed through the official Walmart connector canceled by Walmart as a terms-of-service violation (Walmart already allows Muse — a working road hitting a limit, not a new road), and the dev.to piece "Agentic Shopping Flopped, and Amazon Is Why" (ACP / Shared Payment Tokens / UCP) was published 42 minutes before the window opened, so it is not counted.
 - Idle-watch run (Dec 6, 12:09 AM Arizona time — parallel readers, window Dec 5, 12:09 AM to Dec 6, 12:09 AM Arizona time): 1 claimed road found. MCP server that lets an AI read Amazon Seller Central and Ads data — r/ClaudeAI, Dec 5, 2026 — https://www.reddit.com/r/ClaudeAI/comments/1ye3iag/i_built_an_mcp_server_that_lets_claude_read_your/ — a builder posted an MCP server that lets Claude read Amazon Seller Central and Ads data, read-only by default — a new connector road into an Amazon seller service. Only claimed: the post's text stands removed in the archive, so the road itself could not be read or checked tonight. All other sources hunted in this run found no new road dated in the window; the undated Sophtron Browse page was noted again by the news reader and not counted, as in the Dec 4 refresh-2 run.
 
 ## 2026-12-05
