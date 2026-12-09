@@ -1,3 +1,16 @@
 {
-  "picks": []
+  "picks": [
+    {
+      "id": "c812a978-f684-41ee-b4e8-d1df2aa76890",
+      "created_at": "2026-12-09T11:50:00-07:00",
+      "action": "watch",
+      "link": "https://example.com/tap-catch-test",
+      "title": "Tap-catch proof pick",
+      "source": "Test",
+      "author": "Muggy",
+      "posted": "2026-12-09",
+      "status": "waiting",
+      "applied_at": null
+    }
+  ]
 }
