@@ -81,8 +81,19 @@
     border: 2px solid #8a6d3b; border-radius: 0.4rem;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); padding: 8px 10px 4px; }
 </style>
+<style>
+/* The Menu button (Clay, 2026-12-08): top left, the same dress
+   as the other pages' buttons; print drops it. */
+.menu-back { position: fixed; top: 10px; left: 10px; z-index: 60;
+  display: inline-block; padding: 8px 14px; color: #e8b64c;
+  background: rgba(24,15,9,.88); border: 2px solid #8f8068;
+  border-radius: 10px; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700; font-size: 11pt; text-decoration: none; }
+@media print { .menu-back { display: none; } }
+</style>
 </head>
 <body>
+<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
 <header class="masthead" id="top">
 <h1>Report on Muse AI Communities</h1>
 <p class="dateline" id="dateline"></p>
@@ -99,7 +110,9 @@
 var KEEPER_URL = 'https://script.google.com/macros/s/AKfycbz4pAlL5_Ql8R4wC9qHN0oVHxfz9jU_MLnIyTw2Zfsx4NN3KTlcorPCjn1H-nOz1LM8sQ/exec';
 var KEEPER_KEY = 'ceed2d708ca884327c42061b';
 var DATA_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/current.json?t=' + Date.now();
-var LISTEN = {"tracks": [{"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 1 of 5", "href": "podcast/ai-stories-2026-12-09-part1.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 2 of 5", "href": "podcast/ai-stories-2026-12-09-part2.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 3 of 5", "href": "podcast/ai-stories-2026-12-09-part3.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 4 of 5", "href": "podcast/ai-stories-2026-12-09-part4.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 5 of 5", "href": "podcast/ai-stories-2026-12-09-part5.mp3"}], "block": "\n  <div class=\"listen whole-player\">\n    <button class=\"whole-listen\" id=\"btn-start-all\" type=\"button\">&#9654; Listen to the whole report</button>\n    <div class=\"wp-face\">\n    <div class=\"wp-bar\">\n    <button class=\"wp-btn\" id=\"btn-begin\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/><polygon points=\"25,11 10,24 25,37\" fill=\"#fff\"/><polygon points=\"41,11 26,24 41,37\" fill=\"#fff\"/></svg></span><span class=\"word\">Start of part or part before</span></button>\n    <button class=\"wp-btn\" id=\"btn-back\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"23,7 9,20 23,33\" fill=\"#fff\"/><polygon points=\"40,7 26,20 40,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Back 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-play\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"17,10 38,24 17,38\" fill=\"#fff\"/></svg></span><span class=\"word\">Play</span></button>\n    <button class=\"wp-btn\" id=\"btn-pause\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"15\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/><rect x=\"26.5\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Pause</span></button>\n    <button class=\"wp-btn\" id=\"btn-fwd\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"8,7 22,20 8,33\" fill=\"#fff\"/><polygon points=\"25,7 39,20 25,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Forward 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-next\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"7,11 22,24 7,37\" fill=\"#fff\"/><polygon points=\"23,11 38,24 23,37\" fill=\"#fff\"/><rect x=\"39\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Next part</span></button>\n    <button class=\"wp-btn\" id=\"btn-stop\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" fill=\"#fff\"/></svg></span><span class=\"word\">Stop</span></button>\n    </div>\n    <p id=\"now-playing\">Part 1 of 5</p>\n    <p id=\"now-title\">AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 1 of 5</p>\n    <p class=\"wp-time\" id=\"time-line\">0:00 of 0:00</p>\n    </div>\n    <audio id=\"edition-audio\" preload=\"metadata\"></audio>\n  </div>"};
+var LISTEN_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/listen.json?t=' + Date.now();
+var LISTEN = {tracks: [], block: ''};
+var LISTEN_BLOCK = "\n  <div class=\"listen whole-player\">\n    <button class=\"whole-listen\" id=\"btn-start-all\" type=\"button\">&#9654; Listen to the whole report</button>\n    <div class=\"wp-face\">\n    <div class=\"wp-bar\">\n    <button class=\"wp-btn\" id=\"btn-begin\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/><polygon points=\"25,11 10,24 25,37\" fill=\"#fff\"/><polygon points=\"41,11 26,24 41,37\" fill=\"#fff\"/></svg></span><span class=\"word\">Start of part or part before</span></button>\n    <button class=\"wp-btn\" id=\"btn-back\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"23,7 9,20 23,33\" fill=\"#fff\"/><polygon points=\"40,7 26,20 40,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Back 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-play\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"17,10 38,24 17,38\" fill=\"#fff\"/></svg></span><span class=\"word\">Play</span></button>\n    <button class=\"wp-btn\" id=\"btn-pause\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"15\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/><rect x=\"26.5\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Pause</span></button>\n    <button class=\"wp-btn\" id=\"btn-fwd\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"8,7 22,20 8,33\" fill=\"#fff\"/><polygon points=\"25,7 39,20 25,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Forward 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-next\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"7,11 22,24 7,37\" fill=\"#fff\"/><polygon points=\"23,11 38,24 23,37\" fill=\"#fff\"/><rect x=\"39\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Next part</span></button>\n    <button class=\"wp-btn\" id=\"btn-stop\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" fill=\"#fff\"/></svg></span><span class=\"word\">Stop</span></button>\n    </div>\n    <p id=\"now-playing\">%%NOW_LINE%%</p>\n    <p id=\"now-title\">%%FIRST_TITLE%%</p>\n    <p class=\"wp-time\" id=\"time-line\">0:00 of 0:00</p>\n    </div>\n    <audio id=\"edition-audio\" preload=\"metadata\"></audio>\n  </div>";
 var PAGE_SIZE = 50;
 var FLOOD_LINE = "The ledger can't be reached just now — a flash flood blocks the road ahead. Try again in a little while.";
 var SECTION_ORDER = ["Meta Community Forums", "Reddit", "YouTube", "Stack Overflow", "News", "Blogs and newsletters", "Product Hunt", "Hacker News", "Muse changelog and Anthropic engineering posts"];
@@ -254,13 +267,29 @@ function showReadError() {
     '<p class="note">' + FLOOD_LINE + '</p>';
 }
 
+function listenBlock(tracks) {
+  var nowLine = tracks.length > 1
+    ? ('Part 1 of ' + tracks.length) : 'The whole report';
+  return LISTEN_BLOCK.replace('%%NOW_LINE%%', nowLine)
+    .replace('%%FIRST_TITLE%%', esc(tracks[0].title));
+}
+
 fetch(DATA_URL).then(function (resp) {
   if (!resp.ok) throw new Error('read failed');
   return resp.json();
 }).then(function (data) {
-  var built = buildOps(data);
-  renderHeader(data, built);
-  runOps(built.ops, document.getElementById('reader-main'));
+  return fetch(LISTEN_URL).then(function (resp) {
+    return resp.ok ? resp.json() : null;
+  }).catch(function () { return null; }).then(function (listen) {
+    if (listen && listen.date === data.date && listen.tracks &&
+        listen.tracks.length) {
+      LISTEN = {tracks: listen.tracks,
+                block: listenBlock(listen.tracks)};
+    }
+    var built = buildOps(data);
+    renderHeader(data, built);
+    runOps(built.ops, document.getElementById('reader-main'));
+  });
 }).catch(showReadError);
 
 document.addEventListener('change', function (e) {
@@ -378,6 +407,58 @@ function initListen() {
     else finish();
   });
 }
+</script>
+
+<script>
+/* The return road (Clay, 2026-12-08): every page remembers the
+   menu its reader came from and sends them back to that menu.
+   The menu that opened the visit named itself in the address
+   (?from=...); the page stores that name for the whole visit,
+   so the name survives pages whose links do not carry it. The
+   name is also carried onward on links to our own pages. No
+   stored name and no name in the address: the Menu button keeps
+   the Hearth (guest) address printed in the page, so a guest
+   can never be sent to the Admin menu. */
+(function () {
+  var MENUS = {
+    "admin": "https://claypnw.github.io/menu/admin-menu.html",
+    "locals": "https://claypnw.github.io/menu/locals-menu.html",
+    "locals-admin": "https://claypnw.github.io/menu/locals-menu.html?from=admin",
+    "hearth": "https://claypnw.github.io/menu/hearth-menu.html",
+    "hearth-admin": "https://claypnw.github.io/menu/hearth-menu.html?from=admin",
+    "front": "https://claypnw.github.io/menu/"
+  };
+  var HOSTS = ["claypnw.github.io", "morning-scroll-53x.pages.dev",
+    "gilded-pages.pages.dev",
+    "my-daily-review.pages.dev", "report-on-muse-ai-communities.pages.dev",
+    "class-c-motorhome-search.pages.dev"];
+  var from = new URLSearchParams(window.location.search).get("from");
+  if (from && MENUS[from]) {
+    try { sessionStorage.setItem("menuFrom", from); } catch (e) {}
+  } else {
+    try { from = sessionStorage.getItem("menuFrom"); } catch (e) {}
+  }
+  if (!from || !MENUS[from]) return;
+  var back = document.querySelectorAll("a.menu-back, a.menu-back-foot");
+  for (var i = 0; i < back.length; i++) back[i].href = MENUS[from];
+  var links = document.querySelectorAll("a[href]");
+  for (var j = 0; j < links.length; j++) {
+    var a = links[j];
+    if (a.classList && (a.classList.contains("menu-back") ||
+        a.classList.contains("menu-back-foot"))) continue;
+    var h = a.getAttribute("href");
+    if (!h || h.charAt(0) === "#") continue;
+    if (/\.pdf($|\?)/i.test(h)) continue;
+    if (/[?&]from=/.test(h)) continue;
+    var host = "";
+    var m = h.match(/^https?:\/\/([^\/]+)/i);
+    if (m) host = m[1];
+    if (host && HOSTS.indexOf(host) < 0) continue;
+    if (!/(\.html|\/)([?#]|$)/.test(h)) continue;
+    a.setAttribute("href", h + (h.indexOf("?") < 0 ? "?" : "&") +
+      "from=" + encodeURIComponent(from));
+  }
+})();
 </script>
 
 </body>
