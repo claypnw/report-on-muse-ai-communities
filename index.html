@@ -96,6 +96,8 @@
 </footer>
 
 <script>
+var KEEPER_URL = 'https://script.google.com/macros/s/AKfycbz4pAlL5_Ql8R4wC9qHN0oVHxfz9jU_MLnIyTw2Zfsx4NN3KTlcorPCjn1H-nOz1LM8sQ/exec';
+var KEEPER_KEY = 'ceed2d708ca884327c42061b';
 var DATA_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/current.json?t=' + Date.now();
 var LISTEN = {"tracks": [{"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 1 of 5", "href": "podcast/ai-stories-2026-12-09-part1.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 2 of 5", "href": "podcast/ai-stories-2026-12-09-part2.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 3 of 5", "href": "podcast/ai-stories-2026-12-09-part3.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 4 of 5", "href": "podcast/ai-stories-2026-12-09-part4.mp3"}, {"title": "AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 5 of 5", "href": "podcast/ai-stories-2026-12-09-part5.mp3"}], "block": "\n  <div class=\"listen whole-player\">\n    <button class=\"whole-listen\" id=\"btn-start-all\" type=\"button\">&#9654; Listen to the whole report</button>\n    <div class=\"wp-face\">\n    <div class=\"wp-bar\">\n    <button class=\"wp-btn\" id=\"btn-begin\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/><polygon points=\"25,11 10,24 25,37\" fill=\"#fff\"/><polygon points=\"41,11 26,24 41,37\" fill=\"#fff\"/></svg></span><span class=\"word\">Start of part or part before</span></button>\n    <button class=\"wp-btn\" id=\"btn-back\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"23,7 9,20 23,33\" fill=\"#fff\"/><polygon points=\"40,7 26,20 40,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Back 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-play\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"17,10 38,24 17,38\" fill=\"#fff\"/></svg></span><span class=\"word\">Play</span></button>\n    <button class=\"wp-btn\" id=\"btn-pause\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"15\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/><rect x=\"26.5\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Pause</span></button>\n    <button class=\"wp-btn\" id=\"btn-fwd\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"8,7 22,20 8,33\" fill=\"#fff\"/><polygon points=\"25,7 39,20 25,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Forward 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-next\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"7,11 22,24 7,37\" fill=\"#fff\"/><polygon points=\"23,11 38,24 23,37\" fill=\"#fff\"/><rect x=\"39\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Next part</span></button>\n    <button class=\"wp-btn\" id=\"btn-stop\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" fill=\"#fff\"/></svg></span><span class=\"word\">Stop</span></button>\n    </div>\n    <p id=\"now-playing\">Part 1 of 5</p>\n    <p id=\"now-title\">AI stories from the Muse AI community report \u2014 the Wednesday, 2026-12-09 edition \u2014 part 1 of 5</p>\n    <p class=\"wp-time\" id=\"time-line\">0:00 of 0:00</p>\n    </div>\n    <audio id=\"edition-audio\" preload=\"metadata\"></audio>\n  </div>"};
 var PAGE_SIZE = 50;
@@ -277,13 +279,15 @@ document.addEventListener('change', function (e) {
   };
   box.disabled = true;
   note.textContent = 'Sending…';
-  fetch('/api/community-pick', {
+  payload.key = KEEPER_KEY;
+  payload.road = 'pick';
+  fetch(KEEPER_URL, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify(payload)
   }).then(function (resp) {
     return resp.json().then(function (data) {
-      if (!resp.ok) { throw new Error(data.error || 'the store said no'); }
+      if (!resp.ok || data.error) { throw new Error(data.error || 'the store said no'); }
       note.textContent = 'Sent — it lands on the list within minutes. Receipt ' +
         String(data.id || '').slice(0, 8) + '.';
     });
