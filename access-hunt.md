@@ -7,8 +7,13 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-12
+
+- Run of Dec 12, 12:09 AM Arizona time (window Dec 11, 12:09 AM to Dec 12, 12:09 AM Arizona time): 1 find, claimed only, no new Amazon road. Leboncoin serves OpenAI's Dots and Meta's Muse from one whitelisted MCP server — Digital Influence / Journal du Net, Dec 11, 2026 — https://digitalinfluence.com/news/leboncoin-serves-openais-dots — French marketplace Leboncoin says Muse (and OpenAI's Dots) can now search its listings and contact sellers through the whitelisted MCP server it launched with its ChatGPT app: access by approval, with quotas, no payments, and phone numbers and emails never exposed. Claimed by Leboncoin's chief product officer; not independently tested. No new road into Amazon was found tonight. Status note, not a find: Netpeak's Dec 11 test (https://netpeak.us/blog/what-amazon-blocking-claude-means-for-the-future-of-e-commerce/) found Claude still blocked from Amazon since Dec 5 and not re-allowable, with ChatGPT taking 9 minutes 55 seconds for one price in their test — a block report, not a road; the blogs reader could not prove that post's publication time in the window, so it is not counted as a find.
+
 ## 2026-12-11
 
+- Run of Dec 11, 11:00 PM Arizona time (window Dec 10, 11:00 PM to Dec 11, 11:00 PM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. The Sophtron Browse page, which claims a browser route for blocked personal AI agents, appeared again in the Stack Overflow reader's hunt search but carries no date placeable in the window, so it is not counted, as in the morning run.
 - Run of Dec 11, 12:09 AM Arizona time (window Dec 10, 12:09 AM to Dec 11, 12:09 AM Arizona time): 1 find, no new road. Claude in Chrome blocked from Amazon — cross-verified summary and workarounds — Reddit r/ClaudeAI, Dec 10, 2026 — https://www.reddit.com/r/ClaudeAI/comments/1yhj2bp/ — an AI browser blocked server-side from amazon.com, Amazon Ads, KDP, and Seller Central, with workarounds: open Amazon pages by hand and paste or screenshot them into a normal chat, export CSV reports by hand, or move automated work to the official Amazon Selling Partner API and Ads API (the proven road). No new Amazon shopping-access road was found tonight. The Sophtron Browse page (a claimed browser route for blocked personal AI agents) appeared in two readers' hunt searches but carries no date placeable in the window, so it is not counted.
 
 ## 2026-12-10
