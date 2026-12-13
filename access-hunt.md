@@ -7,7 +7,13 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-13
+
+- muse amazon trick — Reddit r/MuseAgent, 2026-12-12 23:00 UTC — https://www.reddit.com/r/MuseAgent/comments/1yjg4ts/muse_amazon_trick/ — Claimed only, not proven: the poster says to use the Muse desktop app and tell Muse to switch to computer use, after which it can go through Amazon despite Amazon banning Muse. One poster's tip in a single post, with no proof beyond their own words.
+
 ## 2026-12-12
+
+- Night run of Dec 12, 11:00 PM Arizona time (window Dec 11, 11:00 PM to Dec 12, 11:00 PM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Context named by readers, not a road: reports that Amazon blocked Muse in September and Claude in Chrome on Dec 5 stand as block reports, not access roads, and the Amazon–Meta talks reports were only updated in the window, not newly published.
 
 - Run of Dec 12, 12:09 AM Arizona time (window Dec 11, 12:09 AM to Dec 12, 12:09 AM Arizona time): 1 find, claimed only, no new Amazon road. Leboncoin serves OpenAI's Dots and Meta's Muse from one whitelisted MCP server — Digital Influence / Journal du Net, Dec 11, 2026 — https://digitalinfluence.com/news/leboncoin-serves-openais-dots — French marketplace Leboncoin says Muse (and OpenAI's Dots) can now search its listings and contact sellers through the whitelisted MCP server it launched with its ChatGPT app: access by approval, with quotas, no payments, and phone numbers and emails never exposed. Claimed by Leboncoin's chief product officer; not independently tested. No new road into Amazon was found tonight. Status note, not a find: Netpeak's Dec 11 test (https://netpeak.us/blog/what-amazon-blocking-claude-means-for-the-future-of-e-commerce/) found Claude still blocked from Amazon since Dec 5 and not re-allowable, with ChatGPT taking 9 minutes 55 seconds for one price in their test — a block report, not a road; the blogs reader could not prove that post's publication time in the window, so it is not counted as a find.
 
