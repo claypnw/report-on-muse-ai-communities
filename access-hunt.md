@@ -1,5 +1,6 @@
 # Getting into Amazon and other stores that block AI — the standing hunt
 
+
 Nightly hunt (the admin's order, 2026-11-10): new ways an AI agent can reach
 Amazon and other retailers that block AI access — new connectors, tools,
 services, or published methods. Newest night first. Each find carries its
@@ -7,8 +8,12 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-15
+- How does your muse access Reddit. — https://www.reddit.com/r/MuseAgent/comments/1yl0ip2/how_does_your_muse_access_reddit/ — December 14, 2026. Claimed only, not proven: the poster says his Muse uses the desktop in his house to get around Amazon's AI block — a home-desktop/browser-session road claimed in one post, with no tool, connector, or published method named. No new proven road into Amazon was found tonight; the Google Gemini agent's permissioned sign-in and Google Pay shopping (December 14 launch reports) is a claimed general shopping road, not proven on Amazon.
+
 ## 2026-12-14
 
+- Night run of Dec 14, 11:00 PM Arizona time (window Dec 13, 11:00 PM to Dec 14, 11:00 PM Arizona time): 1 find, no new road into Amazon. Amazon Blocks Your AI Shopper While Running Its Own — Colt Coan, The New Fabric, December 14, 2026 — https://www.thenewfabric.com/blog/amazon-blocks-your-ai-shopper-while-running-its-own — the author checked Amazon's live robots.txt on Dec 14 and found 99 named AI bots shut out, and Amazon's fraud system cancelled his own agent's Amazon order that morning; the road described is for other retailers: Walmart, Target, Best Buy, and Shopify stores opening to agents through the ACP (Agentic Commerce Protocol) and UCP (Universal Commerce Protocol) standards, with Visa Intelligent Commerce and Mastercard Agent Pay giving agents tokenized credentials. Claimed and in use at those named stores per the article; not independently proven, and not a road into Amazon itself.
 - Run of Dec 14, 1:00 AM Arizona time (window Dec 13, 1:00 AM to Dec 14, 1:00 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Found again, not new and not counted: the two roads carried in the Dec 13 night edition stand dated inside this window too — the SerpApi custom connector for Amazon UK (Reddit r/MuseAgent, 2026-12-13 10:27 UTC, https://www.reddit.com/r/MuseAgent/comments/1yjrxu9/) and the cua real mouse and keyboard fix for a shopping site that blocked the cloud browser (Reddit r/MuseAgent, 2026-12-13 21:32 UTC, https://www.reddit.com/r/MuseAgent/comments/1yk5ulq/).
 
 ## 2026-12-13
