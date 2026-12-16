@@ -8,7 +8,11 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-16
+- Run of Dec 16, 12:10 AM Arizona time (window Dec 15, 12:10 AM to Dec 16, 12:10 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Named and not a road: the Open Scraping Benchmark on Hacker News (December 15, 20:54 UTC, https://proxier.com/benchmarks/open-scraping) is a claimed comparison of 20 scraping tools against 150 real sites, not a proven Amazon access road; and one r/MuseAgent post ("muse on mac refusing target and amazon?") reports Muse being refused by Target and Amazon — a block report, not a road.
+
 ## 2026-12-15
+- Night run of Dec 15, 11:00 PM Arizona time (window Dec 14, 11:00 PM to Dec 15, 11:00 PM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Named and not a road: one r/MuseAgent post ("muse on mac refusing target and amazon?") reports Muse being refused by Target and Amazon — a block report, not an access road.
 - How does your muse access Reddit. — https://www.reddit.com/r/MuseAgent/comments/1yl0ip2/how_does_your_muse_access_reddit/ — December 14, 2026. Claimed only, not proven: the poster says his Muse uses the desktop in his house to get around Amazon's AI block — a home-desktop/browser-session road claimed in one post, with no tool, connector, or published method named. No new proven road into Amazon was found tonight; the Google Gemini agent's permissioned sign-in and Google Pay shopping (December 14 launch reports) is a claimed general shopping road, not proven on Amazon.
 
 ## 2026-12-14
