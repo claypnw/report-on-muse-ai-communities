@@ -8,7 +8,11 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-17
+- Run of Dec 17, 12:09 AM Arizona time (window Dec 16, 12:09 AM to Dec 17, 12:09 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window.
+
 ## 2026-12-16
+- Night run of Dec 16, 11:00 PM Arizona time (window Dec 15, 11:00 PM to Dec 16, 11:00 PM Arizona time): 1 find, claimed only, no new road into Amazon. Stoic Browser — Product Hunt, stood in the December 16, 2026 list (its launch page names its publication as 2026-12-14) — https://www.producthunt.com/products/stoic-browser — a desktop browser that gives each agent its own signed-in workspace, with its own logins, cookies and history, and types passwords and emailed codes itself so the model never sees them: a road for an agent to work in real accounts on sites a stand-alone agent cannot sign in to. Claimed only by its maker's launch text; Amazon is not named in it and there is no independent proof. No Amazon-specific road was found tonight; all eight readers hunted their sources.
 - Run of Dec 16, 12:10 AM Arizona time (window Dec 15, 12:10 AM to Dec 16, 12:10 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Named and not a road: the Open Scraping Benchmark on Hacker News (December 15, 20:54 UTC, https://proxier.com/benchmarks/open-scraping) is a claimed comparison of 20 scraping tools against 150 real sites, not a proven Amazon access road; and one r/MuseAgent post ("muse on mac refusing target and amazon?") reports Muse being refused by Target and Amazon — a block report, not a road.
 
 ## 2026-12-15
