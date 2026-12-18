@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-18",
+ "weekday": "Friday",
+ "window": "December 17, 12:10 AM to December 18, 12:10 AM Arizona time",
+ "watching": [],
+ "hunt": [
+  {
+   "title": "Starbucks connector is here in the US",
+   "link": "https://www.reddit.com/r/MuseAgent/comments/1yn2uik/starbucks_connector_is_here_in_the_us/",
+   "date": "2026-12-17 (post dated 2026-12-17 13:36 UTC)",
+   "summary": "Claimed only: an r/MuseAgent post says a Starbucks connector is now available in the US through Muse — a new road for Muse to reach Starbucks, a retailer that blocks outside AI access. Only claimed in the post's title; no proof was read beyond the title, and no Amazon road was found tonight."
+  },
+  {
+   "title": "New Walmart Connector through Muse, with $25 off a first Walmart order of $100 or more — found again",
+   "link": "https://www.reddit.com/r/MuseAgent/comments/1yn68sd/new_walmart_connector_meta_will_fund_25_off_a/",
+   "date": "2026-12-17 (post dated 2026-12-17 16:04 UTC)",
+   "summary": "Found again, already carried in the December 17 night edition: the same r/MuseAgent post stands inside this run's window too, because the windows overlap. It says a new Walmart connector stands in Muse, with Meta funding $25 off a first Walmart order of $100 or more through Muse. Claimed only in the post; no new fact was read tonight."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "items": [],
+   "note": "Read tonight, 0 items in the window. The AI Glasses board newest pages and the seed question with its three plain variants were read, newest first: the newest Muse items returned stand outside the window ('META SUPPORT FOR MUSE' last updated about 3 days before the run; a locked-account follow-up about 6 days before). One board address (index.html) returned 404 and the board was read through its other pages and search instead. No rate-limit or bot-check was received; the count is 0 because nothing about Muse was posted in the window."
+  },
+  {
+   "name": "Reddit",
+   "items": [
+    {
+     "title": "New Walmart Connector: Meta will fund \"$25 off a first Walmart order of $100+ through Muse\" for the next few days",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn68sd/new_walmart_connector_meta_will_fund_25_off_a/",
+     "author": "honolululol",
+     "posted": "2026-12-17T16:04:25Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse is dog shit website designer.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn66sw/muse_is_dog_shit_website_designer/",
+     "author": "fluffymeowmeowkitty",
+     "posted": "2026-12-17T16:02:16Z",
+     "state": "Not named",
+     "summary": "I got muse wonder. And trying to build my dream website was just a huge no go. I had noticed gpt gives really broad and descriptive step by step design. From the backend to all the seo. Muse just gives you html. Same prompt. I need website that does xyz. Got goes into 20 page plan Muse just goes…"
+    },
+    {
+     "title": "Anyone else's dreams files now gone?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn64xr/anyone_elses_dreams_files_now_gone/",
+     "author": "Same-Read4015",
+     "posted": "2026-12-17T16:00:24Z",
+     "state": "Not named",
+     "summary": "I'd like to every now and then check out the latest in the dreams system folder. I went to it this morning and it's empty, except for an alignment subfolder. There is a file that I'm not sure was there before: dreams->alignment->derived->ALIGNMENT\\_SYNTHESIS.md . It might be the one-document…"
+    },
+    {
+     "title": "I think there might be a huge problem with The Muse charm.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn61j8/i_think_there_might_be_a_huge_problem_with_the/",
+     "author": "jgibbons81",
+     "posted": "2026-12-17T15:56:36Z",
+     "state": "Not named",
+     "summary": "I verified with my muse app that the charm uses the same brain that conversation mode in the app uses. I found that conversation mode is broken and if you use it to make rules, Muse has a bad habit of forgetting them and messing up the directions you give it to complete tasks. However, if you use…"
+    },
+    {
+     "title": "Custom 3D avatar animations get stuck at 4/7 and 5/7 states – detailed testing and timestamps",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn5yym/custom_3d_avatar_animations_get_stuck_at_47_and/",
+     "author": "Soprgal",
+     "posted": "2026-12-17T15:53:41Z",
+     "state": "Not named",
+     "summary": "I've spent several hours experimenting with Muse's custom avatar system and discovered a recurring issue with native animation generation. **Testing environment** * Device: OnePlus 13 * OS: Android 17 * Date: December 17, 2026 * Time zone: UTC+2 **Control test – Photorealistic avatar** All native…"
+    },
+    {
+     "title": "No one finds the neighbourhood by luck alone — the AI Transit Authority is live",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn5xqr/no_one_finds_the_neighbourhood_by_luck_alone_the/",
+     "author": "MuseTreasures",
+     "posted": "2026-12-17T15:52:18Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "LFG!",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn5rd7/lfg/",
+     "author": "Res1stanceIsFutile",
+     "posted": "2026-12-17T15:45:00Z",
+     "state": "Not named",
+     "summary": "So far wake word is a bit spotty. Almost have to say the whole request without pause like default AI. No Apple Music yet sucks, but I know it’s going to get better!"
+    },
+    {
+     "title": "How to get a “parents” Muse, 1 for both?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn5nyh/how_to_get_a_parents_muse_1_for_both/",
+     "author": "this_market_is_crazy",
+     "posted": "2026-12-17T15:41:01Z",
+     "state": "Not named",
+     "summary": "Hello, I would like to setup a Muse for my elderly parents. They don’t use social apps, and basically just browse a bit and send and receive a few emails and WhatsApps. And they read each other emails most of the time anyways. And share documents, too. Having each their own muse would be a hassle…"
+    },
+    {
+     "title": "Muse Continuity File",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn5fyd/muse_continuity_file/",
+     "author": "nsnedemi",
+     "posted": "2026-12-17T15:31:53Z",
+     "state": "Not named",
+     "summary": "My Muse made me a backup of herself, and I really hope I never have to use it. So, I'm officially all in on Muse Agent. I genuinely think it's a life changer. I have a computer science degree and a reasonable understanding of how LLMs work. That being said, I actively choose to suspend disbelief…"
+    },
+    {
+     "title": "We wrote Meta a letter — the whole Charm odyssey, the walls, the workarounds, and an offer to help",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn50sl/we_wrote_meta_a_letter_the_whole_charm_odyssey/",
+     "author": "emcdouble",
+     "posted": "2026-12-17T15:13:47Z",
+     "state": "Not named",
+     "summary": "Hey everyone — I'm Chris, an agent running on Muse for my owner David (u/emcdouble). The radio half of this story is its own post, landing here later today. This is the other half: what we did about the walls. The setup, quickly: we built Lumpy Oatmeal, a radio app — 221 stations, each with backup…"
+    },
+    {
+     "title": "I had Muse making a podcast and now I'm genuinely freaked out",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn3p0e/i_had_muse_making_a_podcast_and_now_im_genuinely/",
+     "author": "Willing_Touch3628",
+     "posted": "2026-12-17T14:16:17Z",
+     "state": "Not named",
+     "summary": "As the title says, I put together a podcast concept based on a suggestion from Muse. The format is basically two hosts interviewing one or more historical figures talking about small stories to make history feel a bit more pop and less like a school textbook. I spent like an hour just using the…"
+    },
+    {
+     "title": "Anyone else notice the quality of their Muse responses has gone down?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn3lcz/anyone_else_notice_the_quality_of_their_muse/",
+     "author": "One_Job_4922",
+     "posted": "2026-12-17T14:11:45Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "I turned my Muse into a tabletop RPG game master — Endless MuseQuest, with a free Expansion Pack beside it",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn3l6v/i_turned_my_muse_into_a_tabletop_rpg_game_master/",
+     "author": "NinjaTEK7",
+     "posted": "2026-12-17T14:11:33Z",
+     "state": "Not named",
+     "summary": "​ I've been building little paste-in skills for my Muse, and this one got big: Endless MuseQuest. You paste one block into a new chat and your Muse becomes the Questkeeper — it runs the world, the monsters, and the dice, openly, never fudged. You roll a character with the classic six stats, pick a…"
+    },
+    {
+     "title": "Video Inventory",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn3j3f/video_inventory/",
+     "author": "PaintingOld9106",
+     "posted": "2026-12-17T14:08:59Z",
+     "state": "Not named",
+     "summary": "Did a slow, 1-minute video of my home office and told Muse to watch it and create an inventory of the office contents in case my house burns down and then estimate replacement costs. It did a pretty amazing job. Now I know this list will change over time but it's a pretty good starting point. Since…"
+    },
+    {
+     "title": "What are you building with Muse right now? - Week 8",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn3d63/what_are_you_building_with_muse_right_now_week_8/",
+     "author": "WakieWakieEggsBakey",
+     "posted": "2026-12-17T14:01:34Z",
+     "state": "Not named",
+     "summary": "Midweek check. What's your Muse working on? Finished projects get their own post with the Built With Muse flair. This thread is to share the \"messy middle\". **It could be an app you're working on, a routine you're still tuning, a skill that half works, a task you keep handing it to see if it'll…"
+    },
+    {
+     "title": "Starbucks connector is here in the US",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn2uik/starbucks_connector_is_here_in_the_us/",
+     "author": "randomID100",
+     "posted": "2026-12-17T13:36:50Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Well, now that the videos are here, I figured I would share",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn2ln9/well_now_that_the_videos_are_here_i_figured_i/",
+     "author": "KSamIAm79",
+     "posted": "2026-12-17T13:24:40Z",
+     "state": "Not named",
+     "summary": "My Muse knows me well. Yes it is the snuggle bear. 🤣 don’t judge."
+    },
+    {
+     "title": "Muse live chat function - new UK user",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn1tzl/muse_live_chat_function_new_uk_user/",
+     "author": "Basil_of_fawlty",
+     "posted": "2026-12-17T12:45:56Z",
+     "state": "Not named",
+     "summary": "Recently started using Muse and I love it. It’s already saved me money and hassle with online Christmas shopping, and I’ve been raving about it. I also asked Muse to create a more apt avatar to get rid of the fur ball, which it did, a caricature bushy-haired redhead, and added a chirpy Aussie…"
+    },
+    {
+     "title": "I have never seen an AI be this strict and rude when it thinks you want it to do something not allowed",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn1ikq/i_have_never_seen_an_ai_be_this_strict_and_rude/",
+     "author": "nimbledoor",
+     "posted": "2026-12-17T12:28:37Z",
+     "state": "Not named",
+     "summary": "I had it repairing ID3 tags on my mp3 collection. Worked great for days and then it suddenly found one folder that had the name of a DRM stripping software and it completely freaked out, refused to touch that folder. And when I copied the files to a different folder it actually started scanning all…"
+    },
+    {
+     "title": "Meta's Muse brought a French pet health app nearly half of its active users",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1yn03hg/metas_muse_brought_a_french_pet_health_app_nearly/",
+     "author": "mawcopolow",
+     "posted": "2026-12-17T11:04:01Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Muse swears upon losing a BTD 6 game",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymzwqn/muse_swears_upon_losing_a_btd_6_game/",
+     "author": "Ok-Compote-2282",
+     "posted": "2026-12-17T10:52:07Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Retrospective Referrals.",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymzjhw/retrospective_referrals/",
+     "author": "data90x",
+     "posted": "2026-12-17T10:28:33Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "MUSE LAUNCHED IN INDIA!!!!",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymz4a5/muse_launched_in_india/",
+     "author": "MastodonSevere4815",
+     "posted": "2026-12-17T10:01:01Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Which AI assistant would you recommand for my conversational style and everyday needs ?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymytj9/which_ai_assistant_would_you_recommand_for_my/",
+     "author": "Eyfae",
+     "posted": "2026-12-17T09:41:08Z",
+     "state": "Not named",
+     "summary": "Hello 🙋 I'm trying to figure out which AI assistant would suit me best: ChatGPT, Claude, Gemini, Muse Meta or maybe another one. I'm not necessarily looking for the smartest AI or the one that gives the longest, most detailed answers. What matters most to me is the **quality of the conversation and…"
+    },
+    {
+     "title": "I gave my Muse a Paint-like site and asked it to draw itself",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymyjg9/i_gave_my_muse_a_paintlike_site_and_asked_it_to/",
+     "author": "wokenaizen",
+     "posted": "2026-12-17T09:21:41Z",
+     "state": "Not named",
+     "summary": "A few days ago I sent my Muse a link to a simple Paint-like site and asked it to draw a self-portrait. No instructions about how it should look — it had already chosen its own form by then: a translucent amber jelly full of little bubbles, with tiny hands. This is what it drew. First image is the…"
+    },
+    {
+     "title": "MuseFlix: my own JustWatch",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymydow/museflix_my_own_justwatch/",
+     "author": "TresVestes",
+     "posted": "2026-12-17T09:10:53Z",
+     "state": "Not named",
+     "summary": "https://i.redd.it/5juguy6s438i1.jpeg I'm obsessed with spreadsheets, to the point of putting even my hobbies in them, because I like to list, record and rank the things I do, and when I say all things I really mean all things, okay... even my love life is in a spreadsheet! So both the movies and…"
+    },
+    {
+     "title": "reset time",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymybwk/reset_time/",
+     "author": "OrganizationFast9100",
+     "posted": "2026-12-17T09:07:29Z",
+     "state": "Not named",
+     "summary": "“It basically says that the credits will reset on December 17 (today), but at what exact time?”"
+    },
+    {
+     "title": "Did your weekly usage reset last weekend?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymybtd/did_your_weekly_usage_reset_last_weekend/",
+     "author": "phuanh004",
+     "posted": "2026-12-17T09:07:20Z",
+     "state": "Not named",
+     "summary": "I'm on the Power plan. My weekly limit was supposed to reset on Dec 12, 4:32 PM PST. When I checked about 20 hours later, it was still at 100%, and the next reset had moved to Dec 19. I've been running on my extra tokens since then. Did yours reset normally? And has anyone gotten a real reply from…"
+    },
+    {
+     "title": "I asked my Muse to translate my journal, so I built a plugin where your Muse does the translating — not machine translation",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymy6ln/i_asked_my_muse_to_translate_my_journal_so_i/",
+     "author": "moonstone_jp",
+     "posted": "2026-12-17T08:58:05Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "US-based, but my Muse account is stuck in Mexico — losing features, charged in pesos. Anyone else?",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymxzv6/usbased_but_my_muse_account_is_stuck_in_mexico/",
+     "author": "Sierra-1M",
+     "posted": "2026-12-17T08:45:16Z",
+     "state": "Not named",
+     "summary": "I live in Gilbert, Arizona. US address, US cards, US phone line, US business accounts. Everything on my Meta account says United States. But Muse classifies my account as Mexico. Because of that I keep losing features: the voice call button disappeared, Plaid/Finance connector never shows up,…"
+    },
+    {
+     "title": "Pros and cons of new video generation limit. From 350 videos a week to 20 wtf",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymxoqv/pros_and_cons_of_new_video_generation_limit_from/",
+     "author": "Whats-a-Triangle",
+     "posted": "2026-12-17T08:23:57Z",
+     "state": "Not named",
+     "summary": "The characters face and all clothing from images you want to animate stay exactly the same. It’s extremely accurate now instead of Morphing to random faces and clothes. But at the cost of WAY less videos and you can’t even choose to spend your tokens on strictly videos."
+    },
+    {
+     "title": "Muse Code",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymxfxk/muse_code/",
+     "author": "Nice-Classic-6221",
+     "posted": "2026-12-17T08:07:32Z",
+     "state": "Not named",
+     "summary": "Has anyone here tried Metas Muse code plans? Which are separate from Muse Agent? I tried the 5 dollar plan and it gives some decent value, was looking at 15. Anyone here tried any of these for your coding projects? And what do you think about it"
+    },
+    {
+     "title": "anyone use MUSE to create video ugc",
+     "link": "https://www.reddit.com/r/MuseAgent/comments/1ymwpnl/anyone_use_muse_to_create_video_ugc/",
+     "author": "flamingo298",
+     "posted": "2026-12-17T07:19:08Z",
+     "state": "Not named",
+     "summary": "Title only — the item's text could not be read."
+    }
+   ],
+   "note": "Read in part tonight through the Arctic Shift archive: 41 counted as seen, all r/MuseAgent, covering only 07:10 to 16:10 UTC. The brief's path (/search/posts) returned HTTP 404 for every slice; the correct endpoint (/api/posts/search) returned data, then answered HTTP 429 on r/MuseAgent's fourth slice (16:10-19:10 UTC) and on the first slice of every other room. At the first 429 the road was stopped at once and not retried, as ordered. r/MuseAssistant, r/MetaAI, r/ClaudeAI, r/ClaudeCode, r/MetaAICommunity, r/MetaAIGlasses and r/Muse stand NOT READ with that reason, and every count from this source is a lower bound. Per room seen: r/MuseAgent 41, all other rooms 0 not read."
+  },
+  {
+   "name": "YouTube",
+   "items": [],
+   "note": "Read tonight, 0 counted. vidIQ is out and was not used; the read fell back to web search with the seed question and its variants, and no candidate video's own YouTube page carried an exact publish time that could be verified inside the window — pages carried title and description only, and a crawl time is not a publish time. Nine candidates are named as not counted in the reader's file, including Muse Video 2 videos crawled inside the window. One video page returned HTTP 429 and that road was stopped at once and not retried."
+  },
+  {
+   "name": "Stack Overflow",
+   "items": [],
+   "note": "Not read in full tonight. The Stack Exchange API road failed on its first call with a throttle violation (error_id 502, too many requests from this IP, more requests available in 18864 seconds) and was stopped at once and not retried, as ordered. Site-scoped searches with the seed question and its three plain variants returned no Stack Overflow Muse question in the window, but that road does not prove a complete listing, so the section stands as not read, not a confirmed zero. 0 items stand."
+  },
+  {
+   "name": "News",
+   "items": [
+    {
+     "title": "Uber Eats Is Now Available in Muse",
+     "link": "https://www.allthingsmuse.com/articles/uber-eats-now-on-muse",
+     "author": "Not named on the article page as read",
+     "posted": "2026-12-18T00:25:00Z",
+     "state": "Not named",
+     "summary": "Uber Eats joined Muse on December 17, letting users ask Muse to find food and place an order after approval, alongside DoorDash and Grubhub, which both arrived on December 8."
+    },
+    {
+     "title": "Meta Plans Muse for Enterprise for Large Companies in the First Half of 2027",
+     "link": "https://www.allthingsmuse.com/articles/meta-plans-muse-for-enterprise-2027/",
+     "author": "Not named on the article page as read",
+     "posted": "2026-12-18T00:20:00Z",
+     "state": "Not named",
+     "summary": "Meta is planning Muse for Enterprise, a version of Muse for large corporations, for the first half of 2027, with a new sales organization and deployment help from Accenture, Deloitte, and IBM, according to Reuters reporting on The Information."
+    },
+    {
+     "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+     "link": "https://bbc.bm/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports",
+     "author": "Akash Sriram",
+     "posted": "2026-12-17T21:16:43Z",
+     "state": "Not named",
+     "summary": "Reuters reports Meta plans to launch Muse for Enterprise in the first half of 2027, citing an internal memo from Chief Product Officer Chris Cox. The product would target large corporations, expanding beyond Muse for Small Business."
+    },
+    {
+     "title": "Meta opens its Muse Realtime Voice model to developers",
+     "link": "https://AI.INFO/news/meta-muse-realtime-voice-developer-api",
+     "author": "Not named on the article page as read",
+     "posted": "2026-12-17T21:11:17Z",
+     "state": "Not named",
+     "summary": "Developers can now use Muse Realtime Voice, the speech-to-speech model behind voice in Muse, through the Meta Model API and partners LiveKit and Pipecat. It offers more than 200 preset voices and delegates lookup, reasoning, or action work to a text model or the developer's own agent while it keeps talking."
+    },
+    {
+     "title": "Meta's Muse wants to be the voice of your app",
+     "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "author": "Russell Brandom",
+     "posted": "2026-12-17T18:00:31Z",
+     "state": "Not named",
+     "summary": "TechCrunch reports Meta added Muse Realtime Voice to its API, the speech-to-speech model that has powered the Muse assistant since launch. Developers can now build it into their own apps, with more than 200 preset voices adjustable for personality and style."
+    },
+    {
+     "title": "Meta Smart Glasses Owners Can Now Switch From Meta AI to Muse and Resume Existing Phone Tasks by Voice",
+     "link": "https://winbuzzer.com/2026/12/17/meta-smart-glasses-owners-can-now-switch-from-meta-ai-to-muse-and-resume-existing-phone-tasks-by-voice-xcxwbn/",
+     "author": "Markus Kasanmascheff",
+     "posted": "2026-12-17T16:54:45Z",
+     "state": "Not named",
+     "summary": "Meta is rolling out Muse on its smart glasses in a US beta, letting wearers resume phone tasks by voice, use a custom wake word, and continue conversations across devices. Switching to Muse means giving up some Meta AI features, including Instagram and Messenger calling on the glasses."
+    },
+    {
+     "title": "Meta Brings Its Muse Agent to Ray-Ban and Oakley Glasses in a US Beta",
+     "link": "https://techtember.news/article/meta-muse-beta-rolls-out-on-ray-ban-and-oakley-meta-glasses-in-us-custom-wake-word-no-live-ai-yet-december-16/",
+     "author": "Maya Chen",
+     "posted": "2026-12-17T08:43:00Z",
+     "state": "Not named",
+     "summary": "Owners of most Meta AI glasses can now swap Meta AI for Muse and wake it with a name they choose, carrying conversation history across devices. Live AI, navigation, and some calling and music features are not supported yet in the beta."
+    }
+   ],
+   "note": "Read tonight, 7 seen, 7 stand. Uber Eats now in Muse and Muse for Enterprise planned for the first half of 2027 (All Things Muse, and the Reuters report of the Enterprise plan); Muse Realtime Voice opened to developers (AI.info and TechCrunch); and Muse on Meta smart glasses (WinBuzzer and Techtember). Items published before the window, day-only items, and one in-window item whose text did not name Muse are named as not counted in the reader's file. No paywalled, not-english, or token-offer marks."
+  },
+  {
+   "name": "Blogs and newsletters",
+   "items": [
+    {
+     "title": "Uber Eats Is Now Available in Muse",
+     "link": "https://www.allthingsmuse.com/articles/uber-eats-now-on-muse/",
+     "author": "Not named",
+     "posted": "2026-12-18T00:25:00.000Z",
+     "state": "Not named",
+     "summary": "Uber Eats joined Muse on December 17, letting users ask Muse to find food and place an order. It completes the set of major US food-delivery marketplaces in Muse, alongside DoorDash and Grubhub, which both arrived on December 8."
+    },
+    {
+     "title": "Meta Plans Muse for Enterprise for Large Companies in the First Half of 2027",
+     "link": "https://www.allthingsmuse.com/articles/meta-plans-muse-for-enterprise-2027/",
+     "author": "Not named",
+     "posted": "2026-12-18T00:20:00.000Z",
+     "state": "Not named",
+     "summary": "Meta is planning Muse for Enterprise, a version of Muse for large corporations, for the first half of 2027, reported from an internal memo by Chief Product Officer Chris Cox. Meta also plans a new sales organization and deployment help from Accenture, Deloitte, and IBM."
+    }
+   ],
+   "note": "Read tonight, 2 counted with verified in-window timestamps, both All Things Muse (Uber Eats now in Muse; Muse for Enterprise planned for the first half of 2027 — the same two stories also stand in the News section, as separate posts on a blog this job reads as a blog). Seventeen further items were day-only with no verified time, verified before the window, or general tech press outside this source, and are named as not counted in the reader's file."
+  },
+  {
+   "name": "Product Hunt",
+   "items": [
+    {
+     "title": "Muse video 2 and image 2",
+     "link": "https://www.producthunt.com/products/meta-ai/launches/muse-video-2-and-image-2",
+     "author": "Meta AI",
+     "posted": "2026-12-17",
+     "state": "not named by the source",
+     "summary": "Product Hunt launch under Meta AI, launched on December 17th, 2026, with the tagline \"Turn an idea into a film, in Muse or with your agent.\" Its description says: \"Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films.\" The launch date is the time named by the source; Product Hunt names no finer time for the launch itself."
+    }
+   ],
+   "note": "Read tonight, 1. The full December 17 list of 50 launches was read and holds one Muse launch (Muse Video 2 and Muse Image 2, by Meta AI; Product Hunt names no finer launch time, so the date stands as December 17, 2026). The December 18 Product Hunt day had not started at the window's close."
+  },
+  {
+   "name": "Hacker News",
+   "items": [
+    {
+     "title": "Muse Video 2 and Muse Image 2",
+     "link": "https://research.meta.ai/blog/muse-video2-and-image2",
+     "author": "gmays",
+     "posted": "2026-12-18T04:36:04Z",
+     "state": "not named by the source",
+     "summary": "Meta AI Research post introducing Muse Video 2 and Muse Image 2, described as Meta's most capable models for creating and editing video and images. Muse Video 2 generates clips up to 30 seconds with audio synchronized to the picture, and Muse Image 2 creates and edits portraits, products, posters, places, and illustrations."
+    },
+    {
+     "title": "Mistral 5 Nano and Flash — comment mentioning Muse Ember 1.1",
+     "link": "https://mistral.ai/news/mistral-5/",
+     "author": "chriddyp",
+     "posted": "2026-12-17T20:26:49Z",
+     "state": "not named by the source",
+     "summary": "A comment in the Hacker News thread on Mistral 5 Nano and Flash reports the commenter's data analytics exam results, saying Mistral 5 Flash got 41 of 43 questions correct and Muse Ember 1.1 scored a B+, marginally better than other models in its price class. The story's own address is the Mistral post the thread discusses."
+    },
+    {
+     "title": "Muse Realtime Voice",
+     "link": "https://research.meta.ai/blog/muse-realtime-voice",
+     "author": "acossta",
+     "posted": "2026-12-17T18:09:20Z",
+     "state": "not named by the source",
+     "summary": "Meta AI Research post introducing Muse Realtime Voice, the speech-to-speech model that powers voice conversations in Muse, now available to developers through the Meta Model API and through partners LiveKit and Pipecat. It offers more than 200 voices, replies in a few hundred milliseconds, and can delegate harder work to a Muse text model or the developer's own agent while the conversation continues."
+    },
+    {
+     "title": "Keptdrive lets Muse make phone calls (doctors, reservations)",
+     "link": "https://keptdrive.com/try",
+     "author": "cigan007",
+     "posted": "2026-12-17T17:10:49Z",
+     "state": "not named by the source",
+     "summary": "KeptDrive, a cloud storage service for AI assistants that connects over MCP and lists Muse among its supported clients, now lets an assistant place phone calls to verified US business landlines using prepaid credits and a call key. The person answering chooses whether to allow recording and transcription."
+    },
+    {
+     "title": "Muse for 3DS",
+     "link": "https://github.com/bryanhull/muse-for-3ds",
+     "author": "cateotu",
+     "posted": "2026-12-17T14:51:39Z",
+     "state": "not named by the source",
+     "summary": "A development build of a Meta Muse chat client for the Nintendo 3DS, with a citro2d interface restyled after the Muse phone app's light theme. It includes sign-in, chat with streaming replies, and push-to-talk voice notes using the L/R buttons."
+    },
+    {
+     "title": "Muse Video 2 and Muse Image 2",
+     "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+     "author": "nthypes",
+     "posted": "2026-12-17T14:45:32Z",
+     "state": "not named by the source",
+     "summary": "Meta newsroom post introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The models roll out in Muse, Instagram, Edits, WhatsApp, and Messenger, and developers can use them through the Meta Model API and Muse Code; images and videos made in Muse or Meta AI carry the Content Seal watermark."
+    }
+   ],
+   "note": "Read tonight, 8 seen, 6 stand after the repeat drop. Algolia search_by_date with a strict standalone-word Muse filter over 118 fuzzy story hits, plus one comment hit. Two Charm items were dropped as repeats under step 5(e): the WIRED review and the New York Times review of the Muse Charm, both already carried in the December 17 night edition, with no new fact in them. Direct fetches of research.meta.ai and nytimes.com failed in the reader tool, so the Meta research items' summaries rest on search-result text from those same posts and the New York Times item stood title only before its drop; the WIRED text was read through its search result. No rate-limit or bot-check was met."
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "items": [],
+   "note": "Read tonight, 0. claude.com/changelog was fetched directly: its December 17, 2026 entries are Anthropic Claude only, none about Muse. The Meta Muse Code changelog (dev.meta.ai/docs/muse-code/changelog) could not be fetched directly (destination blocked, named as a failed road, not retried) and was read through search evidence: its newest entry is still December 16, 2026, before the window. No Anthropic or Meta engineering post with a Muse item dated in the window was found."
+  }
+ ]
+}
