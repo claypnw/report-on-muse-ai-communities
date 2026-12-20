@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-20",
+ "weekday": "Sunday",
+ "window": "December 19, 12:10 AM to December 20, 12:10 AM Arizona time (2026-12-19 07:10 UTC to 2026-12-20 07:10 UTC)",
+ "watching": [],
+ "hunt": [],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "items": [],
+   "note": "Read tonight, 0 verified in the window. The seed question and its three plain variants were read, plus the AI Glasses and AI Tips & Tricks board lists, newest first; every Muse item found was dated before the window, except two newest threads (the Muse account disconnection thread and the Muse Power iOS subscription thread) whose fetched page text names no posted time, so in-window posting could not be verified — they are recorded as not counted in the reader's file, not guessed into the window. No 429 or bot-check."
+  },
+  {
+   "name": "Reddit",
+   "items": [],
+   "note": "Read tonight through the Arctic Shift archive (host arctic-shift.photon-reddit.com, endpoint /api/posts/search), all ten rooms, 0 items seen — a lower bound, not proof nothing was posted: the archive had not yet taken in this window. Its newest held posts stand at 2026-12-17 about 18:00 UTC (r/ClaudeAI 18:04, r/MetaAI 18:03, r/MuseAgent 17:58 UTC), about 37 hours before the window opened. Direct reddit.com and old.reddit.com returned 403. No 429 on the archive road."
+  },
+  {
+   "name": "YouTube",
+   "items": [
+    {
+     "title": "Muse Glimmer1.5 - Over 5x Times Better?",
+     "link": "https://www.youtube.com/watch?v=Q6La0SRb0uA",
+     "author": "Sam Witteveen",
+     "posted": "2026-12-19 — date only. YouTube's own page text carried no publish time; the date rests on dated secondary records: AI/TLDR lists \"Sam Witteveen · 2026-12-19\" and says the video \"went up on Sam Witteveen's channel on 19 December 2026\", and Frontier Models lists \"Source: Sam Witteveen · Published December 19, 2026\". The video's YouTube page was crawled 2026-12-19 18:14 UTC, inside the window. Exact time of day could not be verified.",
+     "state": "not named",
+     "summary": "Review of Meta's open-weights Muse Glimmer 1.5, comparing it with Qwen4-35B and Inkling 2 Mini — what changed and what did not, benchmark comparisons, tokens per task, speculative decoding, the Muse Inference engine, a DFlash speed test, and a real-world coding test."
+    }
+   ],
+   "note": "Read tonight, 1 counted. vidIQ is out and was not used; the read fell back to web search and dated secondary records, because YouTube's own page text carries no publish time — the one counted video rests on dated secondary records, as its record says. Ten candidates were examined and not counted because no true publish time in the window could be verified. No 429."
+  },
+  {
+   "name": "Stack Overflow",
+   "items": [],
+   "note": "Not read via the Stack Exchange API tonight: the correct-window API call returned HTTP 400, error_id 502, error_name throttle_violation — 'too many requests from this IP, more requests available in 21078 seconds' — and no API retry was made after that throttle answer. Site-scoped web searches (a separate road) using the seed question and its three variants returned no Stack Overflow items, but a web search index is not a complete 24-hour listing, so this section stands as not read via its primary road, not as a proven zero. 0 items stand. (An earlier call in the reader's run used 2025 timestamps by mistake, returned no items, and did not cover tonight's window; it is recorded in the reader's file and not counted.)"
+  },
+  {
+   "name": "News",
+   "items": [
+    {
+     "title": "Vercel adds Meta's Muse Glimmer 1.5 to AI Gateway",
+     "link": "https://aiagentnews.io/stories/vercel-adds-meta-s-muse-glimmer-1-5-to-ai-gateway",
+     "author": "AI Agent News (no named author in text read)",
+     "posted": "2026-12-20T05:05:27.810Z",
+     "state": "not named by the source",
+     "summary": "Muse Glimmer 1.5, a 30B dense open-weight model from Meta, is now available through Vercel's AI Gateway as meta/muse-glimmer-1.5, with context growing from 131K to 1M tokens and native video input. It improves on Glimmer 1.0 at coding and multi-step agentic work, and Vercel passes provider pricing through with no markup."
+    },
+    {
+     "title": "Meta Muse to feed chat data to ads; Clarity shows weak sales",
+     "link": "https://0xstraydog.com/briefs/2026-12-20-meta-muse-to-feed-chat-data-to-ads-clarity-shows-weak-sales",
+     "author": "Stray Dog (no named author in text read)",
+     "posted": "2026-12-20 (date on the brief; no time named in text read)",
+     "state": "not named by the source",
+     "summary": "Analysis of Meta's Dec 18 Interests connector, which shares Muse conversation summaries with Facebook and Instagram for ads no earlier than March 31, 2027, on by default for new users. It also cites Microsoft Clarity data (Nov 27–Dec 3, 10M+ Muse sessions) showing completed purchases down 85% despite bookable queries up 225%."
+    },
+    {
+     "title": "Muse Glimmer 1.5 now available on AI Gateway",
+     "link": "https://indiebrief.dev/news/muse-glimmer-1-5-now-available-on-ai-gateway-39fbd141",
+     "author": "IndieBrief (generated summary of the Vercel original; no named author in text read)",
+     "posted": "2026-12-19T22:31:37.125Z",
+     "state": "not named by the source",
+     "summary": "Republication/summary of Vercel's announcement that Muse Glimmer 1.5 is available on AI Gateway, adding a 1M-token context window and native video input, usable in Claude Code, Codex and Cursor via the Vercel CLI. Same underlying story as item 1, published separately inside the window."
+    }
+   ],
+   "note": "Read tonight, 3 seen, 3 stand: two in-window republications of Vercel adding Muse Glimmer 1.5 to its AI Gateway, and a Stray Dog brief on the Interests connector feeding chat summaries to Facebook and Instagram ads plus Clarity data showing weak Muse sales. The main Interests stories from MacRumors (01:56 UTC) and Engadget (02:24 UTC) on December 19 fall before the window's 07:10 UTC start and are named as excluded in the reader's file. No marks."
+  },
+  {
+   "name": "Blogs and newsletters",
+   "items": [
+    {
+     "title": "Meta Gives You a Frontier-Grade AI That Runs on Your Own GPU — Then Asks Your Chats to Feed Its Ad Machine",
+     "link": "https://virabroadcasting.substack.com/p/meta-gives-you-a-frontier-grade-ai",
+     "author": "VIRA Broadcasting",
+     "posted": "2026-12-19T22:20:32+00:00",
+     "state": "(not named)",
+     "summary": "Meta released open-weight Muse Glimmer 1.5 (about 30B, Apache 2.0, fits one consumer GPU) and rolled out the Interests connector on December 18; the post contrasts a private local model with Interests sharing Muse chat interest summaries with Facebook and Instagram, on by default for new users, with ad use no earlier than March 31."
+    },
+    {
+     "title": "AI News — Morning — 2026-12-19",
+     "link": "https://intelligentartifact.com/posts/ai-news-2026-12-19-morning/",
+     "author": "Intelligent Artifact (author not named on the page)",
+     "posted": "December 19, 2026 at 7:27 AM EST (12:27 UTC)",
+     "state": "(not named)",
+     "summary": "Morning newsletter covering Muse on two items: Meta will send interest summaries from Muse chats to Facebook and Instagram through Interests (on by default for new users, ads no earlier than March 31), and Meta released Muse Glimmer 1.5 for running locally on a user's own computer."
+    },
+    {
+     "title": "Meta to Use Interest Summaries From Muse AI Agent Chats for Ads, On by Default for New Users",
+     "link": "https://claypier.com/en/meta-muse-interests-connector-ads/",
+     "author": "claypier (author not named on the page)",
+     "posted": "2026-12-19T17:25:57+09:00 (08:25 UTC)",
+     "state": "(not named)",
+     "summary": "Blog post on Meta's December 18 Interests connector for Muse: it compiles a summary of a user's interests and shopping preferences from Muse chats and shares only that summary with Facebook and Instagram, on by default for new users, with ad personalisation no earlier than March 31, 2027, and users can review or disconnect it in Settings."
+    },
+    {
+     "title": "Meta's 2026 review: Muse, glasses and data centers",
+     "link": "https://blog.orchardai.ai/meta-2026-highlights/",
+     "author": "Orchard (author not named on the page)",
+     "posted": "December 19, 2026 (time not named)",
+     "state": "(not named)",
+     "summary": "Blog summary of Meta's 2026 highlights: the Muse launch and its dozen-plus models, Muse Charm, Meta VR Glasses and Meta Glasses, Muse Video 2 and Muse Image 2, Muse for Small Business, MTIA silicon, and nuclear energy agreements."
+    },
+    {
+     "title": "AI News, December 19, 2026: ChatGPT Voice Can See Now, and Meta's Muse Wants Your Chats for Ads",
+     "link": "https://lindsayfrenzy.com/blog/ai-news-december-19-2026",
+     "author": "Lindsay (Lindsay Frenzy Blog)",
+     "posted": "December 19, 2026 (time not named)",
+     "state": "(not named)",
+     "summary": "Daily AI news blog post; its Muse section explains the December 18 Interests connector — Muse summaries of tastes and shopping plans can travel to Facebook and Instagram, on by default for new users with other Meta profiles, with ads not before March 31, 2027 — and advises checking the connector in Settings."
+    },
+    {
+     "title": "Meta's Muse will share your interests with Facebook and Instagram for ads. How to stop it",
+     "link": "https://enjoy.dev/blog/muse-interests-ads/",
+     "author": "Enjoy Agentic Industries (author not named on the page)",
+     "posted": "December 19, 2026 (time not named; the page discusses Meta's pages as they stood on December 19)",
+     "state": "(not named)",
+     "summary": "Blog post explaining the Interests connector rolling out from December 18: Muse shares a summary of interests and shopping preferences from chats with Facebook and Instagram, on by default for new users, with ads held until March 31, 2027 at the earliest, and steps to check, edit, or disconnect it in Settings > Connectors."
+    },
+    {
+     "title": "Meta Muse Interests: your chats in the ads",
+     "link": "https://futuram.io/en/blog/meta-muse-ads",
+     "author": "Futuram (author not named on the page)",
+     "posted": "December 19, 2026 (data checked on 19 December 2026; time not named)",
+     "state": "(not named)",
+     "summary": "Blog post on the December 18 Interests announcement: Muse summarises tastes from conversations and shares only that summary with Facebook, Instagram and other Meta apps, already used for content personalisation and for ads no earlier than March 31, on by default for new users, with how to view or turn it off in Settings."
+    },
+    {
+     "title": "Muse AI for Photographers: Batch Edits, Concepts and Client Work (2026 Guide)",
+     "link": "https://buymuseaiaccount.site/blog/muse-ai-for-photographers",
+     "author": "By the BuyMuseAIAccount.com team",
+     "posted": "19 December 2026 (time not named)",
+     "state": "(not named)",
+     "summary": "Guide for photographers on using Muse with the Adobe connector (Photoshop, Lightroom, Express and Acrobat, launched December 10) for batch edits in plain words, and Muse Image 2 (December 16) for concept boards, marketing visuals and client previews, with workflow, limits and pricing."
+    },
+    {
+     "title": "Daily Circuit - December 19, 2026",
+     "link": "https://clearintelligence.substack.com/p/daily-circuit-december-19-2026",
+     "author": "Cristiano Aguiar",
+     "posted": "December 19, 2026 (time not named)",
+     "state": "(not named)",
+     "summary": "Newsletter / daily briefing episode researched by Grok, Muse, ChatGPT and Claude; its Muse line says Meta ships Muse Glimmer 1.5, a 30B Apache 2.0 local model, while Muse Interests reportedly feed Facebook and Instagram ads by default for new users."
+    },
+    {
+     "title": "30B vs 2.8T: Muse Glimmer 1.5 Just Changed AI Scaling",
+     "link": "https://blog.4sapi.org/blog/muse-glimmer-15-30b-local-ai-benchmark",
+     "author": "4SAPI Blog (author not named on the page)",
+     "posted": "December 19, 2026 (time not named)",
+     "state": "(not named)",
+     "summary": "Blog analysis of Muse Glimmer 1.5, released December 19 coverage: a 29.6B dense multimodal model under Apache 2.0 with 1M-token context and 4-bit variants fitting in 22.1 GiB, scoring 31 on the Artificial Analysis Intelligence Index and matching much larger models on coding benchmarks, with the muse-inference local runtime."
+    },
+    {
+     "title": "AI News Roundup 19 December 2026: Gemini Helium, ChatGPT Live Video, Muse Glimmer",
+     "link": "https://medium.com/@tazakhabar24pk/ai-news-roundup-19-december-2026-gemini-helium-chatgpt-live-video-muse-glimmer-2bf44a0ed116",
+     "author": "Taza Khabar 24",
+     "posted": "December 19, 2026 (time not named; listed as 21 hours ago at read time)",
+     "state": "(not named)",
+     "summary": "Medium roundup whose Muse item reports Meta released Muse Glimmer 1.5 on December 18 — a 30B dense multimodal open model under Apache 2.0 built to run agentic coding work locally on one consumer GPU, available on dev.meta.ai and Hugging Face with the muse-inference local server."
+    },
+    {
+     "title": "dots vs Muse vs Claude Duet: Which AI Assistant Fits Your Work?",
+     "link": "https://medium.com/@takaya/dots-vs-muse-vs-claude-duet-which-ai-assistant-fits-your-work-5ed99c364914",
+     "author": "Takaya@KUKURI",
+     "posted": "December 19, 2026 (information as of December 19, 2026; listed as 1 day ago at read time, time not named)",
+     "state": "(not named)",
+     "summary": "Comparison blog post of OpenAI dots, Meta's Muse and Anthropic's Claude Duet from official docs and user reports, covering Muse's own @muse.ai email address, US business phone calls on paid plans, everyday errands, shopping and booking strengths, and limits such as waiting at identity checks and payments."
+    },
+    {
+     "title": "Meta Has Given Africa No Launch Date for Its AI Agent. It Is Already Setting the Default for Sharing What You Tell It",
+     "link": "https://medium.com/@modeldexnews/meta-has-given-africa-no-launch-date-for-its-ai-agent-f4135b61b90a",
+     "author": "Model Dex News",
+     "posted": "December 19, 2026 (time not named; sources cite Engadget reporting of December 19, 2026)",
+     "state": "(not named)",
+     "summary": "Blog post arguing that Meta's December 18 Interests connector — sharing Muse conversation interest summaries with Facebook and Instagram, on by default for new users with other Meta profiles, ads from March 31, 2027 at the earliest — sets a sharing default while no African launch date for Muse has been announced."
+    }
+   ],
+   "note": "Read tonight, 14 seen, 13 stand. One item dropped as token-offer under step 5(d): a Medium post by Alain whose whole point is a Muse invite code giving a 1B-token bonus (code exhausted). The standing items cover Glimmer 1.5, the Interests connector and how to stop it, Meta's 2026 review, a photographers' guide, and comparisons. Some items carry a date only, as their records say. No paywalled or not-english marks."
+  },
+  {
+   "name": "Product Hunt",
+   "items": [
+    {
+     "title": "Muse Realtime Voice",
+     "link": "https://www.producthunt.com/products/meta-ai",
+     "author": "Meta (launch page text is signed by the hunter @rohanrecommends)",
+     "posted": "2026-12-19 (Product Hunt daily leaderboard, December 19, 2026; no exact time named on the page read)",
+     "state": "not named",
+     "summary": "Meta's real-time speech-to-speech voice model with 200+ preset voices. The launch page says it already powers voice in Muse, developers can use it through the Meta Model API, and for harder questions it hands work to a text backend while the conversation continues."
+    }
+   ],
+   "note": "Read tonight, 1 launch. The December 19 daily leaderboard lists Muse Realtime Voice at number 5; the December 20 leaderboard, read at 07:11 UTC, said 'No posts for this date'. The Meta AI launches list shows no other Muse launch on December 19 or 20 (newest before this were December 17)."
+  },
+  {
+   "name": "Hacker News",
+   "items": [
+    {
+     "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+     "link": "https://github.com/odtboun/app-harness",
+     "author": "omeromer",
+     "posted": "2026-12-20T00:07:45Z",
+     "state": "not named",
+     "summary": "The poster presents an open-source harness for building agents and AI features for mobile apps, naming Muse as an example of the consumer AI apps that he says need their own mobile harness rather than a coding harness."
+    },
+    {
+     "title": "Muse Glimmer 1.5's Chat Template Invalidates Your Prompt Cache at Midnight",
+     "link": "https://doug.sh/posts/glimmer-prompt-cache-midnight/",
+     "author": "dougcalobrisi",
+     "posted": "2026-12-19T16:57:32Z",
+     "state": "not named",
+     "summary": "From the story's own page: Glimmer 1.5's chat template writes today's date into every prompt, so the first request after midnight reads it all again; the post gives timings and the fix."
+    },
+    {
+     "title": "Muse Glimmer 1.5 Unsloth",
+     "link": "https://unsloth.ai/docs/models/muse-glimmer",
+     "author": "tosh",
+     "posted": "2026-12-19T12:41:42Z",
+     "state": "not named",
+     "summary": "Unsloth documentation page titled \"Muse Glimmer 1.5 - How to Run Locally\", covering how to run the Muse Glimmer 1.5 model locally."
+    }
+   ],
+   "note": "Read tonight, 3 seen, 3 stand, through the Algolia search_by_date road with the exact phrase 'Muse' (a loose query returned 66 hits, most of them false matches, filtered out; 22 exact-phrase comments were not listed as items because they have no story title or own address). The items: a Show HN agent harness naming Muse, the Glimmer 1.5 prompt-cache-at-midnight post, and Muse Glimmer 1.5 Unsloth docs. Every link is the story's own address from the Algolia record, not the discussion page. No marks."
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "items": [],
+   "note": "Read tonight, 0. The Meta Muse Code changelog's newest entry is still December 16, 2026 (Muse Image 2 / Video 2 in Muse Code). claude.com/changelog was read directly: its newest entry, December 19, 2026, is about Claude Code, not Muse, so it is not counted; the December 18 entries are also Claude only. Anthropic Engineering holds no post in the window about Muse (newest found December 17, no Muse mention). The direct dev.meta.ai page open was blocked, so that changelog was read through search results for the same page, as the reader's file names."
+  }
+ ]
+}

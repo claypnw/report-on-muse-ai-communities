@@ -8,7 +8,12 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-20
+- Run of Dec 20, 12:10 AM Arizona time (window Dec 19, 12:10 AM to Dec 20, 12:10 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. The Reddit hunt read 0 items because the Arctic Shift archive had not yet taken in the window (its newest held posts stand about 37 hours before the window opened), so the Reddit part of the hunt is a lower bound.
+
 ## 2026-12-19
+- Run of Dec 19, 11:00 PM Arizona time (window Dec 18, 11:00 PM to Dec 19, 11:00 PM Arizona time): 1 find.
+  - "Axios tests show OpenAI's Skydive agent shops on Amazon by acting as the user" — https://digitalinfluence.com/story/retailer-agent-access — December 19, 2026. In Axios tests the Skydive agent bought from Amazon and moved money by running inside the customer's own logged-in session, with Amazon asking to confirm a human was present. Status: claimed / test-reported only — no new connector, tool, service, or published method was published in the item, and no proven general road was shown. Found by two readers (Blogs and Changelog sources), counted once.
 - Run of Dec 19, 12:10 AM Arizona time (window Dec 18, 12:10 AM to Dec 19, 12:10 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. The Reddit hunt read 0 items because the Arctic Shift archive had not yet taken in the window (its newest held posts stand about 13 hours before the window opened), so the Reddit part of the hunt is a lower bound.
 
 ## 2026-12-18
