@@ -8,7 +8,11 @@ title, link, date, and one plain line on what the road is and whether it is
 proven or only claimed. The hunt's finds are not folded into the report's
 topics.
 
+## 2026-12-21
+- Run of Dec 21, 12:09 AM Arizona time (window Dec 20, 12:09 AM to Dec 21, 12:09 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. The Reddit part is a lower bound (Arctic Shift archive had not yet taken in the window, newest held posts 2026-12-17 about 18:00 UTC) and the Stack Overflow part's primary road was throttled.
+
 ## 2026-12-20
+- Run of Dec 20, 11:00 PM Arizona time (window Dec 19, 11:00 PM to Dec 20, 11:00 PM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. Older roads were seen again outside the window (Zinc purchasing API, Nov 29; The New Fabric on ACP/UCP, Dec 14) and an undated Sophtron Browse page could not be placed in the window; none counts. The Reddit hunt read 0 items because the Arctic Shift archive had not yet taken in the window (its newest held posts stand about 60 hours before the window opened), and the Stack Overflow hunt's primary road was throttled, so those two parts are lower bounds.
 - Run of Dec 20, 12:10 AM Arizona time (window Dec 19, 12:10 AM to Dec 20, 12:10 AM Arizona time): none found — no new road. All eight readers hunted their sources; no new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI was found dated in the window. The Reddit hunt read 0 items because the Arctic Shift archive had not yet taken in the window (its newest held posts stand about 37 hours before the window opened), so the Reddit part of the hunt is a lower bound.
 
 ## 2026-12-19
