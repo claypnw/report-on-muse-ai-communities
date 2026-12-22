@@ -91,18 +91,18 @@
   font-weight: 700; font-size: 11pt; text-decoration: none; }
 @media print { .menu-back { display: none; } }
 </style>
-</head>
+<link rel="stylesheet" href="./shared/narration.css"></head>
 <body>
-<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
+<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html" data-hearth-exclude="">&larr; Back</a>
 <header class="masthead" id="top">
 <h1>Report on Muse AI Communities</h1>
 <p class="dateline" id="dateline"></p>
 </header>
-<nav class="jumpbar" id="jumpbar"></nav>
+<nav class="jumpbar" id="jumpbar" data-hearth-exclude=""></nav>
 <p class="standfirst" id="standfirst"></p>
 <div class="summary" id="summary"></div>
 <main id="reader-main"></main>
-<footer id="bottom"><span id="edition-foot"></span>
+<footer id="bottom" data-hearth-exclude=""><span id="edition-foot"></span>
 <p class="backtop"><a href="#top">Back to the top</a></p>
 </footer>
 
@@ -110,9 +110,9 @@
 var KEEPER_URL = 'https://script.google.com/macros/s/AKfycbz4pAlL5_Ql8R4wC9qHN0oVHxfz9jU_MLnIyTw2Zfsx4NN3KTlcorPCjn1H-nOz1LM8sQ/exec';
 var KEEPER_KEY = 'ceed2d708ca884327c42061b';
 var DATA_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/current.json?t=' + Date.now();
-var LISTEN_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/listen.json?t=' + Date.now();
-var LISTEN = {tracks: [], block: ''};
-var LISTEN_BLOCK = "\n  <div class=\"listen whole-player\">\n    <button class=\"whole-listen\" id=\"btn-start-all\" type=\"button\">&#9654; Listen to the whole report</button>\n    <div class=\"wp-face\">\n    <div class=\"wp-bar\">\n    <button class=\"wp-btn\" id=\"btn-begin\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/><polygon points=\"25,11 10,24 25,37\" fill=\"#fff\"/><polygon points=\"41,11 26,24 41,37\" fill=\"#fff\"/></svg></span><span class=\"word\">Start of part or part before</span></button>\n    <button class=\"wp-btn\" id=\"btn-back\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"23,7 9,20 23,33\" fill=\"#fff\"/><polygon points=\"40,7 26,20 40,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Back 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-play\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"17,10 38,24 17,38\" fill=\"#fff\"/></svg></span><span class=\"word\">Play</span></button>\n    <button class=\"wp-btn\" id=\"btn-pause\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"15\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/><rect x=\"26.5\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Pause</span></button>\n    <button class=\"wp-btn\" id=\"btn-fwd\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"8,7 22,20 8,33\" fill=\"#fff\"/><polygon points=\"25,7 39,20 25,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Forward 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-next\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"7,11 22,24 7,37\" fill=\"#fff\"/><polygon points=\"23,11 38,24 23,37\" fill=\"#fff\"/><rect x=\"39\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Next part</span></button>\n    <button class=\"wp-btn\" id=\"btn-stop\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" fill=\"#fff\"/></svg></span><span class=\"word\">Stop</span></button>\n    </div>\n    <p id=\"now-playing\">%%NOW_LINE%%</p>\n    <p id=\"now-title\">%%FIRST_TITLE%%</p>\n    <p class=\"wp-time\" id=\"time-line\">0:00 of 0:00</p>\n    </div>\n    <audio id=\"edition-audio\" preload=\"metadata\"></audio>\n  </div>";
+// LEGACY: var LISTEN_URL = 'https://raw.githubusercontent.com/claypnw/report-on-muse-ai-communities/data/editions-data/listen.json?t=' + Date.now();
+// LEGACY: var LISTEN = {tracks: [], block: ''};
+// LEGACY: var LISTEN_BLOCK = "\n  <div class=\"listen whole-player\">\n    <button class=\"whole-listen\" id=\"btn-start-all\" type=\"button\">&#9654; Listen to the whole report</button>\n    <div class=\"wp-face\">\n    <div class=\"wp-bar\">\n    <button class=\"wp-btn\" id=\"btn-begin\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/><polygon points=\"25,11 10,24 25,37\" fill=\"#fff\"/><polygon points=\"41,11 26,24 41,37\" fill=\"#fff\"/></svg></span><span class=\"word\">Start of part or part before</span></button>\n    <button class=\"wp-btn\" id=\"btn-back\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"23,7 9,20 23,33\" fill=\"#fff\"/><polygon points=\"40,7 26,20 40,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Back 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-play\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"17,10 38,24 17,38\" fill=\"#fff\"/></svg></span><span class=\"word\">Play</span></button>\n    <button class=\"wp-btn\" id=\"btn-pause\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"15\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/><rect x=\"26.5\" y=\"11\" width=\"6.5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Pause</span></button>\n    <button class=\"wp-btn\" id=\"btn-fwd\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"8,7 22,20 8,33\" fill=\"#fff\"/><polygon points=\"25,7 39,20 25,33\" fill=\"#fff\"/><text x=\"24\" y=\"45\" font-size=\"11\" font-weight=\"bold\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#fff\">10</text></svg></span><span class=\"word\">Forward 10 seconds</span></button>\n    <button class=\"wp-btn\" id=\"btn-next\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><polygon points=\"7,11 22,24 7,37\" fill=\"#fff\"/><polygon points=\"23,11 38,24 23,37\" fill=\"#fff\"/><rect x=\"39\" y=\"11\" width=\"5\" height=\"26\" fill=\"#fff\"/></svg></span><span class=\"word\">Next part</span></button>\n    <button class=\"wp-btn\" id=\"btn-stop\" type=\"button\"><span class=\"sym\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" fill=\"#fff\"/></svg></span><span class=\"word\">Stop</span></button>\n    </div>\n    <p id=\"now-playing\">%%NOW_LINE%%</p>\n    <p id=\"now-title\">%%FIRST_TITLE%%</p>\n    <p class=\"wp-time\" id=\"time-line\">0:00 of 0:00</p>\n    </div>\n    <audio id=\"edition-audio\" preload=\"metadata\"></audio>\n  </div>";
 var PAGE_SIZE = 50;
 var FLOOD_LINE = "The ledger can't be reached just now — a flash flood blocks the road ahead. Try again in a little while.";
 var SECTION_ORDER = ["Meta Community Forums", "Reddit", "YouTube", "Stack Overflow", "News", "Blogs and newsletters", "Product Hunt", "Hacker News", "Muse changelog and Anthropic engineering posts"];
@@ -196,7 +196,7 @@ function buildOps(data) {
   });
   furniture(backtopHtml() + '</section>');
 
-  if (LISTEN.tracks.length) furniture(LISTEN.block);
+// LEGACY:   if (LISTEN.tracks.length) furniture(LISTEN.block);
 
   ordered.forEach(function (section) {
     var items = section.items || [];
@@ -254,7 +254,7 @@ function runOps(ops, main) {
     }
     if (frag) main.insertAdjacentHTML('beforeend', frag);
     if (i < ops.length) window.setTimeout(step, 50);
-    else if (myChain === chain) initListen();
+// LEGACY:     else if (myChain === chain) initListen();
   }
   step();
 }
@@ -267,30 +267,31 @@ function showReadError() {
     '<p class="note">' + FLOOD_LINE + '</p>';
 }
 
-function listenBlock(tracks) {
-  var nowLine = tracks.length > 1
-    ? ('Part 1 of ' + tracks.length) : 'The whole report';
-  return LISTEN_BLOCK.replace('%%NOW_LINE%%', nowLine)
-    .replace('%%FIRST_TITLE%%', esc(tracks[0].title));
-}
+// LEGACY: function listenBlock(tracks) {
+// LEGACY:   var nowLine = tracks.length > 1
+// LEGACY:     ? ('Part 1 of ' + tracks.length) : 'The whole report';
+// LEGACY:   return LISTEN_BLOCK.replace('%%NOW_LINE%%', nowLine)
+// LEGACY:     .replace('%%FIRST_TITLE%%', esc(tracks[0].title));
+// LEGACY: }
 
-fetch(DATA_URL).then(function (resp) {
-  if (!resp.ok) throw new Error('read failed');
-  return resp.json();
-}).then(function (data) {
-  return fetch(LISTEN_URL).then(function (resp) {
-    return resp.ok ? resp.json() : null;
-  }).catch(function () { return null; }).then(function (listen) {
-    if (listen && listen.date === data.date && listen.tracks &&
-        listen.tracks.length) {
-      LISTEN = {tracks: listen.tracks,
-                block: listenBlock(listen.tracks)};
-    }
-    var built = buildOps(data);
-    renderHeader(data, built);
-    runOps(built.ops, document.getElementById('reader-main'));
-  });
-}).catch(showReadError);
+// LEGACY: fetch(DATA_URL).then(function (resp) {
+// LEGACY:   if (!resp.ok) throw new Error('read failed');
+// LEGACY:   return resp.json();
+// LEGACY: }).then(function (data) {
+// LEGACY:   return fetch(LISTEN_URL).then(function (resp) {
+// LEGACY:     return resp.ok ? resp.json() : null;
+// LEGACY:   }).catch(function () { return null; }).then(function (listen) {
+// LEGACY:     if (listen && listen.date === data.date && listen.tracks &&
+// LEGACY:         listen.tracks.length) {
+// LEGACY:       LISTEN = {tracks: listen.tracks,
+// LEGACY:                 block: listenBlock(listen.tracks)};
+// LEGACY:     }
+// LEGACY:     var built = buildOps(data);
+// LEGACY:     renderHeader(data, built);
+// LEGACY:     runOps(built.ops, document.getElementById('reader-main'));
+// LEGACY:   });
+// LEGACY: }).catch(showReadError);
+fetch(DATA_URL).then(r=>{if(!r.ok)throw Error('read failed');return r.json()}).then(data=>{var built=buildOps(data);renderHeader(data,built);runOps(built.ops,document.getElementById('reader-main'));}).catch(showReadError);
 
 document.addEventListener('change', function (e) {
   var box = e.target;
@@ -327,86 +328,86 @@ document.addEventListener('change', function (e) {
   });
 });
 
-function initListen() {
-  var audio = document.getElementById('edition-audio');
-  if (!audio || !LISTEN.tracks.length) return;
-  var face = document.querySelector('.whole-player .wp-face');
-  var nowEl = document.getElementById('now-playing');
-  var titleEl = document.getElementById('now-title');
-  var timeEl = document.getElementById('time-line');
-  var idx = 0, loaded = false;
-  function fmt(s) {
-    if (!isFinite(s) || s < 0) s = 0;
-    s = Math.floor(s);
-    return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
-  }
-  function lines() {
-    nowEl.textContent = LISTEN.tracks.length > 1
-      ? ('Part ' + (idx + 1) + ' of ' + LISTEN.tracks.length)
-      : 'The whole report';
-    titleEl.textContent = LISTEN.tracks[idx].title;
-  }
-  function openFace() { face.classList.add('open'); }
-  function closeFace() { face.classList.remove('open'); }
-  function load(i, autoplay) {
-    idx = i;
-    audio.src = LISTEN.tracks[idx].href;
-    loaded = true;
-    lines();
-    timeEl.textContent = '0:00 of 0:00';
-    if (autoplay) { openFace(); audio.play(); }
-  }
-  function finish() {
-    audio.pause();
-    idx = 0;
-    if (loaded) {
-      audio.src = LISTEN.tracks[0].href;
-      try { audio.currentTime = 0; } catch (e) {}
-      lines();
-    }
-    timeEl.textContent = '0:00 of 0:00';
-    closeFace();
-  }
-  document.getElementById('btn-start-all').addEventListener('click', function () {
-    if (!loaded) load(0, true);
-    else { openFace(); audio.play(); }
-  });
-  document.getElementById('btn-play').addEventListener('click', function () {
-    if (!loaded) load(0, true);
-    else { openFace(); audio.play(); }
-  });
-  document.getElementById('btn-pause').addEventListener('click', function () {
-    audio.pause();
-  });
-  document.getElementById('btn-stop').addEventListener('click', finish);
-  document.getElementById('btn-begin').addEventListener('click', function () {
-    if (!loaded) { load(0, false); return; }
-    if (audio.currentTime > 3 || idx === 0) audio.currentTime = 0;
-    else load(idx - 1, true);
-  });
-  document.getElementById('btn-back').addEventListener('click', function () {
-    if (loaded) audio.currentTime = Math.max(0, audio.currentTime - 10);
-  });
-  document.getElementById('btn-fwd').addEventListener('click', function () {
-    if (!loaded) return;
-    if (isFinite(audio.duration) &&
-        audio.currentTime + 10 >= audio.duration &&
-        idx < LISTEN.tracks.length - 1) load(idx + 1, true);
-    else audio.currentTime = audio.currentTime + 10;
-  });
-  document.getElementById('btn-next').addEventListener('click', function () {
-    if (!loaded) { load(0, false); return; }
-    if (idx < LISTEN.tracks.length - 1) load(idx + 1, true);
-    else finish();
-  });
-  audio.addEventListener('timeupdate', function () {
-    timeEl.textContent = fmt(audio.currentTime) + ' of ' + fmt(audio.duration);
-  });
-  audio.addEventListener('ended', function () {
-    if (idx < LISTEN.tracks.length - 1) load(idx + 1, true);
-    else finish();
-  });
-}
+// LEGACY: function initListen() {
+// LEGACY:   var audio = document.getElementById('edition-audio');
+// LEGACY:   if (!audio || !LISTEN.tracks.length) return;
+// LEGACY:   var face = document.querySelector('.whole-player .wp-face');
+// LEGACY:   var nowEl = document.getElementById('now-playing');
+// LEGACY:   var titleEl = document.getElementById('now-title');
+// LEGACY:   var timeEl = document.getElementById('time-line');
+// LEGACY:   var idx = 0, loaded = false;
+// LEGACY:   function fmt(s) {
+// LEGACY:     if (!isFinite(s) || s < 0) s = 0;
+// LEGACY:     s = Math.floor(s);
+// LEGACY:     return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
+// LEGACY:   }
+// LEGACY:   function lines() {
+// LEGACY:     nowEl.textContent = LISTEN.tracks.length > 1
+// LEGACY:       ? ('Part ' + (idx + 1) + ' of ' + LISTEN.tracks.length)
+// LEGACY:       : 'The whole report';
+// LEGACY:     titleEl.textContent = LISTEN.tracks[idx].title;
+// LEGACY:   }
+// LEGACY:   function openFace() { face.classList.add('open'); }
+// LEGACY:   function closeFace() { face.classList.remove('open'); }
+// LEGACY:   function load(i, autoplay) {
+// LEGACY:     idx = i;
+// LEGACY:     audio.src = LISTEN.tracks[idx].href;
+// LEGACY:     loaded = true;
+// LEGACY:     lines();
+// LEGACY:     timeEl.textContent = '0:00 of 0:00';
+// LEGACY:     if (autoplay) { openFace(); audio.play(); }
+// LEGACY:   }
+// LEGACY:   function finish() {
+// LEGACY:     audio.pause();
+// LEGACY:     idx = 0;
+// LEGACY:     if (loaded) {
+// LEGACY:       audio.src = LISTEN.tracks[0].href;
+// LEGACY:       try { audio.currentTime = 0; } catch (e) {}
+// LEGACY:       lines();
+// LEGACY:     }
+// LEGACY:     timeEl.textContent = '0:00 of 0:00';
+// LEGACY:     closeFace();
+// LEGACY:   }
+// LEGACY:   document.getElementById('btn-start-all').addEventListener('click', function () {
+// LEGACY:     if (!loaded) load(0, true);
+// LEGACY:     else { openFace(); audio.play(); }
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-play').addEventListener('click', function () {
+// LEGACY:     if (!loaded) load(0, true);
+// LEGACY:     else { openFace(); audio.play(); }
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-pause').addEventListener('click', function () {
+// LEGACY:     audio.pause();
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-stop').addEventListener('click', finish);
+// LEGACY:   document.getElementById('btn-begin').addEventListener('click', function () {
+// LEGACY:     if (!loaded) { load(0, false); return; }
+// LEGACY:     if (audio.currentTime > 3 || idx === 0) audio.currentTime = 0;
+// LEGACY:     else load(idx - 1, true);
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-back').addEventListener('click', function () {
+// LEGACY:     if (loaded) audio.currentTime = Math.max(0, audio.currentTime - 10);
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-fwd').addEventListener('click', function () {
+// LEGACY:     if (!loaded) return;
+// LEGACY:     if (isFinite(audio.duration) &&
+// LEGACY:         audio.currentTime + 10 >= audio.duration &&
+// LEGACY:         idx < LISTEN.tracks.length - 1) load(idx + 1, true);
+// LEGACY:     else audio.currentTime = audio.currentTime + 10;
+// LEGACY:   });
+// LEGACY:   document.getElementById('btn-next').addEventListener('click', function () {
+// LEGACY:     if (!loaded) { load(0, false); return; }
+// LEGACY:     if (idx < LISTEN.tracks.length - 1) load(idx + 1, true);
+// LEGACY:     else finish();
+// LEGACY:   });
+// LEGACY:   audio.addEventListener('timeupdate', function () {
+// LEGACY:     timeEl.textContent = fmt(audio.currentTime) + ' of ' + fmt(audio.duration);
+// LEGACY:   });
+// LEGACY:   audio.addEventListener('ended', function () {
+// LEGACY:     if (idx < LISTEN.tracks.length - 1) load(idx + 1, true);
+// LEGACY:     else finish();
+// LEGACY:   });
+// LEGACY: }
 </script>
 
 <script>
@@ -462,5 +463,5 @@ function initListen() {
 })();
 </script>
 
-</body>
+<script>(()=>{const root=document.getElementById('reader-main');const apply=()=>{root.querySelectorAll('.item').forEach((e,i)=>{let title=e.querySelector('.title');if(!title)return;e.dataset.hearthNarrate='muse-item-'+(i+1);e.dataset.hearthTitle=title.textContent.trim();e.querySelectorAll('.pick,.backtop').forEach(x=>{x.dataset.hearthExclude=''})});root.querySelectorAll('.note').forEach((e,i)=>{if(e.closest('#watching')){e.dataset.hearthExclude='';return;}e.dataset.hearthNarrate='muse-note-'+(i+1);e.dataset.hearthTitle='Source note'});root.querySelectorAll('#watching').forEach(e=>{e.dataset.hearthPrivate=''});};new MutationObserver(apply).observe(root,{childList:true,subtree:true});apply()})();</script><script type="module" src="./shared/narration.mjs"></script></body>
 </html>
