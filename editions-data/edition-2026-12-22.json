@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-22",
+ "weekday": "Tuesday",
+ "window": "December 21, 12:10 AM to December 22, 12:10 AM Arizona time (2026-12-21 07:10:43 UTC to 2026-12-22 07:10:43 UTC)",
+ "watching": [],
+ "hunt": [
+  {
+   "title": "Boski — a text-a-shopper agent that buys across retailers, and drops a retailer that blocks its browser",
+   "link": "https://www.producthunt.com/products/boski",
+   "date": "2026-12-21",
+   "summary": "Boski, on Product Hunt's December 21 leaderboard, is a personal shopper reached by WhatsApp, iMessage, or Telegram that hunts prices, buys after the user confirms, tracks delivery, and handles returns; its own reporting says that when a retailer blocks its browser, it drops that store from price comparisons. Claimed only — a launched product whose blocking limit is stated by its own side; no outside proof of a road into a blocking retailer was read. Found by the Hacker News / Product Hunt reader. Found again tonight and not counted as new: the Amazon–Instinct Shopping MCP deal and AgentWeb, both carried in the December 21 night edition."
+  }
+ ],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "note": "Read tonight, 1 seen. Forum search with the seed and its three variants and the newest board lists were read; no failed roads. Muse posts before the window (Muse Pro, Dec 20; French VR-house proposal, Dec 18) were excluded.",
+   "items": [
+    {
+     "title": "Developer mode should treat Quest owners as admins",
+     "link": "https://communityforums.atmeta.com/off-topic-15/developer-mode-should-treat-quest-owners-as-admins-183234",
+     "author": "Not named in the text read",
+     "posted": "2026-12-21T22:36:13+00:00",
+     "state": "Not named in the text read",
+     "summary": "The poster uses a Quest 3S in developer mode and sideloads apps like Muse, and asks for real admin control — real Android settings, default assistant choice, pinning for Unknown Sources apps, and deep Muse integration on Quest. Muse cannot currently be set as the default assistant, has no wake word, and cannot share the screen on Quest."
+    }
+   ]
+  },
+  {
+   "name": "Reddit",
+   "note": "NOT READ tonight — all 13 named rooms. The Arctic Shift archive returned HTTP 500 'Technical difficulties' for every room and its home page (the archive says it will not be available for the next few days or weeks); direct reddit.com and old.reddit.com returned HTTP 403 Blocked; the PullPush backup met a Cloudflare bot-check and was stopped at once with no retry. 0 returned is not proof of 0 posted.",
+   "items": []
+  },
+  {
+   "name": "YouTube",
+   "note": "Read tonight, 3 counted. vidIQ is out and was not used; the backup search road was used and YouTube page text carries no publish time, so each counted video's publish time rests on the dated secondary record named in its record. Several candidates were examined and not counted for lack of a verified in-window publish time, named in the reader's file.",
+   "items": [
+    {
+     "title": "Your Muse Just Got a Social Life: Muse Network Is Live | Learn Muse Special",
+     "link": "https://www.youtube.com/watch?v=0rqCZv65N-c",
+     "author": "Learn Muse",
+     "posted": "2026-12-21, after 2026-12-21T20:20:58Z (exact time not named; video reports Meta's Muse Network announcement published at that time, and its page was crawled 2026-12-22 03:05 UTC)",
+     "state": "Not named",
+     "summary": "Q reads Meta's December 21 Muse Network announcement: connecting your Muse with trusted people's Muses to compare calendars and coordinate, plus shareable Spaces, its three privacy controls, and the WhatsApp route announced as coming."
+    },
+    {
+     "title": "Muse Network: Your AI Talks to Their AI",
+     "link": "https://www.youtube.com/watch?v=VGLH4p7oODk",
+     "author": "AI Varsity",
+     "posted": "2026-12-21, after 2026-12-21T20:20:58Z (exact time not named; video reports the Muse Network announcement published at that time, and its page was crawled 2026-12-22 01:04 UTC)",
+     "state": "Not named",
+     "summary": "Explains Muse Network: connected Muses work in the background comparing calendars, relaying information and handling reminders and follow-ups, how to start from the Network tab, Shared Spaces, and the limits — both people need Muse and must accept, and WhatsApp is coming with no date given."
+    },
+    {
+     "title": "Muse Glimmer 1.5 vs Qwen4-35B-A3B: Which Open Model Wins?",
+     "link": "https://www.youtube.com/watch?v=Z7cvA109Q9g",
+     "author": "Fahd Mirza",
+     "posted": "2026-12-21T18:00:06+00:00 (per the chooseto.ai watch page for this video)",
+     "state": "Not named",
+     "summary": "Compares Muse Glimmer 1.5 with Qwen4-35B-A3B in tests including a bug-fix test, an image-to-animation test, an office email task, and a science reasoning test, ending with a verdict."
+    }
+   ]
+  },
+  {
+   "name": "Stack Overflow",
+   "note": "NOT READ via its primary road tonight: the first Stack Exchange API query (q=Muse, correct window) succeeded and returned 0 items, but every further variant query returned error_id 502, throttle_violation, 'too many requests from this IP, more requests available in 19292 to 31998 seconds' — stopped, no retry. Site-scoped web searches returned no Stack Overflow questions, which is not a proven zero.",
+   "items": []
+  },
+  {
+   "name": "News",
+   "note": "Read tonight, 15 seen, 15 stand. The Dec 21 Muse Network / Shared Spaces launch dominates; no Muse Charm item dated in the window was found, and no item was marked paywalled, not-english, or token-offer.",
+   "items": [
+    {
+     "title": "Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+     "link": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+     "author": "SiliconANGLE",
+     "posted": "2026-12-22T01:44:02+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta launched Muse Network, announced by Chief AI Officer Alexandr Wang, letting users connect their Muse with the Muses of friends, colleagues and family so the agents can coordinate behind the scenes. Alongside it, Shared Spaces lets agents collaborate on shopping lists, trip planners and event trackers, with per-connection sharing rules and sandboxed, user-visible agent conversations."
+    },
+    {
+     "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+     "link": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+     "author": "Juli Clover, MacRumors",
+     "posted": "2026-12-22T00:43:03+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta launched Muse Network, which allows one person's Muse AI assistant to talk to another person's Muse to take over back-and-forth planning such as finding when two people are free for dinner. Muses talk over an encrypted channel between virtual machines in sandboxes, invitations must come from a Facebook friend or mutual Instagram follow, and WhatsApp support is coming later."
+    },
+    {
+     "title": "Meta launches Muse Network and shared spaces",
+     "link": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/",
+     "author": "TestingCatalog",
+     "posted": "2026-12-22T00:13:11+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta introduced Muse Network and shared spaces for Muse, expanding it from individual assistance into group coordination — connected Muses can compare calendars, relay updates, manage household to-dos and handle follow-ups. Meta's engineering account describes direct encrypted VM-to-VM channels, isolated conversation containers, and a separate reviewer checking draft replies against sharing rules before anything is sent."
+    },
+    {
+     "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+     "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+     "author": "Engadget",
+     "posted": "2026-12-21T23:50:55+00:00",
+     "state": "Not named in the text read",
+     "summary": "Muse Network allows a user's agent to interact with an agent owned by a person they trust to accomplish shared tasks, such as coordinating plans for a family, friend group or work team by comparing schedules or adjusting travel plans. Engadget notes security as an ongoing question, citing Meta disabling a Muse chat-sharing feature in October after a vulnerability exposed private information; Muse Network is in the Muse app for now, with WhatsApp rollout and no timeline given."
+    },
+    {
+     "title": "Meta Muse Network Lets AI Agents Coordinate With Each Other",
+     "link": "https://www.iphoneincanada.ca/2026/12/21/muse-network-meta/",
+     "author": "iPhone in Canada",
+     "posted": "2026-12-21T14:27:34-07:00",
+     "state": "Not named in the text read",
+     "summary": "Meta launched Muse Network, letting a user's Muse connect directly with the Muses of a partner, family, friends and colleagues so the agents handle planning back-and-forth instead of the people, while each person keeps their own Muse, preferences and context. Meta is also making Spaces shareable at the same time, and says Muses communicate over an encrypted channel users can follow in real time."
+    },
+    {
+     "title": "Muse Network: Connect Your Muses and Get More Done Together",
+     "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "author": "Meta Newsroom (about.fb.com)",
+     "posted": "2026-12-21T20:20:58+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta's own announcement introducing Muse Network, to connect your Muse with the Muses of people you trust so they can compare calendars, relay information, get answers and keep everyone on the same page, starting from the Network tab in the Muse app's side menu. Meta also made Spaces shareable for collaborating on plans, and says Muse Network will also be available directly in WhatsApp and both features will be available everywhere Muse is."
+    },
+    {
+     "title": "Amazon Opens Product Discovery to Instinct After Blocking Meta",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-opens-product-discovery-instinct-after-blocking-meta/",
+     "author": "PYMNTS",
+     "posted": "2026-12-21T17:43:43+00:00",
+     "state": "Not named in the text read",
+     "summary": "Amazon and Instinct partnered to enable Instinct to discover products on Amazon, with U.S. users shown recommendations from Amazon's Alexa for Shopping through Amazon's Shopping Model Context Protocol (MCP), per a December 21 press release. The partnership came about three months after Amazon blocked Meta's Muse from its eCommerce site; PYMNTS recaps Amazon's September claim that Muse accessed the marketplace without notice, did not identify itself, and seemed to capture and store customer credentials."
+    },
+    {
+     "title": "Oracle Cloud lists Meta's Muse Ember 1.1 on Oracle Marketplace",
+     "link": "https://minutesofai.com/story/oracle-cloud-lists-metas-muse-ember-11-on-oracle-marketplace-f2f20c",
+     "author": "Minutes of AI",
+     "posted": "2026-12-21 15:01 UTC",
+     "state": "Not named in the text read",
+     "summary": "Oracle Cloud posted that Muse Ember 1.1 from Meta is available on Oracle Marketplace, for building agentic workflows on Oracle Cloud Infrastructure (OCI). Oracle Cloud describes Muse Ember 1.1 as designed for high-volume execution, helping developers with repeated coding tasks, tool calling and document analysis."
+    },
+    {
+     "title": "How to Connect Instagram to Meta Muse for Trip Planning",
+     "link": "https://www.geeky-gadgets.com/meta-muse-instagram-travel-itinerary/",
+     "author": "Geeky Gadgets",
+     "posted": "2026-12-21T08:15:00+00:00",
+     "state": "Not named in the text read",
+     "summary": "A how-to news article on connecting Instagram to Meta Muse so Muse can sift hundreds of saved posts and turn saved destination Reels into a five-day travel itinerary, via Muse Settings > Connectors > Instagram. It notes Muse can also turn a saved recipe Reel into a shopping list and sort saved Instagram content into custom folders called Collections."
+    },
+    {
+     "title": "Meta Launches Muse Network for Agent-to-Agent Coordination and Makes Spaces Shareable",
+     "link": "https://www.allthingsmuse.com/articles/meta-launches-muse-network-shared-spaces/",
+     "author": "Not named on the page read (All Things Muse)",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Muse Network connects your Muse with the Muses of people you trust, so the agents can compare calendars, relay information, and handle planning between them; Meta's engineering post describes VM-to-VM end-to-end encrypted communication with a separate reviewer checking drafts, and Muse Network was placed in Meta's bug bounty program at launch. Spaces can now be shared with anyone, including people not in your Muse Network."
+    },
+    {
+     "title": "Muse for Mac Is Now Available Across the European Union",
+     "link": "https://www.allthingsmuse.com/articles/muse-mac-app-launches-eu/",
+     "author": "Not named on the page read (All Things Muse)",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Meta's Vishal Shah announced that the Muse Mac app is live across the EU, two weeks after Muse itself launched in the bloc on December 7 without its desktop app. The native macOS app lets Muse work inside applications on a person's own computer and organizes files and pulls from Messages, Calendar, and Notes with permission; EU users download it directly from Meta rather than through the Mac App Store."
+    },
+    {
+     "title": "Muse Realtime Voice 1.0 Is Now Available on Vercel AI Gateway",
+     "link": "https://www.allthingsmuse.com/articles/muse-realtime-voice-vercel-ai-gateway/",
+     "author": "Not named on the page read (All Things Muse)",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Vercel has added Meta's Muse Realtime Voice 1.0 to AI Gateway, giving developers hosted voice sessions at $1.20 per session hour with browser token support, more than 200 voices and 11 verified languages. The article notes Vercel added the model on December 17, the same day Meta released Muse Realtime Voice to developers through the Meta Model API — this article itself is dated December 21."
+    },
+    {
+     "title": "Meta launches Muse Network so AI agents can make plans",
+     "link": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+     "author": "9to5Mac",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Meta introduced Muse Network, letting a personal AI agent talk to a friend's Muse to find a night both are free for dinner — in Meta's example each Muse checks its owner's calendar and the two settle on Thursday. Users decide what their Muse can share with each person and can follow the conversation in real time; Shared Spaces lets users invite friends to work on a trip planner or concert calendar, including people outside their Muse Network."
+    },
+    {
+     "title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+     "author": "Sarah Perez, TechCrunch",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Amazon signed a deal with AI agent developer Instinct to allow its assistant to browse Amazon's online inventory and make personalized shopping recommendations, enabled by Amazon's Shopping Model Context Protocol (MCP) with no login or Amazon account linking required — but at checkout Instinct shifts the conversation to Alexa. TechCrunch notes this may be why Amazon has not landed a deal with Meta for Muse, which it blocked from its e-commerce platform in September."
+    },
+    {
+     "title": "Meta Muse AI Agent Arrives on Smart Glasses in U.S. Beta",
+     "link": "https://wealthscopenews.com/meta-muse-ai-agent-smart-glasses-beta/",
+     "author": "Wealth Scope News",
+     "posted": "December 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Meta has started bringing its Muse personal AI agent to supported smart glasses in the United States, allowing users to continue conversations and request certain tasks without taking out a phone; the U.S. rollout began on December 16, according to coverage cited. The feature is arriving as a beta, its initial capabilities are more limited than the existing Meta AI experience on the glasses, and supported models listed include newer Ray-Ban Meta, Ray-Ban Meta Audio, and Oakley Meta HSTN and Vanguard models."
+    }
+   ]
+  },
+  {
+   "name": "Blogs and newsletters",
+   "note": "Read tonight, 7 counted, 7 stand. Candidates examined and not counted are named in the reader's file with reasons (outside window, news-source items, or no verified in-window time).",
+   "items": [
+    {
+     "title": "Does Meta use your Muse chats to target ads?",
+     "link": "https://bskiller.com/claims/meta-muse-interests-shares-a-chat-summary-ads-not-before-31-march/",
+     "author": "The BS Killer (no personal author named on the page read)",
+     "posted": "2026-12-22 (date only; Issue 77, 22 December 2026)",
+     "state": "Not named in the text read",
+     "summary": "Fact-check blog post ruling Schneier's claim literally true but materially misleading: Meta's Interests connector shares a summary of interests, not the whole chat, and not for ads before 31 March, on by default for new users."
+    },
+    {
+     "title": "Your Muse can now talk to theirs: how Meta Muse Network and Shared Spaces work",
+     "link": "https://photoveil.elvenbear.com/guides/meta-muse-network-shared-spaces-how-it-works",
+     "author": "Not named on the page read (Photoveil / Elven Bear)",
+     "posted": "2026-12-22 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Guide explaining Muse Network and Shared Spaces announced 21 December: connected Muses coordinate calendars, reminders and follow-ups over an encrypted channel, with sharing asked about first, and shared spaces for lists and plans."
+    },
+    {
+     "title": "Meta launches Muse Network, letting your AI assistant make plans directly with a friend's AI assistant",
+     "link": "https://zero0ne.dev/en/blog/2026-12-22-meta-muse-network",
+     "author": "Leo Chanwoo Song",
+     "posted": "2026-12-22 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Blog post on the 21 December launch of Muse Network: connected Muses exchange messages to coordinate schedules and household chores, with per-person sharing rules, sandboxed conversations, encrypted VM-to-VM messages, and shared spaces launched the same day."
+    },
+    {
+     "title": "Muse Network and Shared Spaces",
+     "link": "https://builtwithmuse.com/blog/muse-network-and-shared-spaces",
+     "author": "Not named on the page read (Built With Muse)",
+     "posted": "2026-12-22 (date only; page says last checked December 22, 2026)",
+     "state": "Not named in the text read",
+     "summary": "Guide to the 21 December launch: Muse Network lets a trusted person's Muse coordinate plans directly, and spaces can now be shared and built together; both available everywhere Muse is, with WhatsApp for Network coming later with no date given."
+    },
+    {
+     "title": "Muse Network: Connect Your Muses and Get More Done Together",
+     "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "author": "Meta (no personal author named)",
+     "posted": "2026-12-21T20:20:58+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta Newsroom blog post introducing Muse Network to connect your Muse with trusted people's Muses for calendar comparison, relaying information and follow-ups, and making spaces shareable, with controls over who to connect with and what to share."
+    },
+    {
+     "title": "How Muse Network Creates Secure Agent-to-Agent Communication",
+     "link": "https://muse.ai/blog/how-we-built-muse-network",
+     "author": "Meta / Muse (no personal author named on the text read)",
+     "posted": "2026-12-21 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Muse engineering blog on building Muse Network: no messaging service in the middle, Muses talk over an encrypted channel directly VM to VM, conversations run in contained sandboxes, and the agent that reads another Muse's messages cannot send — it proposes a reply checked by a separate reviewer against sharing rules."
+    },
+    {
+     "title": "Meta Spies on Muse Conversations",
+     "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+     "author": "Bruce Schneier",
+     "posted": "2026-12-21T12:02:10+00:00",
+     "state": "Not named in the text read",
+     "summary": "Blog post arguing Meta's new Interests connector means Muse conversations will be used to target ads; notes it is default off for existing users but default on for new users, and that summaries focus on tastes and preferences and can be edited in Settings."
+    }
+   ]
+  },
+  {
+   "name": "Product Hunt",
+   "note": "Read tonight, 0 in window. The December 21 leaderboard was read in full (19 products, none a Muse launch) and the December 22 list was checked through an hourly aggregator snapshot because Product Hunt's own December 22 leaderboard page was not returned at read time; the newest Muse launches on Product Hunt were December 19 and December 17, before the window.",
+   "items": []
+  },
+  {
+   "name": "Hacker News",
+   "note": "Read tonight through Algolia search_by_date (quoted 'Muse'), 6 seen, 6 stand. Seven quoted hits stood in the window; one was excluded as a false match (Moonshi, where 'muse' appears only in a tool list). Three items stand title-only, as named in their summaries.",
+   "items": [
+    {
+     "title": "How Muse Network Creates Secure Agent-to-Agent Communication",
+     "link": "https://muse.ai/blog/how-we-built-muse-network",
+     "author": "thm",
+     "posted": "2026-12-22T05:53:56Z",
+     "state": "Not named in the text read",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Local LLMs for Day-to-Day Work #2: Muse Glimmer 1.5",
+     "link": "https://thuva4.com/blog/local-llms-for-day-to-day-work-2-muse-glimmer-1-5/",
+     "author": "thuva4",
+     "posted": "2026-12-22T00:07:48Z",
+     "state": "Not named in the text read",
+     "summary": "The writer benchmarked Meta's Muse Glimmer 1.5, a dense 30B-class local model, on nine day-to-day knowledge-work and coding tasks on a 64 GB Mac. On oMLX it passed 8 of 9 tasks; on Ollama a tool-parser bug spoiled the run."
+    },
+    {
+     "title": "Muse Network: Connect Your Muses and Get More Done Together",
+     "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "author": "mfiguiere",
+     "posted": "2026-12-21T20:59:54Z",
+     "state": "Not named in the text read",
+     "summary": "Meta introduces Muse Network, letting a user's Muse connect with the Muses of trusted people so the agents can compare calendars, relay information, and coordinate plans, plus shareable Spaces for joint work. Connections use an encrypted channel, and each user controls who to connect with and what is shared."
+    },
+    {
+     "title": "How We Built Muse Network",
+     "link": "https://muse.ai/blog/how-we-built-muse-network",
+     "author": "mfiguiere",
+     "posted": "2026-12-21T20:59:26Z",
+     "state": "Not named in the text read",
+     "summary": "Title only — the item's text could not be read."
+    },
+    {
+     "title": "Meta Spies on Muse Conversations",
+     "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+     "author": "ndr",
+     "posted": "2026-12-21T12:23:01Z",
+     "state": "Not named in the text read",
+     "summary": "Bruce Schneier writes that Meta's new Interests connector lets Muse share a summary of a user's interests with Meta's other apps, including Instagram and Facebook, for personalisation and ads. The feature is off by default for existing users and on by default for new users, and highly personal information is said to be excluded."
+    },
+    {
+     "title": "Muse and Spotify: it's finally easy to find concerts based on what we listen to",
+     "link": "https://classicalbot.com/blog/muse-spotify-concert-recommendations",
+     "author": "druskacik",
+     "posted": "2026-12-21T07:57:38Z",
+     "state": "Not named in the text read",
+     "summary": "Title only — the item's text could not be read."
+    }
+   ]
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "note": "Read tonight, 9 seen, 9 stand — all Dec 21 entries on claude.com/changelog, read directly (dates only, no times named; no Dec 22 entry stands). Anthropic engineering: 0 in window, newest post November 25. Meta Muse Code changelog: 0 in window, newest entry still December 16, read through search results because the direct dev.meta.ai fetch was blocked.",
+   "items": [
+    {
+     "title": "You can now choose a model and effort level in Claude Duet",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans."
+    },
+    {
+     "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take."
+    },
+    {
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "If you have zero data retention (ZDR), check whether you're eligible to keep it before switching."
+    },
+    {
+     "title": "Thinking is always on in Claude Sonnet 5.6",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch."
+    },
+    {
+     "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models."
+    },
+    {
+     "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once."
+    },
+    {
+     "title": "Introducing Claude 3D Builds, now in beta",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build."
+    },
+    {
+     "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available."
+    },
+    {
+     "title": "Admin API now returns Claude Academy enrollments",
+     "link": "https://claude.com/changelog",
+     "author": "Anthropic (Claude by Anthropic)",
+     "posted": "Dec 21, 2026 (date only)",
+     "state": "Not named in the text read",
+     "summary": "Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization."
+    }
+   ]
+  }
+ ]
+}
