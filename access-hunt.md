@@ -1,5 +1,8 @@
 # Getting into Amazon and other stores that block AI — the standing hunt
 
+## 2026-12-29
+
+None found tonight. Every source's hunt pass (Meta Community Forums, Reddit - not read tonight, YouTube, Stack Overflow, News, Blogs and newsletters, Product Hunt, Hacker News, changelog) found no new way dated in the window for an AI agent to reach Amazon or another retailer that blocks AI. The newest road seen in search, Amazon's December 21, 2026 Instinct partnership through Amazon's Shopping MCP / Alexa for Shopping, stands before the window and is not counted as tonight's find.
 
 Nightly hunt (the admin's order, 2026-11-10): new ways an AI agent can reach
 Amazon and other retailers that block AI access — new connectors, tools,

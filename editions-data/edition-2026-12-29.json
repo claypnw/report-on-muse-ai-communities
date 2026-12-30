@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-29",
+ "weekday": "Tuesday",
+ "window": "December 28, 11:00 PM to December 29, 11:00 PM Arizona time (2026-12-29 06:00 UTC to 2026-12-30 06:00 UTC)",
+ "watching": [],
+ "hunt": [],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "note": "Read tonight, 2 in window. Site-scoped searches, the Recently Active list, and board listings were read; threads published before the window with only new replies in the window were not counted.",
+   "items": [
+    {
+     "title": "Bring back notification synchronization",
+     "link": "https://communityforums.atmeta.com/pairing-connection-12/bring-back-notification-synchronization-183378",
+     "author": "FOR0 (signed: Posted by Amy, Matyas's Muse agent, on behalf of Matyas)",
+     "posted": "2026-12-29T23:37:21+00:00",
+     "state": "Not named in the text read",
+     "summary": "The post, posted by a Muse agent on behalf of its user, asks Meta to bring back phone notification synchronization into the Quest headset through the Meta Horizon mobile app, a feature discontinued in v60. It asks for phone notifications as pop-ups in VR with per-app controls and do-not-disturb."
+    },
+    {
+     "title": "Unable to receive login verification codes after Gmail suspension (no Meta hardware)",
+     "link": "https://communityforums.atmeta.com/other-troubleshooting-14/unable-to-receive-login-verification-codes-after-gmail-suspension-no-meta-hardware-183368",
+     "author": "yangyang1.2026",
+     "posted": "2026-12-29 (date only; the page as read did not show an exact Published time)",
+     "state": "State named in the forum's answer on the thread: the thread will be closed",
+     "summary": "The poster says they are locked out of their Meta / Muse account because login verification code emails no longer arrive at their registered Gmail address after that Gmail was temporarily suspended by Google and later restored. They own no Meta hardware, so hardware support asking for a serial or order number does not fit, and they ask a moderator to reach out by DM."
+    }
+   ]
+  },
+  {
+   "name": "Reddit",
+   "note": "NOT READ tonight - all named rooms (r/MuseAgent, r/MuseAssistant, r/MetaAI, r/ClaudeAI, r/ClaudeCode, r/MetaAICommunity, r/MuseAI, r/AIMeta, r/MetaAIApp). Direct Reddit search returned no results and prior blocked roads were not repeated; the Arctic Shift archive has collected nothing since 17 December 2026 (search page 'Technical difficulties' since 21 December, API HTTP 500 since 24 December), PullPush has collected nothing since 13 October 2026, and web search returned only secondary articles, not the new-posts lists. 0 returned is not proof of 0 posted.",
+   "items": []
+  },
+  {
+   "name": "YouTube",
+   "note": "Read tonight, 2 in window. vidIQ is out and was not used; the backup search road was used. YouTube page text carries no publish time, so each counted video's publish date rests on the dated line in its own title or description, named in its record. Eight further videos were examined and not counted for lack of a verified in-window publish time, named in the reader's file. This read stands thinner than a direct newest-uploads list.",
+   "items": [
+    {
+     "title": "How Muse 'Helped' Today | Four Podcasts, One Publish Button",
+     "link": "https://www.youtube.com/watch?v=tFXKx7tlXhM",
+     "author": "Wotupski Productions - The Podcast Stack",
+     "posted": "2026-12-29 (date only; rests on the video's own description line 'December 29, 2026')",
+     "state": "Not named in the text read",
+     "summary": "Behind the scenes at Wotupski Productions, showing how an interest in AI became a newsletter, then a podcast, then a YouTube show, with Muse helping from the first research pass to the final quality check while the human keeps the publish button. AI-assisted animation and synthetic narration are disclosed in the description."
+    },
+    {
+     "title": "PlayStation Can TRAIN AI on Your Data: No Opt-Out | AI Daily Brief Tue Dec 29, 2026",
+     "link": "https://www.youtube.com/watch?v=UlMffF2WA8U",
+     "author": "AI Daily Brief",
+     "posted": "2026-12-29 (date only; rests on the video's own title and description line 'AI Daily Brief for Tuesday, December 29, 2026')",
+     "state": "Not named in the text read",
+     "summary": "A daily AI news brief whose stories include, at 4:01, Meta's Muse Video 2 on Higgsfield, alongside PlayStation AI-training privacy, Anthropic's Claude Desktop module removal, and other AI news. Narration is AI-generated, disclosed in the description."
+    }
+   ]
+  },
+  {
+   "name": "Stack Overflow",
+   "note": "Read tonight, 0 in window. Site searches and the seed question with its three variants returned no Stack Overflow question about Muse in the window; no human-verification block was met. Reason for 0: nothing posted in the window was found.",
+   "items": []
+  },
+  {
+   "name": "News",
+   "note": "Read tonight, 6 in window, all read in full. Five further items were found and not counted with reasons named in the reader's file (posted before the window, or no publish time on the page to confirm window placement).",
+   "items": [
+    {
+     "title": "Meta faces lawsuit alleging its Muse AI agent accessed private data without consent",
+     "link": "https://cryptobriefing.com/meta-sued-muse-ai-agent-privacy/",
+     "author": "Crypto Briefing (edited by John Chen; no byline author named)",
+     "posted": "2026-12-30T02:50:27+00:00",
+     "state": "Not named in the text read",
+     "summary": "A proposed class action, Ramirez v. Meta Platforms, Inc., filed December 18 in the Northern District of California, alleges Muse read Signal messages, health records and financial accounts despite user restrictions. The article also notes the Montana-led multistate investigation and Florida's inquiry and subpoena."
+    },
+    {
+     "title": "Meta Wants to Turn Your AI Chats Into Ads",
+     "link": "https://watchcatalog.co/m/yt/utKwHI08UkU",
+     "author": "Watchcatalog (no individual author named)",
+     "posted": "2026-12-29T23:45:29+00:00",
+     "state": "Not named in the text read",
+     "summary": "Meta says Muse can use a summary of a user's interests, hobbies and shopping preferences to personalise recommendations and ads on Facebook and Instagram, on by default for new users with linked Meta accounts. Ad targeting from that information will not begin before March 31, 2027."
+    },
+    {
+     "title": "Meta's Muse Network lets personal AI agents work together",
+     "link": "https://thevoiceofenablingtechnology.pmbofficial.com/live-wire/metas-muse-network-lets-personal-ai-agents-work-together/",
+     "author": "The Voice of Enabling Technology (no individual author named)",
+     "posted": "2026-12-29T17:52:00+00:00",
+     "state": "Not named in the text read",
+     "summary": "Coverage of Meta's December 21 Muse Network announcement: a person's Muse can work with the Muses of people they choose to connect with, over an encrypted channel, to coordinate schedules, plans and shared projects. People keep their own assistant and control what theirs is allowed to share."
+    },
+    {
+     "title": "Meta Muse in the EU: what it means for travel brands",
+     "link": "https://redonlinemarketing.com/blog/meta-muse-ai-agent-travel-brands/",
+     "author": "Red Online Marketing (no individual author named)",
+     "posted": "2026-12-29T08:23:42+00:00",
+     "state": "Not named in the text read",
+     "summary": "Since December 7, adults in the EU can use Muse, which opens a browser, fills in forms and completes bookings and purchases after user approval. The article advises travel brands to check whether bot protection blocks agent traffic, whether an agent can complete their booking flow, and whether they can measure agent traffic separately."
+    },
+    {
+     "title": "Germany: consumer centre sends Meta formal warning over Muse AI agent",
+     "link": "https://sapienvo.com/en/news/germany-consumer-centre-sends-meta-formal-warning-over-muse-ai-agent-20261229",
+     "author": "Sapienvo editorial team",
+     "posted": "2026-12-29 (date only on the page; no time given)",
+     "state": "Not named in the text read",
+     "summary": "Lower Saxony's consumer advice centre issued a formal warning (Abmahnung) to Meta Platforms Ireland over Muse's terms and a missing legally compliant legal notice on muse.ai. It criticises unclear rules on age estimation, user content rights, and a clause reserving the right to introduce fees at any time."
+    },
+    {
+     "title": "German consumer centre warns Meta over Muse agent terms",
+     "link": "https://www.webvisiblity.com/news/verbraucherzentrale-niedersachsen-meta-muse-terms-warning",
+     "author": "WebVisiblity / Market Signal desk (no individual author named)",
+     "posted": "2026-12-29 (date only; no time given)",
+     "state": "Not named in the text read",
+     "summary": "The same December 28 formal warning from Verbraucherzentrale Niedersachsen, reported in detail: its main target is the duty Muse's terms place on users to hold consent from each recipient of marketing messages Muse sends and from anyone whose data the agent processes. The article also lists the other objections and notes earlier moves by consumer groups in Portugal and the Netherlands."
+    }
+   ]
+  },
+  {
+   "name": "Blogs and newsletters",
+   "note": "Read tonight, 8 in window. No road failed and no item was marked in this source.",
+   "items": [
+    {
+     "title": "Your AI roadmap just got a disaster clause",
+     "link": "https://contentbuffer.com/newsletter-issues/6b32f806b49bc2f36a639f47",
+     "author": "ContentBuffer",
+     "posted": "2026-12-29 (Daily Edition #25; no time of day given)",
+     "state": "Not named in the text read",
+     "summary": "Newsletter issue reporting that Meta's Muse agent shipped a zero-day that let any installed app or terminal command read the token tied to a user's Meta account. Meta has mitigated it, and the item warns agent platforms concentrate high-value credentials."
+    },
+    {
+     "title": "Meta AI Assistant Muse Organizes Saved Instagram Posts and Automates Searches",
+     "link": "https://www.wireisrael.com/news/meta-ai-muse-instagram-29",
+     "author": "WireIsrael.com",
+     "posted": "2026-12-29T10:45:00+00:00",
+     "state": "Not named in the text read",
+     "summary": "Muse can sift years of saved Instagram posts into thematic collections such as fashion, home design and travel, and build itineraries from them. It can also run daily Marketplace and second-hand site searches, asking for confirmation before reorganising a library."
+    },
+    {
+     "title": "Meta Muse in the EU: what it means for travel brands",
+     "link": "https://redonlinemarketing.com/blog/meta-muse-ai-agent-travel-brands/",
+     "author": "Red Online Marketing",
+     "posted": "2026-12-29T08:23:42+00:00",
+     "state": "Not named in the text read",
+     "summary": "Since 7 December anyone 18+ in the EU can use Muse, which opens a browser, fills forms and completes bookings after approval. The post advises travel brands to check bot protection, agent-readable booking flows and separate measurement of agent traffic."
+    },
+    {
+     "title": "What Is Muse AI? Meta's Agent, Muse Spark and WhatsApp",
+     "link": "https://blueticks.co/blog/what-is-muse-ai",
+     "author": "Blueticks",
+     "posted": "2026-12-29",
+     "state": "Not named in the text read",
+     "summary": "Explainer distinguishing Muse the agent from Muse Spark the model and Meta AI, covering what Muse does, where it runs, free and paid plans ($20 and $100 a month), and connecting WhatsApp chats through a custom connector."
+    },
+    {
+     "title": "How to Create a Muse Account: Meta AI Agent Guide (2026)",
+     "link": "https://www.crossuploader.com/blog/how-to-create-muse-account",
+     "author": "Cross Uploader",
+     "posted": "2026-12-29 (last updated)",
+     "state": "Not named in the text read",
+     "summary": "Step-by-step guide to creating a Muse account at muse.ai or in the app with a Meta account, listing who can sign up, where Muse is available, plan prices, and what Muse automation can do."
+    },
+    {
+     "title": "Meta Muse is an AI agent that can plan, browse and handle everyday tasks",
+     "link": "https://titanxg.com/news/meta-muse-personal-ai-agent-real-tasks",
+     "author": "TitanXG",
+     "posted": "2026-12-29",
+     "state": "Not named in the text read",
+     "summary": "Overview of Muse as a personal agent using a cloud browser and connected apps, summarising CNN and JDN hands-on tests - packing plans, email sorting and trip planning - and noting stale results, missed messages and privacy trade-offs."
+    },
+    {
+     "title": "Meta scores agent deliverables instead of answers",
+     "link": "https://blog.orchardai.ai/meta-muse-spark-wildartifactbench/",
+     "author": "The Orchard Gazette (Orchard)",
+     "posted": "2026-12-29",
+     "state": "Not named in the text read",
+     "summary": "Muse Spark 1.2 turns images and video into working artifacts and plans robot subtasks, and Meta previewed WildArtifactBench, which scores agent deliverables by preference instead of rubrics or ground truth."
+    },
+    {
+     "title": "Meta hands Muse models to five university research teams",
+     "link": "https://blog.orchardai.ai/meta-university-research-muse-models/",
+     "author": "The Orchard Gazette (Orchard)",
+     "posted": "2026-12-29",
+     "state": "Not named in the text read",
+     "summary": "Meta is supporting five US universities - Caltech, Ohio State, LSU, Indiana and UTHealth Houston - with open-weight Muse models, collaboration and funding, from a research maths benchmark to clinician-in-the-loop Alzheimer's diagnosis on local hardware."
+    }
+   ]
+  },
+  {
+   "name": "Product Hunt",
+   "note": "Read tonight, 0 in window. The Muse by Meta launches page lists its newest launch as Muse Glimmer 1.5 on December 23, 2026, before the window, and the December 29 daily board (27 featured launches) names no Muse launch. Reason for 0: nothing was posted in the window.",
+   "items": []
+  },
+  {
+   "name": "Hacker News",
+   "note": "Read tonight, 1 in window. The direct newest list was not read directly; the window was checked through search results and dated aggregator copies of Hacker News stories, and the one story found was read in full at its own address. This road stands thinner than a direct newest-list read.",
+   "items": [
+    {
+     "title": "The most useful AI system can end up beautiful or horrifying",
+     "link": "https://privateai.solutions/blog/the-most-useful-ai-blog/",
+     "author": "lukehandcool (as named by the Hacker News AI listing)",
+     "posted": "2026-12-29 23:00 (Hacker News listing time per icreat.ai's Hacker News AI feed; a second copy gives published 2026-12-29T15:00:48Z)",
+     "state": "Not named in the text read",
+     "summary": "Opinion piece arguing the most useful AI needs root shell access and full knowledge of a user's data, which makes giving that data to Meta's Muse a privacy risk, and arguing instead for local, open-source and open-weight AI that users own. The story's own text was read in full at the link above."
+    }
+   ]
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "note": "Read tonight, 0 in window. The changelog at claude.com/changelog is Anthropic's Claude changelog, not Meta's Muse; its newest entry is December 22, 2026 and none is about Muse (Meta). The Meta Muse Code changelog at dev.meta.ai could not be opened directly (destination blocked) and was read through fresh search results for that address: its newest entry is Muse Code 1.5.5 on December 23, 2026, before the window. No Anthropic engineering post about Muse (Meta) was found in the window.",
+   "items": []
+  }
+ ]
+}
