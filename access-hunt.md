@@ -1,5 +1,10 @@
 # Getting into Amazon and other stores that block AI — the standing hunt
 
+## 2026-12-31
+
+None found tonight. No new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI access was dated in the window in any source read. Older material returned again (the Instinct road via Amazon's Shopping MCP, announced December 21, and reports of Amazon talks with Meta and OpenAI from December 25-28) stands outside the window and is not counted. The Reddit part of the hunt was not read tonight (all Reddit roads blocked or stale, named in the dated log).
+
+
 ## 2026-12-30
 
 1 find, claimed only, no new proven road. "Amazon is in talks to let OpenAI and Meta shopping agents into its store" — https://salesformics.com/amazon-openai-meta-shopping-agents-talks/ — December 30, 2026. A report (following the Financial Times of December 25) that Amazon is in early talks with Meta and OpenAI about letting their AI agents — Muse among them — search, compare, and buy on Amazon. Claimed only: no deal signed, and Amazon still blocks Muse today. Found by three readers (News, Blogs and newsletters, Hacker News / Product Hunt), counted once. The Instinct road announced December 21 was reported again in the window by several items, but it was already carried and is not counted as a new find. The Reddit part of the hunt was not read tonight (all Reddit roads blocked or dead, named in the dated log).

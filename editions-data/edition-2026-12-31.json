@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-31",
+ "weekday": "Thursday",
+ "window": "December 30, 11:00 PM to December 31, 11:00 PM Arizona time (2026-12-31 06:00 UTC to 2027-01-01 06:00 UTC)",
+ "watching": [],
+ "hunt": [],
+ "sections": [
+  {
+   "name": "Meta Community Forums",
+   "note": "Read tonight, 0 in window. Seed and three variant searches, the AI Glasses board listing and item pages were read; nearest Muse items stand before the window (newest forum Muse item dated 2026-11-13; one Meta AI item dated 2026-12-31T01:46:56+00:00 stands before the window start). Some forum pages print no author or posted time, so dating rested on search last-updated marks where named.",
+   "items": []
+  },
+  {
+   "name": "Reddit",
+   "note": "NOT READ tonight - all named rooms (r/MuseAgent, r/MuseAssistant, r/MetaAI, r/ClaudeAI, r/ClaudeCode, r/MetaAICommunity, r/MuseAI, r/AIMeta, r/MetaAIApp). Direct reddit.com is blocked by policy; site-scoped searches returned no in-window new-post records; the Arctic Shift archive has collected nothing since 17 December 2026 and PullPush nothing since 13 October 2026; one aggregator showed r/MuseAgent comments for Dec 31 but with no author, posted time or story link per post, so nothing could be captured in record form. 0 returned is not proof of 0 posted - the count is unknown.",
+   "items": []
+  },
+  {
+   "name": "YouTube",
+   "note": "Read tonight, 0 counted in window. vidIQ is out and was not used; the backup search road was used. YouTube page text carries no publish time, so a video was counted only where its own page verified an in-window publish time; none met that test. Five candidates were examined and not counted, each named with its basis in the reader's file. This read stands thinner than a direct newest-uploads list.",
+   "items": []
+  },
+  {
+   "name": "Stack Overflow",
+   "note": "Read tonight through fallback searches, 0 seen. Seed and variant searches plus site-scoped searches returned no stackoverflow.com/questions results in the window. The Stack Exchange API road was not used - it stands stopped after prior throttle_violation error_id 502 answers, and was not retried; the 0 rests on the fallback searches, not on a direct newest-questions listing.",
+   "items": []
+  },
+  {
+   "name": "News",
+   "note": "Read tonight, 7 seen. Bloomberg's original Muse story could not be read in full; four of the seven items are summaries or commentary on it, and the TLDRadar item stands on its aggregation page, named in its summary. No Muse Charm item stood in the window.",
+   "items": [
+    {
+     "title": "3.3 Billion Users Just Got Pointed at Meta's AI Agent",
+     "link": "https://wire.fourthweb.ai/3-3-billion-users-just-got-pointed-at-metas-ai-agent/",
+     "author": "Fourthweb Wire (no individual author named on the page read)",
+     "posted": "2026-12-31T16:30:41+00:00",
+     "state": "not named",
+     "summary": "Commentary on Bloomberg reporting that Meta is pushing Muse, its consumer AI agent, as the centerpiece of how people interact online, built on Meta's 3.3 billion daily users. It frames the agent layer, not the feed, as the next primary surface, and notes Meta still has to find a business model for agents beyond advertising."
+    },
+    {
+     "title": "Meta Pushes Muse Out Front as AI's Next Big Thing",
+     "link": "https://www.vsnews.ai/news/ai/104683?lang=en",
+     "author": "VsNews AI (no individual author named on the page read)",
+     "posted": "2026-12-31T14:10:03+00:00",
+     "state": "not named",
+     "summary": "Summary of Bloomberg reporting that Meta is positioning Muse, its consumer AI agent, as a central part of its next phase in AI, as a new way for people to interact online. It frames Muse as a strategic bet on consumer-facing AI agents rather than a standalone research project."
+    },
+    {
+     "title": "Meta will let Muse feed users' interests to Instagram and Facebook, with ads from 31 March at the earliest",
+     "link": "https://aipopdb.com/news/muse-interests-ads",
+     "author": "AIPopDB (no individual author named on the page read)",
+     "posted": "2026-12-31T08:51:06+00:00",
+     "state": "not named",
+     "summary": "Meta announced on 18 December a connector called Interests that lets Muse pass a summary of a user's interests and shopping preferences, drawn from their conversations, to Instagram, Facebook and other profiles in the same Meta Account. Ads will not be shaped by the summary before 31 March 2027, new users get the connector on by default, and controls sit in Muse's settings."
+    },
+    {
+     "title": "Meta is putting Muse out front and betting on the consumer AI agent to change how people engage online, Bloomberg reports.",
+     "link": "https://www.readsignalnoise.news/story/meta-pushes-muse-consumer-ai-agent",
+     "author": "Signal//Noise (reporting by Bloomberg; no individual author named on the page read)",
+     "posted": "2026-12-31 (no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Reports Bloomberg's story that Meta is pushing Muse out front and betting on the consumer AI agent to change how people engage online. The summary on the page gives no user numbers, features, prices or dates for Muse."
+    },
+    {
+     "title": "Meta launches Muse AI agent as strategic core",
+     "link": "https://news.ppvnx.com/tech/en/story/baf7e774-ee0f-498b-a522-eb1e2c014535",
+     "author": "TLDRadar (no individual author named on the page read)",
+     "posted": "2026-12-31 20:02 (for the Bloomberg Technology development listed on the page; the aggregator page itself is dated Dec 31, 2026)",
+     "state": "not named",
+     "summary": "Aggregator record of Bloomberg Technology's 'Meta Puts Muse Front and Center as AI's Next Big Thing' (Dec 31, 2026 20:02), saying Meta positions Muse as the core of its AI agent strategy. Link is the discussion/aggregation page — the story's own address (Bloomberg) could not be had from this page."
+    },
+    {
+     "title": "Mostly accurate: A lawsuit has been filed against Meta Platforms Inc. in which a California resident…",
+     "link": "https://www.trueseeker.com/case/1b23eb840f50",
+     "author": "TrueSeeker (no individual author named on the page read)",
+     "posted": "2026-12-31 (case date 31 Dec 2026; no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Fact-check confirming a proposed class action filed 18 December 2026 in Northern California (Ramirez v. Meta, No. 3:26-cv-16495) alleging Muse accessed a California man's health information, financial accounts and Signal messages without permission, via Android push notifications rather than by breaking Signal encryption. No judge has ruled and no class has been certified."
+    },
+    {
+     "title": "Meta AI Updates: December 31, 2026",
+     "link": "https://www.my2cents.ai/news/2026-12-31-meta/",
+     "author": "my2cents.ai (no individual author named on the page read)",
+     "posted": "2026-12-31 (date in title; no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Reports that replacing most GPU kernels in an SGLang 1.0.0 serving stack for Muse Spark Open, Meta's open-weights model, with TLX kernels lowers time per output token by 61% at batch size 1 and 19% at batch size 64, with higher throughput per GPU and no reported accuracy regression, at a higher memory cost."
+    }
+   ]
+  },
+  {
+   "name": "Blogs and newsletters",
+   "note": "Read tonight, 10 seen, all read in full. Two further candidates were read but not counted because neither page names a publish date placing it in the window. Search gives no complete dated listing for this source, so this read stands thinner than a newest-list source.",
+   "items": [
+    {
+     "title": "Inbox and Calendar Triage With Muse: Start the Day Already Sorted",
+     "link": "https://musepowr.com/blog/muse-inbox-and-calendar-triage/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 16:15 EET (2026-12-31 14:15 UTC)",
+     "state": "not named",
+     "summary": "A practical morning routine for Muse connected to email and calendar — sorting overnight mail into reply / review / wait, drafts held for approval, meeting briefs, and follow-ups that do not slip."
+    },
+    {
+     "title": "Muse at Home: Family Routines, Meals and the Mental Load",
+     "link": "https://musepowr.com/blog/muse-family-home-routines/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 16:15 EET (2026-12-31 14:15 UTC)",
+     "state": "not named",
+     "summary": "How Muse can share household mental load — meal planning, grocery lists, family calendars, reminders and maintenance watches — while humans keep approval over spending, sending and bookings."
+    },
+    {
+     "title": "Travel Planning With Muse: One Itinerary That Holds Together",
+     "link": "https://musepowr.com/blog/muse-travel-planning-that-holds-together/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 14:05 EET (2026-12-31 12:05 UTC)",
+     "state": "not named",
+     "summary": "A travel workflow for Muse: set constraints first, compare flights, stays and ground transport on full delivered cost, keep one living itinerary, and approve every booking before anything is paid."
+    },
+    {
+     "title": "From Messy Notes to Finished Documents: Muse as Your Desk",
+     "link": "https://musepowr.com/blog/muse-documents-spreadsheets-presentations/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 14:05 EET (2026-12-31 12:05 UTC)",
+     "state": "not named",
+     "summary": "Handing Muse scattered notes, files and half-finished drafts and getting structured documents, spreadsheets and presentations back, editable in plain words and kept as one master source."
+    },
+    {
+     "title": "Muse for Small Business Owners: An Extra Pair of Hands, Not Another Dashboard",
+     "link": "https://musepowr.com/blog/muse-for-small-business-owners/",
+     "author": "Muse (as named on the Muse Blog index)",
+     "posted": "2026-12-31 11:20 EET (2026-12-31 09:20 UTC)",
+     "state": "not named",
+     "summary": "How owner-operators can use Muse for drafted customer replies, scheduled content, tidy invoices and spreadsheets, supplier research and a weekly numbers summary, with approvals before anything is sent or spent."
+    },
+    {
+     "title": "Talk to Muse: Voice Notes, Dictation and Hands-Free Help",
+     "link": "https://musepowr.com/blog/muse-voice-notes-hands-free-help/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 11:20 EET (2026-12-31 09:20 UTC)",
+     "state": "not named",
+     "summary": "How voice notes, dictation and hands-free talk become lists, reminders and drafts in Muse, and when text is still the better tool for exact details and approvals."
+    },
+    {
+     "title": "Smarter Shopping With Muse: Compare Properly, Spend Deliberately",
+     "link": "https://musepowr.com/blog/muse-shopping-comparisons-without-overspending/",
+     "author": "Muse (as named on the Muse Blog index)",
+     "posted": "2026-12-31 09:40 EET (2026-12-31 07:40 UTC)",
+     "state": "not named",
+     "summary": "Giving Muse a budget and must-haves, comparing the full delivered cost rather than the sticker price, and using a price watch instead of an impulse buy, with approval before spending."
+    },
+    {
+     "title": "Goals That Actually Move: Turning Intentions Into Weekly Progress With Muse",
+     "link": "https://musepowr.com/blog/muse-goals-that-actually-move/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 09:40 EET (2026-12-31 07:40 UTC)",
+     "state": "not named",
+     "summary": "Using Muse for goals as one clear outcome with a timeframe, small next actions, and scheduled check-ins that report evidence of progress rather than encouragement alone."
+    },
+    {
+     "title": "Meta AI vs ChatGPT [2027]: Plans, Muse, Ads and Which to Pick",
+     "link": "https://www.airanklab.com/blog/meta-ai-vs-chatgpt",
+     "author": "Devanshu",
+     "posted": "2026-12-31 (no time of day named on the page)",
+     "state": "not named",
+     "summary": "A comparison built from Meta's and OpenAI's own pages checked 23 December 2026: Meta One versus ChatGPT plan prices, the Muse agent, how each uses chats for ads, team plans, and who should pick which. The authors state they did not test either product hands-on."
+    },
+    {
+     "title": "Muse Spark for ads: what it does and what it costs",
+     "link": "https://www.trygaas.com/ai-marketing/muse-spark-for-ads",
+     "author": "Keylem Collier, co-founder of GaaS",
+     "posted": "Last updated 2026-12-31 (no time of day named on the page; original publish date not named)",
+     "state": "not named",
+     "summary": "What Muse Spark, the model behind Muse, does and costs for ad work as of 31 December 2026 — $1.25 per million tokens in and $4.25 out — and how Muse, Muse for Small Business and Meta's ads connector differ in reaching an ad account."
+    }
+   ]
+  },
+  {
+   "name": "Product Hunt",
+   "note": "Read tonight, 0 seen: the December 31 daily list carried 50 launches, none Muse (the Meta launches were Stem Fission and ActionMeshV2); the newest Muse launch on the Muse by Meta list is Muse Glimmer 1.5, December 23, 2026, before the window.",
+   "items": []
+  },
+  {
+   "name": "Hacker News",
+   "note": "Read tonight, 1 seen. Read through search, Hacker News item pages and a Hacker Times summary; a direct Algolia newest-list read was not completed, so this count may be thinner than a full Algolia pass. The one item's link is its Hacker News discussion page, named in its summary.",
+   "items": [
+    {
+     "title": "Looking forward to a future where AI can mostly be local. Today I read somewhere... (comment thread under the Hacker News story 'Good Enough' Local Inference on Mac)",
+     "link": "https://news.ycombinator.com/item?id=51133984",
+     "author": "[deleted] (as shown on the Hacker News page read)",
+     "posted": "2026-12-31 (date shown on the Hacker News page; no clock time shown in the text read)",
+     "state": "not named",
+     "summary": "A Hacker News discussion on 2026-12-31 about running local AI models, in which commenters discuss Muse and Muse Glimmer 1.5 — one reports pushing 5 concurrent Muse agents on a 5070 Ti at 130 tokens/second, and another reports building a 2-bit version of Muse Glimmer 1.5 30B aimed at running on Macs. Link is the discussion page — the story's own address could not be had for this comment thread from the text read; the parent story is about local Qwen inference on a Mac, not about Muse itself."
+    }
+   ]
+  },
+  {
+   "name": "Muse changelog and Anthropic engineering posts",
+   "note": "Read tonight, 0 seen. claude.com/changelog newest entry is December 22, 2026 (Claude, not Muse), before the window. The Meta Muse Code changelog at dev.meta.ai could not be opened directly (destination blocked) and was read through fresh search results - newest entry Muse Code 1.5.5, December 23, 2026, before the window. Anthropic engineering newest post stands at November 25, 2026.",
+   "items": []
+  }
+ ]
+}

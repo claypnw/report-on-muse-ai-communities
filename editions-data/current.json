@@ -1,391 +1,200 @@
 {
- "date": "2026-12-30",
- "weekday": "Wednesday",
- "window": "December 29, 11:00 PM to December 30, 11:00 PM Arizona time (2026-12-30 06:00 UTC to 2026-12-31 06:00 UTC)",
+ "date": "2026-12-31",
+ "weekday": "Thursday",
+ "window": "December 30, 11:00 PM to December 31, 11:00 PM Arizona time (2026-12-31 06:00 UTC to 2027-01-01 06:00 UTC)",
  "watching": [],
- "hunt": [
-  {
-   "title": "Amazon is in talks to let OpenAI and Meta shopping agents into its store",
-   "link": "https://salesformics.com/amazon-openai-meta-shopping-agents-talks/",
-   "date": "2026-12-30",
-   "summary": "A report dated December 30, 2026 (following the Financial Times of December 25) says Amazon is in early talks with Meta and OpenAI about letting their AI agents - Muse among them - search, compare, and buy on Amazon. Claimed only, not proven: no deal has been signed, and Amazon still blocks Muse today. Found by three readers (News, Blogs and newsletters, Hacker News / Product Hunt), counted once. The Instinct road announced December 21 was reported again in the window by several items, but it was already carried and is not counted as a new find."
-  }
- ],
+ "hunt": [],
  "sections": [
   {
    "name": "Meta Community Forums",
-   "note": "Read tonight, 0 in window. Site-scoped searches (seed and three variants), variant searches, and the AI Glasses board listing were read; every dated Muse thread returned stands before the window (newest dated December 21 and December 20, 2026). One undated thread (login verification codes after Gmail suspension) shows a search-index last-updated mark of about December 28, before the window, and was not counted. Forum pages as fetched expose no publish dates, so dating rests on search-index marks, named in the reader's file.",
+   "note": "Read tonight, 0 in window. Seed and three variant searches, the AI Glasses board listing and item pages were read; nearest Muse items stand before the window (newest forum Muse item dated 2026-11-13; one Meta AI item dated 2026-12-31T01:46:56+00:00 stands before the window start). Some forum pages print no author or posted time, so dating rested on search last-updated marks where named.",
    "items": []
   },
   {
    "name": "Reddit",
-   "note": "NOT READ tonight - all named rooms (r/MuseAgent, r/MuseAssistant, r/MetaAI, r/ClaudeAI, r/ClaudeCode, r/MetaAICommunity, r/MuseAI, r/AIMeta, r/MetaAIApp). Direct reddit.com is blocked by policy to the reader's road; site-scoped searches returned no results; general searches returned only older material and one aggregator showing undated r/MuseAgent excerpts that cannot be captured in record form; the Arctic Shift archive has collected nothing since 17 December 2026 and PullPush nothing since 13 October 2026. 0 returned is not proof of 0 posted - the count is unknown.",
+   "note": "NOT READ tonight - all named rooms (r/MuseAgent, r/MuseAssistant, r/MetaAI, r/ClaudeAI, r/ClaudeCode, r/MetaAICommunity, r/MuseAI, r/AIMeta, r/MetaAIApp). Direct reddit.com is blocked by policy; site-scoped searches returned no in-window new-post records; the Arctic Shift archive has collected nothing since 17 December 2026 and PullPush nothing since 13 October 2026; one aggregator showed r/MuseAgent comments for Dec 31 but with no author, posted time or story link per post, so nothing could be captured in record form. 0 returned is not proof of 0 posted - the count is unknown.",
    "items": []
   },
   {
    "name": "YouTube",
-   "note": "Read tonight, 0 counted in window. vidIQ is out and was not used; the backup search road was used. YouTube page text carries no publish time, so a video was counted only where a dated line in its own title or description verified an in-window publish date; none of the videos opened met that test. Eight videos were examined and not counted for lack of a verified in-window publish time, each named with its basis in the reader's file, plus eight more listing-only videos, all before the window. This read stands thinner than a direct newest-uploads list.",
+   "note": "Read tonight, 0 counted in window. vidIQ is out and was not used; the backup search road was used. YouTube page text carries no publish time, so a video was counted only where its own page verified an in-window publish time; none met that test. Five candidates were examined and not counted, each named with its basis in the reader's file. This read stands thinner than a direct newest-uploads list.",
    "items": []
   },
   {
    "name": "Stack Overflow",
-   "note": "Read tonight through fallback roads, 0 seen. The Stack Exchange API returned the known throttle (error_id 502, throttle_violation, more requests available in 11961 seconds) and that road was stopped at once, not retried. Five site-scoped web searches (seed and variants) returned no Stack Overflow question about Muse in the window. This is road-failed plus no fallback finds, not a confirmed proof that nothing was posted.",
+   "note": "Read tonight through fallback searches, 0 seen. Seed and variant searches plus site-scoped searches returned no stackoverflow.com/questions results in the window. The Stack Exchange API road was not used - it stands stopped after prior throttle_violation error_id 502 answers, and was not retried; the 0 rests on the fallback searches, not on a direct newest-questions listing.",
    "items": []
   },
   {
    "name": "News",
-   "note": "Read tonight, 23 in window. A search-based pass (news vertical and page fetches), not a read of each tech-press site's own newest list; several sources named only a date and no author, recorded on each item. No Muse Charm item dated in the window was found.",
+   "note": "Read tonight, 7 seen. Bloomberg's original Muse story could not be read in full; four of the seven items are summaries or commentary on it, and the TLDRadar item stands on its aggregation page, named in its summary. No Muse Charm item stood in the window.",
    "items": [
     {
-     "title": "Amazon makes rare exception to let Instinct AI agent browse listings: What it means for users",
-     "link": "https://globalpulse.co.in/article/amazon-makes-rare-exception-to-let-instinct-ai-agent-browse-listings-what-it-means-for-use",
-     "author": "Not named in the text read",
-     "posted": "Updated 2026-12-30T22:08:57.905323+00:00 (partnership itself announced 21 December 2026)",
-     "state": "Not named",
-     "summary": "Amazon has let Instinct browse Amazon listings for US users under a partnership announced 21 December, with purchases routed to Alexa for Shopping; the article notes Amazon has blocked agents such as Meta's Muse."
+     "title": "3.3 Billion Users Just Got Pointed at Meta's AI Agent",
+     "link": "https://wire.fourthweb.ai/3-3-billion-users-just-got-pointed-at-metas-ai-agent/",
+     "author": "Fourthweb Wire (no individual author named on the page read)",
+     "posted": "2026-12-31T16:30:41+00:00",
+     "state": "not named",
+     "summary": "Commentary on Bloomberg reporting that Meta is pushing Muse, its consumer AI agent, as the centerpiece of how people interact online, built on Meta's 3.3 billion daily users. It frames the agent layer, not the feed, as the next primary surface, and notes Meta still has to find a business model for agents beyond advertising."
     },
     {
-     "title": "Muse can now share your interests with Facebook and Instagram",
-     "link": "https://codexmaster.com/news/muse-shares-interests-with-facebook-instagram",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30T21:37:49.622741+00:00",
-     "state": "Not named",
-     "summary": "Meta's Interests feature for Muse, announced 18 December, sends a summary of a user's interests from Muse chats to their other Meta accounts; the article notes that on 30 December a help-page line saying the summary will not be used for ads could no longer be found, and that ads use is named as no earlier than 31 March 2027."
+     "title": "Meta Pushes Muse Out Front as AI's Next Big Thing",
+     "link": "https://www.vsnews.ai/news/ai/104683?lang=en",
+     "author": "VsNews AI (no individual author named on the page read)",
+     "posted": "2026-12-31T14:10:03+00:00",
+     "state": "not named",
+     "summary": "Summary of Bloomberg reporting that Meta is positioning Muse, its consumer AI agent, as a central part of its next phase in AI, as a new way for people to interact online. It frames Muse as a strategic bet on consumer-facing AI agents rather than a standalone research project."
     },
     {
-     "title": "TLX kernels speed Muse Spark Open decoding on AMD MI350X",
-     "link": "https://aifluxwire.com/articles/tlx-kernels-muse-spark-amd-mi350x",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30T21:00:31.696Z",
-     "state": "Not named",
-     "summary": "Engineers at Meta and AMD report TLX kernels cut Muse Spark Open time per output token by 19–61% on eight AMD MI350X GPUs, with no accuracy regression found on the tests named, at a higher memory cost."
+     "title": "Meta will let Muse feed users' interests to Instagram and Facebook, with ads from 31 March at the earliest",
+     "link": "https://aipopdb.com/news/muse-interests-ads",
+     "author": "AIPopDB (no individual author named on the page read)",
+     "posted": "2026-12-31T08:51:06+00:00",
+     "state": "not named",
+     "summary": "Meta announced on 18 December a connector called Interests that lets Muse pass a summary of a user's interests and shopping preferences, drawn from their conversations, to Instagram, Facebook and other profiles in the same Meta Account. Ads will not be shaped by the summary before 31 March 2027, new users get the connector on by default, and controls sit in Muse's settings."
     },
     {
-     "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-     "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
-     "author": "Juli Clover",
-     "posted": "Wednesday December 30, 2026 1:15 pm PST (21:15 UTC)",
-     "state": "Not named",
-     "summary": "Meta chief AI officer Alexandr Wang, who leads the lab behind Muse, apologized for disparaging comments about human intelligence, including a slur, in a private talk reported by The New York Times; he said he was asked to explore provocative scenarios and that excerpts were taken out of context."
+     "title": "Meta is putting Muse out front and betting on the consumer AI agent to change how people engage online, Bloomberg reports.",
+     "link": "https://www.readsignalnoise.news/story/meta-pushes-muse-consumer-ai-agent",
+     "author": "Signal//Noise (reporting by Bloomberg; no individual author named on the page read)",
+     "posted": "2026-12-31 (no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Reports Bloomberg's story that Meta is pushing Muse out front and betting on the consumer AI agent to change how people engage online. The summary on the page gives no user numbers, features, prices or dates for Muse."
     },
     {
-     "title": "Muse user sues Meta, alleging its AI read Signal messages without permission",
-     "link": "https://superpowerdaily.com/posts/muse-user-sues-meta-alleging-its-ai-read-signal-messages-without-permission",
-     "author": "Not named in the text read",
-     "posted": "Dec 30, 2026, 11:22 AM PST (19:22 UTC)",
-     "state": "Lawsuit filed (proposed class action, no class certified, allegations not established)",
-     "summary": "David Ramirez's proposed class action, filed 18 December in Northern California, alleges Muse read his Signal messages and reached health and financial information despite limits he tried to set; Meta has defended Muse's privacy design in the reporting cited."
+     "title": "Meta launches Muse AI agent as strategic core",
+     "link": "https://news.ppvnx.com/tech/en/story/baf7e774-ee0f-498b-a522-eb1e2c014535",
+     "author": "TLDRadar (no individual author named on the page read)",
+     "posted": "2026-12-31 20:02 (for the Bloomberg Technology development listed on the page; the aggregator page itself is dated Dec 31, 2026)",
+     "state": "not named",
+     "summary": "Aggregator record of Bloomberg Technology's 'Meta Puts Muse Front and Center as AI's Next Big Thing' (Dec 31, 2026 20:02), saying Meta positions Muse as the core of its AI agent strategy. Link is the discussion/aggregation page — the story's own address (Bloomberg) could not be had from this page."
     },
     {
-     "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
-     "link": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta",
-     "author": "Not named in the text read",
-     "posted": "30 December 2026 (date in the story address; no clock time named in the text read)",
-     "state": "Not named",
-     "summary": "CNN reports Meta chief AI officer Alexandr Wang apologized on Tuesday for remarks at a private event, reported by The New York Times, in which he used a slur about human intelligence and predicted AI would replace human workers, including entrepreneurs."
+     "title": "Mostly accurate: A lawsuit has been filed against Meta Platforms Inc. in which a California resident…",
+     "link": "https://www.trueseeker.com/case/1b23eb840f50",
+     "author": "TrueSeeker (no individual author named on the page read)",
+     "posted": "2026-12-31 (case date 31 Dec 2026; no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Fact-check confirming a proposed class action filed 18 December 2026 in Northern California (Ramirez v. Meta, No. 3:26-cv-16495) alleging Muse accessed a California man's health information, financial accounts and Signal messages without permission, via Android push notifications rather than by breaking Signal encryption. No judge has ruled and no class has been certified."
     },
     {
-     "title": "Meta Sued Over Muse AI Reading Signal Chats",
-     "link": "https://www.androidheadlines.com/2026/12/meta-muse-ai-lawsuit-signal-messages.html",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30T16:51:32+00:00",
-     "state": "Lawsuit filed (proposed class action)",
-     "summary": "A proposed class action filed 18 December alleges Muse accessed Signal messages, health records and bank accounts even after users tried to restrict it, grabbing message text from Android push notifications; Meta had not publicly answered the claims in the article."
-    },
-    {
-     "title": "Meta AI chief apologizes for using a slur at a private event",
-     "link": "https://isp.netscape.com/tech/story/0001/20261230/3f0b8c36c831a234ffcac6d7232b4bb6",
-     "author": "Associated Press (AP, as marked in the text read)",
-     "posted": "12/30/2026 10:28 -0500 (15:28 UTC)",
-     "state": "Not named",
-     "summary": "The Associated Press reports Meta chief AI officer Alexandr Wang apologized for using a slur during a private summer talk about AI, after The New York Times obtained a recording; Wang said the quotes were taken out of context."
-    },
-    {
-     "title": "Meta AI chief Alexandr Wang apologizes for slur at startup founders’ retreat",
-     "link": "https://forklog.com/en/metas-ai-chief-apologizes-for-remarks-at-private-meeting/",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30T14:59:09+03:00 (11:59 UTC)",
-     "state": "Not named",
-     "summary": "ForkLog reports Wang apologized for using a slur in a private discussion about AI and jobs, following the New York Times report on a recording in which he told founders AI would outperform humans at building businesses; he disputed the Times' presentation."
-    },
-    {
-     "title": "Meta faces lawsuit alleging its Muse AI agent accessed private data without consent",
-     "link": "https://www.cryptonestnews.com/news/meta-faces-lawsuit-alleging-its-muse-ai-agent-accessed-private-data-without-consent-bd9fd66b78",
-     "author": "Not named (sourced in the text read to cryptobriefing.com)",
-     "posted": "December 30, 2026 (no clock time named)",
-     "state": "Lawsuit filed (proposed class action; Meta had not publicly responded in the article)",
-     "summary": "Meta is being sued over claims Muse dug into users' private messages and sensitive data without consent; the proposed class action Ramirez v. Meta Platforms, Inc., No. 3:26-cv-16495, filed 18 December, alleges access to Signal messages, health records and financial accounts."
-    },
-    {
-     "title": "Meta faces class-action lawsuit alleging AI Muse read Signal messages without users' consent",
-     "link": "https://siamblockchain.com/en/2026/12/30/meta-muse-ai-signal-privacy-lawsuit/",
-     "author": "Not named in the text read",
-     "posted": "30 December 2026 (date in the story address; no clock time named in the text read)",
-     "state": "Lawsuit filed (proposed class action, allegations still to be proven)",
-     "summary": "The article, in English, reports the 18 December US class action alleging Muse accessed users' data without consent via Signal message previews in Android notifications — not by breaking Signal's encryption — and seeks up to $5,000 per violation under California privacy law."
-    },
-    {
-     "title": "'Humans Are So Stupid': Meta's AI Chief Apologizes for the Words, Not the Prediction",
-     "link": "https://news.ochilink.com/article/humans-are-so-stupid-metas-ai-chief-apologizes-for-the-words-not-the-prediction",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30 (no clock time named)",
-     "state": "Not named",
-     "summary": "Leaked audio from a private founders' retreat caught Meta AI chief Alexandr Wang calling humans stupid and predicting AI would outclass people at making money and building companies; he apologized for the language, and the article says the prediction underneath was not withdrawn and no discipline or policy change was announced."
-    },
-    {
-     "title": "AI News Today, December 30, 2026: Meta's AI Chief Apologizes Over a Leaked Recording, Google Kills Pixel Camera Coach, and PlayStation Data Now Trains AI",
-     "link": "https://www.aifreshsignal.com/briefing/briefing-2026-12-30",
-     "author": "AIFreshSignal Team",
-     "posted": "Published December 30, 2026 (no clock time named)",
-     "state": "Not named",
-     "summary": "A daily briefing whose Muse AI check found no new Muse product launch in the last 24 hours; its Muse story is the Wang apology, and it states nothing about Muse itself — its features, pricing, or availability — changed today."
-    },
-    {
-     "title": "Wednesday, December 30, 2026 — TABGEEKS Daily Briefing",
-     "link": "https://tabgeeks.com/news/2026-12-30",
-     "author": "Not named in the text read (first-person takes signed \"Jesse\" in the text read)",
-     "posted": "Wednesday, December 30, 2026 (no clock time named)",
-     "state": "Not named",
-     "summary": "A daily briefing whose first item is Meta's Muse facing the class action over reading Signal previews, and whose item 18 reports Muse referrals driving sign-ups through a program giving both sides 1 billion tokens. The briefing as a whole is not a token offer, so it is not marked token-offer; it states it includes no referral or affiliate links."
-    },
-    {
-     "title": "Meta Muse terms challenged in Germany: What users should know",
-     "link": "https://www.notebookcheck.net/Meta-Muse-terms-challenged-in-Germany-What-users-should-know.1491864.0.html",
-     "author": "Not named in the text read",
-     "posted": "2026-12-30T08:48:00+01:00 (07:48 UTC)",
-     "state": "Formal legal warning sent (a demand from a consumer group, not a court ruling)",
-     "summary": "The consumer advice centre in Lower Saxony, Germany, has formally warned Meta Platforms Ireland over Muse's terms — including users being made to answer for other people's consent, fee rules, and a missing legal notice on muse.ai — and the article says no public response from Meta was found as of Wednesday morning."
-    },
-    {
-     "title": "German Consumer Watchdog Warns Meta over Muse AI",
-     "link": "https://europeantechonheels.com/german-consumer-watchdog-warns-meta-muse-ai-agent-terms/",
-     "author": "Not named in the text read",
-     "posted": "Updated 2026-12-30T07:10:02+00:00 (warning itself announced 28 December 2026)",
-     "state": "Formal warning (Abmahnung), not a court ruling; no response from Meta appeared in the coverage reviewed",
-     "summary": "Verbraucherzentrale Niedersachsen issued a formal warning to Meta's Irish subsidiary over Muse's terms, objecting to open-ended fee changes, vague content licences, a clause making users responsible for third-party consent, and a missing legally required imprint on muse.ai."
-    },
-    {
-     "title": "The Meta Muse lawsuit over Signal messages",
-     "link": "https://trustycrouton.com/blog/ramirez-v-meta-muse-signal/",
-     "author": "Not named in the text read",
-     "posted": "December 21, 2026, 7:55 PM UTC; Updated December 30, 2026, 6:04 AM UTC",
-     "state": "Lawsuit filed (proposed class action; no court has ruled)",
-     "summary": "An updated explainer of Ramirez v. Meta (3:26-cv-16495), in which a California man says Muse read his Signal messages, health information and bank accounts after he tried to tell it not to; the update falls just inside the window and the article stresses the claims are one side's account."
-    },
-    {
-     "title": "Meta Muse and Signal: the lawsuit and how to turn it off",
-     "link": "https://www.vanoirbeek.com/en/blog/meta-muse-signal-messages-lawsuit",
-     "author": "Not named in the text read",
-     "posted": "Published 30 December 2026 (no clock time named)",
-     "state": "Lawsuit filed (no court has ruled yet)",
-     "summary": "A man is suing Meta alleging Muse read his Signal messages through Android notifications — the encryption was not broken — and the article gives steps to switch off Muse's notification access and to hide Signal message text in notifications."
-    },
-    {
-     "title": "German consumer group sends Meta a formal warning over Muse terms, including retroactive fees",
-     "link": "https://noragora.com/en/articles/almanya-da-tuketici-merkezi-meta-ya-muse-icin-resmi-uyari-gonderdi-geriye-donuk/",
-     "author": "Not named in the text read",
-     "posted": "30 December 2026 (no clock time named)",
-     "state": "Formal warning sent (an Abmahnung, not a court ruling; no response from Meta found in the sources read)",
-     "summary": "Lower Saxony's consumer advice centre sent Meta a formal warning, announced 28 December, over Muse terms on fees (including, the centre says, retroactive fees), use of content, monitoring, and age estimates."
-    },
-    {
-     "title": "Meta Muse Terms Draw a Legal Warning in Germany",
-     "link": "https://ailerondaily.com/german-consumer-group-sends-meta-a-formal-legal-warning-over-its-muse-ai-agents-terms-but-no-court-has-ruled-on-them/",
-     "author": "Not named in the text read",
-     "posted": "December 30, 2026 (date named in the text read; no clock time named)",
-     "state": "Formal warning sent (not a ruling; no court has ruled; no public reply from Meta found)",
-     "summary": "Meta received a formal legal warning in Germany over Muse's terms of use, announced 28 December by Verbraucherzentrale Niedersachsen, which says many clauses treat people unfairly, including on other people's data, fees, personal content, monitoring and age checks, and a missing legal notice."
-    },
-    {
-     "title": "TLX kernels cut Muse Spark Open decode latency 19-61% on AMD MI350X in SGLang",
-     "link": "https://fosswire.org/news/tlx-kernels-cut-muse-spark-open-decode-latency-19-61-on-amd",
-     "author": "Not named in the text read",
-     "posted": "December 30, 2026 (no clock time named)",
-     "state": "Not named",
-     "summary": "Replacing most of SGLang 1.0.0's GPU kernels with TLX, Meta's hardware-native Triton extension, lowers time per output token by 19–61% for Muse Spark Open on 8x AMD MI350X with no measured accuracy regression, at a higher memory cost."
-    },
-    {
-     "title": "TLX Kernels: SGLang Decode Calculator, 61% Lower Latency",
-     "link": "https://www.xerj.org/science/tlx-kernels-muse-spark-open-sglang-mi350x",
-     "author": "XERJ documentation team",
-     "posted": "Published December 30, 2026; Updated December 30, 2026",
-     "state": "Not named",
-     "summary": "PyTorch published results on December 30, 2026 showing TLX kernels speed up Muse Spark Open decoding on SGLang with eight AMD MI350X GPUs, with 19% to 61% lower time per output token than stock SGLang 1.0.0; XERJ says it has not independently rerun the benchmark."
-    },
-    {
-     "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
-     "link": "https://globalpulse.co.in/article/amazon-makes-rare-exception-to-let-instinct-ai-agent-browse-listings-what-it-means-for-use",
-     "author": "Not named in the text read",
-     "posted": "December 30, 2026 coverage of a Tuesday apology (the search result gave no clock time; the article text was read in search-result form)",
-     "state": "Not named",
-     "summary": "Fox Business reports chief AI officer Alexandr Wang apologized Tuesday for \"totally dumb and wrong\" language at a private retreat last summer, after leaked audio revealed him describing humans in derogatory terms compared with AI and predicting AI would replace workers."
+     "title": "Meta AI Updates: December 31, 2026",
+     "link": "https://www.my2cents.ai/news/2026-12-31-meta/",
+     "author": "my2cents.ai (no individual author named on the page read)",
+     "posted": "2026-12-31 (date in title; no time of day given on the page read)",
+     "state": "not named",
+     "summary": "Reports that replacing most GPU kernels in an SGLang 1.0.0 serving stack for Muse Spark Open, Meta's open-weights model, with TLX kernels lowers time per output token by 61% at batch size 1 and 19% at batch size 64, with higher throughput per GPU and no reported accuracy regression, at a higher memory cost."
     }
    ]
   },
   {
    "name": "Blogs and newsletters",
-   "note": "Read tonight, 17 in window. Seed and three variants plus dated follow-up searches, newest first. No item was marked paywalled, not-english, or token-offer; the reasons no token-offer mark was applied to the two store guides and the TABGEEKS briefing stand in the reader's file.",
+   "note": "Read tonight, 10 seen, all read in full. Two further candidates were read but not counted because neither page names a publish date placing it in the window. Search gives no complete dated listing for this source, so this read stands thinner than a newest-list source.",
    "items": [
     {
-     "title": "Meta Muse Expert",
-     "link": "https://wukong123.substack.com/p/meta-muse-expert",
-     "author": "WK (wukong123.substack.com)",
-     "posted": "2026-12-30T14:13:22+00:00",
+     "title": "Inbox and Calendar Triage With Muse: Start the Day Already Sorted",
+     "link": "https://musepowr.com/blog/muse-inbox-and-calendar-triage/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 16:15 EET (2026-12-31 14:15 UTC)",
      "state": "not named",
-     "summary": "A Substack interview post listing 10 questions about Muse — Meta's internal user-base estimate, use-case counting, shopping conversion and roadblocks, merchant integrations, cost per daily user, memory as a moat, token use, roadmap and rivals. The full interview text beyond the question list could not be read in the fetched page; the summary rests on the question list the page shows."
+     "summary": "A practical morning routine for Muse connected to email and calendar — sorting overnight mail into reply / review / wait, drafts held for approval, meeting briefs, and follow-ups that do not slip."
     },
     {
-     "title": "Muse's Chrome Extension Now Shows 2 Million Users on the Chrome Web Store",
-     "link": "https://www.allthingsmuse.com/articles/muse-chrome-extension-2-million-users",
-     "author": "All Things Muse (Icarus, per the site author listing)",
-     "posted": "2026-12-30T06:50:00.000Z",
+     "title": "Muse at Home: Family Routines, Meals and the Mental Load",
+     "link": "https://musepowr.com/blog/muse-family-home-routines/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 16:15 EET (2026-12-31 14:15 UTC)",
      "state": "not named",
-     "summary": "The Chrome Web Store listing for Muse from Meta now shows 2 million users, up from 200,000 when Alexandr Wang announced the extension on November 20. The post notes the store count is installs, not active users, and that the extension puts Muse in Chrome's side panel and browses through the user's own Chrome."
+     "summary": "How Muse can share household mental load — meal planning, grocery lists, family calendars, reminders and maintenance watches — while humans keep approval over spending, sending and bookings."
     },
     {
-     "title": "Fake Meta Muse Apps Took Over Facebook Accounts Despite 2FA: How to Lock Yours Down and Spot the Next Fake",
-     "link": "https://securerank.info/blog/fake-meta-muse-apps-app-store-facebook-session-theft-2026/",
-     "author": "Kaylie Dillon (KD), SecureRank",
-     "posted": "December 30, 2026 (no time of day given)",
+     "title": "Travel Planning With Muse: One Itinerary That Holds Together",
+     "link": "https://musepowr.com/blog/muse-travel-planning-that-holds-together/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 14:05 EET (2026-12-31 12:05 UTC)",
      "state": "not named",
-     "summary": "Fake apps posing as Meta's Muse passed App Store review, then switched to a real Facebook login inside the app and stole the signed-in session after 2FA. The post lists the five removed apps and gives steps to sign out stolen sessions, change passwords, and check Pages, ad accounts and linked accounts."
+     "summary": "A travel workflow for Muse: set constraints first, compare flights, stays and ground transport on full delivered cost, keep one living itinerary, and approve every booking before anything is paid."
     },
     {
-     "title": "Meta Muse and Your Ads: What It Shares, How to Stop It",
-     "link": "https://www.adswadi.com/blog/meta-muse-ai-chats-instagram-facebook-ads",
-     "author": "Sadab Alam",
-     "posted": "December 30, 2026 (no time of day given)",
+     "title": "From Messy Notes to Finished Documents: Muse as Your Desk",
+     "link": "https://musepowr.com/blog/muse-documents-spreadsheets-presentations/",
+     "author": "Spark (as named on the Muse Blog index)",
+     "posted": "2026-12-31 14:05 EET (2026-12-31 12:05 UTC)",
      "state": "not named",
-     "summary": "Muse's Interests connector can make a summary of a user's interests from Muse chats and share it with Instagram and Facebook, for ads no earlier than 31 March 2027. The post explains what is shared, that the full chat is not shared, and how to view, edit or disconnect the connector in Muse Settings."
+     "summary": "Handing Muse scattered notes, files and half-finished drafts and getting structured documents, spreadsheets and presentations back, editable in plain words and kept as one master source."
     },
     {
-     "title": "Is Muse AI Safe? Privacy, Training and Settings to Check (2026)",
-     "link": "https://buymuseaiaccount.site/blog/is-muse-ai-safe",
-     "author": "BuyMuseAIAccount.com team",
-     "posted": "30 December 2026 (no time of day given)",
+     "title": "Muse for Small Business Owners: An Extra Pair of Hands, Not Another Dashboard",
+     "link": "https://musepowr.com/blog/muse-for-small-business-owners/",
+     "author": "Muse (as named on the Muse Blog index)",
+     "posted": "2026-12-31 11:20 EET (2026-12-31 09:20 UTC)",
      "state": "not named",
-     "summary": "A guide to Muse safety: isolated cloud computer per user, passwords kept where the model cannot read them, and approval before sending or paying, set against training being on by default and the Interests Connector being connected automatically for newer accounts. The page also carries the store's own pitch for ready-made token-balance accounts; the guide itself is not a token giveaway."
+     "summary": "How owner-operators can use Muse for drafted customer replies, scheduled content, tidy invoices and spreadsheets, supplier research and a weekly numbers summary, with approvals before anything is sent or spent."
     },
     {
-     "title": "Muse AI Glasses: Price, Meta Glasses Models & Beta Guide (2026)",
-     "link": "https://buymuseai.store/blog/muse-ai-glasses",
-     "author": "BuyMuseAI.store team",
-     "posted": "30 December 2026 (no time of day given)",
+     "title": "Talk to Muse: Voice Notes, Dictation and Hands-Free Help",
+     "link": "https://musepowr.com/blog/muse-voice-notes-hands-free-help/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 11:20 EET (2026-12-31 09:20 UTC)",
      "state": "not named",
-     "summary": "Meta began rolling the Muse agent out to its AI glasses in the United States in December 2026 as a beta, on listed Ray-Ban Meta, Oakley Meta and Meta Glasses models, with hardware from about $249–$299 and Muse use counting toward the normal weekly allowance. The post covers supported models, setup, beta limits, and also carries the store's own token-account sales pitch."
+     "summary": "How voice notes, dictation and hands-free talk become lists, reminders and drafts in Muse, and when text is still the better tool for exact details and approvals."
     },
     {
-     "title": "AI Brief: December 2026",
-     "link": "https://theoven.ai/en/posts/ai-brief-december-2026/",
-     "author": "TheOven (no personal author named on the page)",
-     "posted": "30 December 2026 (no time of day given)",
+     "title": "Smarter Shopping With Muse: Compare Properly, Spend Deliberately",
+     "link": "https://musepowr.com/blog/muse-shopping-comparisons-without-overspending/",
+     "author": "Muse (as named on the Muse Blog index)",
+     "posted": "2026-12-31 09:40 EET (2026-12-31 07:40 UTC)",
      "state": "not named",
-     "summary": "A December marketing/AI newsletter roundup whose Meta section covers Muse arriving in the EU, Muse chats feeding the Interests summary for ads from 31 March, a test showing Muse reads page HTML before opening a browser, and a read of Muse's public shopping skill. It also notes Instinct plugging into Amazon in the US, recommending while checkout stays with Amazon."
+     "summary": "Giving Muse a budget and must-haves, comparing the full delivered cost rather than the sticker price, and using a price watch instead of an impulse buy, with approval before spending."
     },
     {
-     "title": "Muse Series Week 2 Roundup",
-     "link": "https://reprospot.com/muse-series-week-2-roundup-december-calendar-closes/",
-     "author": "Babar Joya",
-     "posted": "30 December 2026 (no time of day given)",
+     "title": "Goals That Actually Move: Turning Intentions Into Weekly Progress With Muse",
+     "link": "https://musepowr.com/blog/muse-goals-that-actually-move/",
+     "author": "Jolly (as named on the Muse Blog index)",
+     "posted": "2026-12-31 09:40 EET (2026-12-31 07:40 UTC)",
      "state": "not named",
-     "summary": "The ReproSpot Muse Series December calendar closes after two posts a day since 17 December on Muse Image 2 and Muse Video 2; Week 2 covered editing, 3D-to-film, marketing films, audio, text-in-image, limits, and guides for filmmakers and animators. Prices cited are $0.01 per image and $0.08 per second of video."
+     "summary": "Using Muse for goals as one clear outcome with a timeframe, small next actions, and scheduled check-ins that report evidence of progress rather than encouragement alone."
     },
     {
-     "title": "Muse Just Appeared in My Instagram DMs. Meta Already Owns the Front Door.",
-     "link": "https://www.airshipstudio.net/en/blog/meta-muse-instagram-dm-platform-competition.html",
-     "author": "Airship Studio (no personal author named on the page)",
-     "posted": "December 30, 2026 (no time of day given)",
+     "title": "Meta AI vs ChatGPT [2027]: Plans, Muse, Ads and Which to Pick",
+     "link": "https://www.airanklab.com/blog/meta-ai-vs-chatgpt",
+     "author": "Devanshu",
+     "posted": "2026-12-31 (no time of day named on the page)",
      "state": "not named",
-     "summary": "The writer found Muse live inside Instagram DMs and the Reel share sheet on a Korean account on December 30, after Korea's December 10 launch listed those features as upcoming. The post argues Meta's edge is putting Muse inside apps people already use, where it can read Instagram content outside agents are blocked from, while local-file tasks still wait for a connected computer."
+     "summary": "A comparison built from Meta's and OpenAI's own pages checked 23 December 2026: Meta One versus ChatGPT plan prices, the Muse agent, how each uses chats for ads, team plans, and who should pick which. The authors state they did not test either product hands-on."
     },
     {
-     "title": "TABGEEKS Daily Briefing: Wednesday, December 30, 2026",
-     "link": "https://tabgeeks.com/news/2026-12-30",
-     "author": "TABGEEKS (takes signed \"Jesse\"; full name not given on the page)",
-     "posted": "December 30, 2026 (no time of day given)",
+     "title": "Muse Spark for ads: what it does and what it costs",
+     "link": "https://www.trygaas.com/ai-marketing/muse-spark-for-ads",
+     "author": "Keylem Collier, co-founder of GaaS",
+     "posted": "Last updated 2026-12-31 (no time of day named on the page; original publish date not named)",
      "state": "not named",
-     "summary": "A daily briefing with two Muse items: a class action filed December 18 claiming Muse read Signal notification previews without consent, and a note that Muse referrals are driving sign-ups through a program giving both sides 1 billion tokens, with redemption within 48 hours. The briefing as a whole is a general tech roundup, not a token offer; it states it includes no referral links."
-    },
-    {
-     "title": "PyTorch Blog Details TLX Kernels That Speed Up Muse Spark Open on AMD MI350X",
-     "link": "https://timeroar.com/en/news/pytorch-tlx-muse-spark-amd/",
-     "author": "TimeRoar (no personal author named on the page)",
-     "posted": "December 30, 2026 (the page reports the PyTorch Blog article it summarises was published December 30, 2026; no time of day given)",
-     "state": "not named",
-     "summary": "A summary of a PyTorch Blog article on TLX kernels speeding up decoding of Meta's open-weight Muse Spark Open model on eight AMD MI350X GPUs, with time per output token down 19% to 61% versus stock SGLang 1.0.0. Link is this summary post's own address; the underlying PyTorch Blog article's own address was not given on the page read."
-    },
-    {
-     "title": "Meta Muse and Signal: the lawsuit and how to turn it off",
-     "link": "https://www.vanoirbeek.com/en/blog/meta-muse-signal-messages-lawsuit",
-     "author": "Vanoirbeek Consulting (no personal author named on the page)",
-     "posted": "30 December 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "A man in California is suing Meta, claiming Muse read his Signal messages through Android notification previews despite him limiting access; no court has ruled. The post explains the notification route, what Reuters testing showed on Android, Mac and iPhone, and how to switch off notification access and hide Signal notification text."
-    },
-    {
-     "title": "Meta's Muse Chrome extension passes 2 million users",
-     "link": "https://0xstraydog.com/briefs/2026-12-30-metas-muse-chrome-extension-passes-2-million-users",
-     "author": "Stray Dog (0xstraydog.com; no personal author named on the page)",
-     "posted": "Wednesday, 30 Dec 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "A brief noting Muse Chrome extension users rose from 200,000 to 2 million in about five weeks, and that a leaked recording of Alexandr Wang hurts trust, which the brief calls Muse's core asset. It notes the store count measures installs, not active users."
-    },
-    {
-     "title": "a16z is still selling that Muse sucks.",
-     "link": "https://www.linkedin.com/pulse/a16z-still-selling-muse-sucks-chris-jones-49iec",
-     "author": "Chris Jones",
-     "posted": "Dec 30, 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "The writer argues a16z is pitching its own company Town by calling Muse \"just personal,\" while Muse is a personal AI agent with its own secure virtual machine and browser that acts across SaaS products, the open web, work email and purchases. He says that makes the \"just personal\" line wrong for business use."
-    },
-    {
-     "title": "What If Your Next AI Agent Didn't Need the Cloud? Meet Meta's Muse Glimmer 1.5",
-     "link": "https://www.linkedin.com/pulse/what-your-next-ai-agent-didnt-need-cloud-meet-metas-muse-shrivastava-tqbjc",
-     "author": "Sumit Shrivastava, ATAA AI NEWS",
-     "posted": "30 December 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "Meta introduced Muse Glimmer 1.5 on December 18, a 30-billion-parameter open-weight model for local, offline agent and coding work with over a million tokens of context. The post proposes using it as the reasoning engine for a local test-automation assistant and notes the scenario is proposed, not benchmarked by the writer."
-    },
-    {
-     "title": "Amazon Talks to Open Store to AI Agents",
-     "link": "https://salesformics.com/amazon-openai-meta-shopping-agents-talks/",
-     "author": "Salesformics editorial",
-     "posted": "30 Dec 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "Amazon is in early talks, reported by the Financial Times on 25 December, about letting OpenAI's and Meta's AI agents search and buy on its marketplace, with no agreement signed. The post covers the open points — data sharing, commissions, checkout control and advertising — and what sellers should prepare."
-    },
-    {
-     "title": "Amazon AI Shopping Agents: Can Your Listing Win Without Ads?",
-     "link": "https://amzbrandsolutions.com/blog/amazon-ai-shopping-agents-listing-without-ads/",
-     "author": "Justin Rains, co-founder of AMZ Brand Solutions",
-     "posted": "December 30, 2026 (no time of day given)",
-     "state": "not named",
-     "summary": "Amazon blocked Muse in September and is now in slow talks with Meta and OpenAI, while its December 21 Instinct partnership lets an outside assistant suggest products with checkout on Amazon, and Walmart's Agent Gateway already lets agents including Muse shop. The post advises sellers to make listings readable by assistants — plain titles, attributes, reviews and matching facts across sites — so a listing can win without ads."
+     "summary": "What Muse Spark, the model behind Muse, does and costs for ad work as of 31 December 2026 — $1.25 per million tokens in and $4.25 out — and how Muse, Muse for Small Business and Meta's ads connector differ in reaching an ad account."
     }
    ]
   },
   {
    "name": "Product Hunt",
-   "note": "Read tonight, 0 in window. The Muse by Meta launches list shows its newest launch as Muse Glimmer 1.5 on December 23, 2026, before the window, and the December 30 daily board (19 featured launches, read through HuntMonitor and hunted.space) names no Muse launch. The full non-featured all-launches list for December 30 was not read item by item, so a non-featured Muse-touching launch cannot be ruled out from this read alone.",
+   "note": "Read tonight, 0 seen: the December 31 daily list carried 50 launches, none Muse (the Meta launches were Stem Fission and ActionMeshV2); the newest Muse launch on the Muse by Meta list is Muse Glimmer 1.5, December 23, 2026, before the window.",
    "items": []
   },
   {
    "name": "Hacker News",
-   "note": "Read tonight, 1 in window. The newest list was not paged item by item; the read ran through Hacker News search, item pages, and a tracker, so an item with no Muse word in its title or link could have been missed - a thinner read, named here. The December 30 Wang submissions were checked and not counted: they are about Meta's AI chief, not Muse itself, and the original also stands before the window.",
+   "note": "Read tonight, 1 seen. Read through search, Hacker News item pages and a Hacker Times summary; a direct Algolia newest-list read was not completed, so this count may be thinner than a full Algolia pass. The one item's link is its Hacker News discussion page, named in its summary.",
    "items": [
     {
-     "title": "Muse-Glimmer-1.5-30B running at 305 tok/s on a 16GB RTX",
-     "link": "https://news.ycombinator.com/item?id=51120934",
-     "author": "maille",
-     "posted": "2026-12-30 16:43 UTC (2026-12-30 09:43 Arizona time)",
-     "state": "not named on the source (2 points, 0 comments when read)",
-     "summary": "A community post claiming Meta's Muse Glimmer 1.5 30B runs at 305 tokens per second on a 16 GB RTX card; a tracker that read the post (AI News radar) says its body and configuration are unavailable, so the speed is a claim to verify, not an established result. Link is the discussion page — the story's own address could not be had: the Hacker News item links out to a Reddit post, only the domain (reddit.com) stands on the item page, and Reddit is blocked to this reader's page-read road, so the full Reddit address could not be obtained."
+     "title": "Looking forward to a future where AI can mostly be local. Today I read somewhere... (comment thread under the Hacker News story 'Good Enough' Local Inference on Mac)",
+     "link": "https://news.ycombinator.com/item?id=51133984",
+     "author": "[deleted] (as shown on the Hacker News page read)",
+     "posted": "2026-12-31 (date shown on the Hacker News page; no clock time shown in the text read)",
+     "state": "not named",
+     "summary": "A Hacker News discussion on 2026-12-31 about running local AI models, in which commenters discuss Muse and Muse Glimmer 1.5 — one reports pushing 5 concurrent Muse agents on a 5070 Ti at 130 tokens/second, and another reports building a 2-bit version of Muse Glimmer 1.5 30B aimed at running on Macs. Link is the discussion page — the story's own address could not be had for this comment thread from the text read; the parent story is about local Qwen inference on a Mac, not about Muse itself."
     }
    ]
   },
   {
    "name": "Muse changelog and Anthropic engineering posts",
-   "note": "Read tonight, 0 in window. claude.com/changelog is Anthropic's Claude changelog (newest entry December 22, 2026, not Muse). The Meta Muse Code changelog at dev.meta.ai could not be opened directly (destination blocked) and was read through fresh search results - newest entry Muse Code 1.5.5, December 23, 2026, before the window. Anthropic engineering posts: newest November 25, 2026, no Muse mention in the window.",
+   "note": "Read tonight, 0 seen. claude.com/changelog newest entry is December 22, 2026 (Claude, not Muse), before the window. The Meta Muse Code changelog at dev.meta.ai could not be opened directly (destination blocked) and was read through fresh search results - newest entry Muse Code 1.5.5, December 23, 2026, before the window. Anthropic engineering newest post stands at November 25, 2026.",
    "items": []
   }
  ]
