@@ -1,5 +1,9 @@
 # Getting into Amazon and other stores that block AI — the standing hunt
 
+## 2027-01-01
+
+None found tonight. No new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI access was dated in the window in any source read. January 1 Fortune reporting, carried again by many items tonight, covers only the roads already carried: invite-only Instinct recommending Amazon products by text since December 21 (buying still on Amazon, and not open to Muse) and Muse's full checkout at Walmart since November 24; Financial Times reporting repeated tonight says Amazon-Meta talks are still moving slowly over data sharing and commission terms, with no deal. The Reddit part of the hunt was not read tonight (all Reddit roads blocked or stale, named in the dated log).
+
 ## 2026-12-31
 
 None found tonight. No new connector, tool, service, or published method for an AI agent to reach Amazon or another retailer that blocks AI access was dated in the window in any source read. Older material returned again (the Instinct road via Amazon's Shopping MCP, announced December 21, and reports of Amazon talks with Meta and OpenAI from December 25-28) stands outside the window and is not counted. The Reddit part of the hunt was not read tonight (all Reddit roads blocked or stale, named in the dated log).
